@@ -12,7 +12,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:31:18.542Z",
- "checkedAt": "2026-11-29T16:01:42.824Z",
+ "checkedAt": "2026-11-30T16:52:08.439Z",
  "groups": {
   "C10": {
    "odd": [
@@ -1500,6 +1500,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/m310-m170-m171-odwolanie-zajec-z-drem-wojciechem-naruciem-w-dniu-30-11-2026-r/",
+    "title": "M310, M170, M171- odwołanie zajęć z drem Wojciechem Naruciem w dniu 30.11.2026 r.",
+    "ym": "2026-11",
+    "pub": "2026-11-30",
+    "text": "Zajęcia z drem Wojciechem Naruciem w dniu 30.11.26 r. nie odbędą się. Terminy odrobienia zajęć zostaną podane w terminie późniejszym."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/10/zmiany-w-harmonogramie-zajec-grupa-c10-ekonomia-3-rok-i-stopnia-studia-niestacjonarne/",
     "title": "Zmiany w harmonogramie zajęć-grupa C10, Ekonomia, 3 rok I stopnia (studia niestacjonarne)",
     "ym": "2026-10",
@@ -1526,12 +1533,12 @@
     {
      "type": "note",
      "date": "2026-10-24",
-     "post": 2
+     "post": 3
     },
     {
      "type": "note",
      "date": "2026-10-25",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -1543,10 +1550,10 @@
      "k": "X",
      "p": "dr Marcin Pawlak",
      "r": "N021B lab",
-     "post": 2
+     "post": 3
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:27:26.522Z"
+  "updatedAt": "2026-11-30T17:02:47.709Z"
  }
 }

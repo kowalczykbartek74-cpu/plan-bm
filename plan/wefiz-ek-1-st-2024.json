@@ -8,9 +8,9 @@
  "rok": 3,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
+ "updated": "30.11.2026 13:38",
  "changedAt": "2026-11-08T20:19:58.962Z",
- "checkedAt": "2026-11-29T15:57:39.913Z",
+ "checkedAt": "2026-11-30T16:43:19.680Z",
  "groups": {
   "M310": {
    "odd": [
@@ -421,6 +421,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/m310-m170-m171-odwolanie-zajec-z-drem-wojciechem-naruciem-w-dniu-30-11-2026-r/",
+    "title": "M310, M170, M171- odwołanie zajęć z drem Wojciechem Naruciem w dniu 30.11.2026 r.",
+    "ym": "2026-11",
+    "pub": "2026-11-30",
+    "text": "Zajęcia z drem Wojciechem Naruciem w dniu 30.11.26 r. nie odbędą się. Terminy odrobienia zajęć zostaną podane w terminie późniejszym."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/11/grupa-m310-zmiana-sali-w-dniu-17-11/",
     "title": "Grupa M310 zmiana sali w dniu 17.11",
     "ym": "2026-11",
@@ -468,7 +475,7 @@
      "k": "W",
      "p": "dr Mateusz Czerwiński",
      "r": "N203 MBA",
-     "post": 4
+     "post": 5
     },
     {
      "type": "extra",
@@ -480,25 +487,30 @@
      "k": "X",
      "p": "dr Ewa Bilewicz",
      "r": "S03",
-     "post": 3
+     "post": 4
     },
     {
      "type": "note",
      "date": "2026-11-09",
-     "post": 1
-    },
-    {
-     "type": "note",
-     "date": "2026-11-10",
      "post": 2
     },
     {
      "type": "note",
+     "date": "2026-11-10",
+     "post": 3
+    },
+    {
+     "type": "note",
      "date": "2026-11-17",
+     "post": 1
+    },
+    {
+     "type": "note",
+     "date": "2026-11-30",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-16T13:43:21.929Z"
+  "updatedAt": "2026-11-30T16:59:18.044Z"
  }
 }

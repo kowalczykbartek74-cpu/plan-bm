@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
+ "updated": "30.11.2026 13:38",
  "changedAt": "2026-11-13T12:59:03.433Z",
- "checkedAt": "2026-11-29T15:57:39.925Z",
+ "checkedAt": "2026-11-30T16:45:31.832Z",
  "groups": {
   "C121": {
    "odd": [
@@ -934,34 +934,10 @@
     "ym": "2026-10",
     "pub": "2026-10-13",
     "text": "Dnia 20.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 15.10.2026 godz. 13:45 s. SIL 315"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c123-b/",
-    "title": "GRUPA C123 B",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Dnia 16.10.2026 zostają odwołane zajęcia z dr Magdaleną Kotnis Termin odrobienia grupa B: 06.11.2026 godz. 15:30 sala SIL 137/138"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c121-c122-c123-15/",
-    "title": "GRUPA C121, C122, C123",
-    "ym": "2026-10",
-    "pub": "2026-10-12",
-    "text": "Dnia 13.10.2026 zostają odwołane zajęcia z dr Joanną Furmańską . Termin odrabiania zajęć zostanie ustalony na kolejnych zajęciach."
    }
   ],
   "zmiany": {
    "C121": [
-    {
-     "type": "cancel",
-     "date": "2026-10-13",
-     "start": "8:15",
-     "pl": "Podstawy psychologii",
-     "post": 12,
-     "posts": [
-      12
-     ]
-    },
     {
      "type": "extra",
      "kind": "makeup",
@@ -1047,16 +1023,6 @@
    ],
    "C122": [
     {
-     "type": "cancel",
-     "date": "2026-10-13",
-     "start": "8:15",
-     "pl": "Podstawy psychologii",
-     "post": 12,
-     "posts": [
-      12
-     ]
-    },
-    {
      "type": "extra",
      "kind": "makeup",
      "date": "2026-10-15",
@@ -1131,16 +1097,6 @@
    ],
    "C123": [
     {
-     "type": "cancel",
-     "date": "2026-10-13",
-     "start": "8:15",
-     "pl": "Podstawy psychologii",
-     "post": 12,
-     "posts": [
-      12
-     ]
-    },
-    {
      "type": "extra",
      "kind": "makeup",
      "date": "2026-10-15",
@@ -1151,17 +1107,6 @@
      "p": "dr hab. prof. US Katarzyna Gadomska-Lila",
      "r": "s. SIL 315",
      "post": 8
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-16",
-     "start": "13:45",
-     "pl": "Technologie informacyjne",
-     "g": "B",
-     "post": 11,
-     "posts": [
-      11
-     ]
     },
     {
      "type": "note",
@@ -1200,19 +1145,6 @@
     {
      "type": "extra",
      "kind": "makeup",
-     "date": "2026-11-06",
-     "start": "15:30",
-     "end": "17:00",
-     "pl": "Technologie informacyjne",
-     "k": "LAB",
-     "p": "dr Magdalena Kotnis",
-     "r": "s. SIL 137/138",
-     "post": 11,
-     "dup": true
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
      "date": "2026-11-19",
      "start": "13:45",
      "end": "15:15",
@@ -1238,6 +1170,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-24T15:56:06.925Z"
+  "updatedAt": "2026-11-30T17:00:14.660Z"
  }
 }

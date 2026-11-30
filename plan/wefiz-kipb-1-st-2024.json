@@ -8,9 +8,9 @@
  "rok": 3,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
- "changedAt": "2026-11-25T15:26:27.464Z",
- "checkedAt": "2026-11-29T15:57:39.924Z",
+ "updated": "30.11.2026 13:38",
+ "changedAt": "2026-11-30T16:45:19.998Z",
+ "checkedAt": "2026-11-30T16:45:19.998Z",
  "groups": {
   "C321": {
    "odd": [
@@ -19,12 +19,12 @@
      "s": 0,
      "pl": "Odrabianie zajęć",
      "k": "X",
-     "p": "dr hab. prof. US Maciej Czaplewski",
-     "r": "sala 003",
+     "p": "dr Marcin Janowski",
+     "r": "sala 002",
      "dates": [
-      "2026-11-16"
+      "2026-12-14"
      ],
-     "n": "Jednorazowo: 16.11.2026"
+     "n": "Jednorazowo: 14.12.2026"
     },
     {
      "d": 1,
@@ -201,6 +201,18 @@
      "k": "S",
      "p": "dr Arkadiusz Marchewka",
      "r": "gab. 413"
+    },
+    {
+     "d": 1,
+     "s": 4,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "p": "dr Marcin Janowski",
+     "r": "sala 002",
+     "dates": [
+      "2026-12-01"
+     ],
+     "n": "Jednorazowo: 1.12.2026"
     },
     {
      "d": 3,
@@ -411,12 +423,12 @@
      "s": 0,
      "pl": "Odrabianie zajęć",
      "k": "X",
-     "p": "dr hab. prof. US Maciej Czaplewski",
-     "r": "sala 003",
+     "p": "dr Marcin Janowski",
+     "r": "sala 002",
      "dates": [
-      "2026-11-16"
+      "2026-12-14"
      ],
-     "n": "Jednorazowo: 16.11.2026"
+     "n": "Jednorazowo: 14.12.2026"
     },
     {
      "d": 1,
@@ -601,6 +613,18 @@
      "k": "S",
      "p": "dr Arkadiusz Marchewka",
      "r": "gab. 413"
+    },
+    {
+     "d": 1,
+     "s": 4,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "p": "dr Marcin Janowski",
+     "r": "sala 002",
+     "dates": [
+      "2026-12-01"
+     ],
+     "n": "Jednorazowo: 1.12.2026"
     },
     {
      "d": 3,
@@ -1040,8 +1064,7 @@
      "k": "K",
      "p": "dr hab. prof. US Maciej Czaplewski",
      "r": "s. 003",
-     "post": 0,
-     "dup": true
+     "post": 0
     },
     {
      "type": "extra",
@@ -1127,8 +1150,7 @@
      "k": "K",
      "p": "dr hab. prof. US Maciej Czaplewski",
      "r": "s. 003",
-     "post": 0,
-     "dup": true
+     "post": 0
     },
     {
      "type": "extra",
@@ -1144,6 +1166,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:40:38.126Z"
+  "updatedAt": "2026-11-30T16:59:58.925Z"
  }
 }

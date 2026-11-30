@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/FGzDJO-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-27-XI-2026.xlsx",
- "wersja": "2026-11-27",
- "sha256": "6ca46bf46b5ae4be0370cca1c9e6ecaa4cc9214bfc50ec5e5fbb31466652f45a",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/FGzDJO-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-30-XI-2026.xlsx",
+ "wersja": "2026-11-30",
+ "sha256": "5c99130f48c3341151eb6d3dd20b0de6c2db9482372c2de174eeffaf23fa7c60",
  "kierunek": "Filologia germańska z dodatkowym językiem obcym",
  "kierunekEn": "German Philology with an Additional Foreign Language",
  "id": "wh-fgzdjo-1-st-2024",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-20T14:08:02.709Z",
- "checkedAt": "2026-11-29T16:05:44.144Z",
+ "changedAt": "2026-11-30T16:56:08.984Z",
+ "checkedAt": "2026-11-30T16:56:08.984Z",
  "groups": {
   "FGZDJO3": {
    "odd": [
@@ -124,7 +124,7 @@
      ],
      "pl": "Literatura krajów niemieckiego obszaru językowego",
      "k": "W",
-     "p": "dr Joanna Sumbor, dr Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US",
+     "p": "dr Joanna Sumbor, dr Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US, dr A. Jakovljević, dr hab. D. Sośnicka,prof. US",
      "r": "s. 116, bud. 4 WH",
      "dates": [
       "2026-12-02",
@@ -168,7 +168,7 @@
      ],
      "pl": "Literatura krajów niemieckiego obszaru językowego",
      "k": "CW",
-     "p": "dr Joanna Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US, dr Sumbor",
+     "p": "dr Joanna Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US, dr Sumbor, dr A. Jakovljević, dr hab. D. Sośnicka,prof. US",
      "r": "s.116, bud. 4 WH",
      "dates": [
       "2026-12-02",
@@ -190,7 +190,7 @@
      ],
      "pl": "Literatura krajów niemieckiego obszaru językowego",
      "k": "CW",
-     "p": "dr Joanna Sumbor, dr Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US",
+     "p": "dr Joanna Sumbor, dr Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US, dr hab. D. Sośnicka,prof. US",
      "r": "s. 116, bud. 4 WH",
      "dates": [
       "2026-12-02",
@@ -333,7 +333,7 @@
      ],
      "pl": "Literatura krajów niemieckiego obszaru językowego",
      "k": "W",
-     "p": "dr Joanna Sumbor, dr Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US",
+     "p": "dr Joanna Sumbor, dr Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US, dr A. Jakovljević, dr hab. D. Sośnicka,prof. US",
      "r": "s. 116, bud. 4 WH",
      "dates": [
       "2026-12-02",
@@ -377,7 +377,7 @@
      ],
      "pl": "Literatura krajów niemieckiego obszaru językowego",
      "k": "CW",
-     "p": "dr Joanna Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US, dr Sumbor",
+     "p": "dr Joanna Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US, dr Sumbor, dr A. Jakovljević, dr hab. D. Sośnicka,prof. US",
      "r": "s.116, bud. 4 WH",
      "dates": [
       "2026-12-02",
@@ -399,7 +399,7 @@
      ],
      "pl": "Literatura krajów niemieckiego obszaru językowego",
      "k": "CW",
-     "p": "dr Joanna Sumbor, dr Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US",
+     "p": "dr Joanna Sumbor, dr Sumbor, dr hab. Ewelina Kamińska-Ossowska, prof. US, dr hab. D. Sośnicka,prof. US",
      "r": "s. 116, bud. 4 WH",
      "dates": [
       "2026-12-02",
@@ -579,6 +579,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/mgr-ramona-funke-odwolanie-zajec-4/",
+    "title": "mgr Ramona Funke- odwołanie zajęć",
+    "ym": "2026-11",
+    "pub": "2026-11-30",
+    "text": "Szanowni Studenci, zajęcia z mgr Ramona Funke w tym tygodniu zostały odwołane z powodu choroby,"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/mgr-ramona-funke-odwolanie-zajec-3/",
     "title": "mgr Ramona Funke- odwołanie zajęć",
     "ym": "2026-11",
@@ -598,11 +605,11 @@
     {
      "type": "note",
      "date": "2026-11-19",
-     "post": 0,
+     "post": 1,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-19T14:14:46.108Z"
+  "updatedAt": "2026-11-30T17:07:42.224Z"
  }
 }

@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
- "changedAt": "2026-11-08T20:23:23.500Z",
- "checkedAt": "2026-11-29T15:57:39.930Z",
+ "updated": "30.11.2026 13:38",
+ "changedAt": "2026-11-30T16:46:36.007Z",
+ "checkedAt": "2026-11-30T16:46:36.007Z",
  "groups": {
   "C691": {
    "odd": [
@@ -137,6 +137,18 @@
    ],
    "even": [
     {
+     "d": 0,
+     "s": 0,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "p": "dr Marcin Janowski",
+     "r": "sala 046",
+     "dates": [
+      "2026-12-07"
+     ],
+     "n": "Jednorazowo: 7.12.2026"
+    },
+    {
      "d": 1,
      "s": 0,
      "pl": "Tworzenie własnej firmy - aspekty organizacyjne",
@@ -233,6 +245,18 @@
      "s": 2,
      "pl": "Język angielski ul. wawrzyniaka 15, s.9 mgr m. troczyńska",
      "k": "X"
+    },
+    {
+     "d": 1,
+     "s": 4,
+     "pl": "Odrabianie seminarium dyplomowe",
+     "k": "X",
+     "p": "dr Monika Spychalska-Wojtkiewicz",
+     "r": "gab. 620",
+     "dates": [
+      "2026-12-08"
+     ],
+     "n": "Jednorazowo: 8.12.2026"
     },
     {
      "d": 3,
@@ -356,6 +380,18 @@
    ],
    "even": [
     {
+     "d": 0,
+     "s": 0,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "p": "dr Marcin Janowski",
+     "r": "sala 046",
+     "dates": [
+      "2026-12-07"
+     ],
+     "n": "Jednorazowo: 7.12.2026"
+    },
+    {
      "d": 1,
      "s": 0,
      "pl": "Tworzenie własnej firmy - aspekty organizacyjne",
@@ -468,6 +504,18 @@
      "k": "CW",
      "p": "dr Urszula Chrąchol-Barczyk",
      "r": "s. SIL 314"
+    },
+    {
+     "d": 1,
+     "s": 4,
+     "pl": "Odrabianie seminarium dyplomowe",
+     "k": "X",
+     "p": "dr Monika Spychalska-Wojtkiewicz",
+     "r": "gab. 620",
+     "dates": [
+      "2026-12-08"
+     ],
+     "n": "Jednorazowo: 8.12.2026"
     },
     {
      "d": 3,
@@ -626,6 +674,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c691-c692-3/",
+    "title": "GRUPA C691, C692",
+    "ym": "2026-11",
+    "pub": "2026-11-30",
+    "text": "Dnia 01.12.2026 zostają odwołane seminarium dyplomowe z dr Moniką Spychalska-Wojtkiewicz. Termin odrobienia seminarium: 08.12.2026 godz. 15:30 pok.620"
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c691-c692-2/",
     "title": "GRUPA C691, C692",
     "ym": "2026-11",
@@ -640,10 +695,32 @@
      "date": "2026-11-24",
      "start": "10:00",
      "pl": "Zarządzanie projektami",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-01",
+     "start": "12:00",
+     "pl": "Seminarium magisterskie",
      "post": 0,
      "posts": [
       0
      ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-08",
+     "start": "15:30",
+     "end": "17:00",
+     "pl": "Seminarium magisterskie",
+     "k": "S",
+     "p": "dr Monika Spychalska-Wojtkiewicz",
+     "post": 0,
+     "dup": true
     }
    ],
    "C692": [
@@ -652,13 +729,35 @@
      "date": "2026-11-24",
      "start": "10:00",
      "pl": "Zarządzanie projektami",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-01",
+     "start": "12:00",
+     "pl": "Seminarium magisterskie",
      "post": 0,
      "posts": [
       0
      ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-08",
+     "start": "15:30",
+     "end": "17:00",
+     "pl": "Seminarium magisterskie",
+     "k": "S",
+     "p": "dr Monika Spychalska-Wojtkiewicz",
+     "post": 0,
+     "dup": true
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:05:08.307Z"
+  "updatedAt": "2026-11-30T17:00:55.236Z"
  }
 }

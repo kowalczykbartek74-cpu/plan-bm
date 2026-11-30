@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
+ "updated": "30.11.2026 13:38",
  "changedAt": "2026-11-18T13:48:23.574Z",
- "checkedAt": "2026-11-29T15:57:39.929Z",
+ "checkedAt": "2026-11-30T16:46:16.163Z",
  "groups": {
   "C131": {
    "odd": [
@@ -650,13 +650,6 @@
     "ym": "2026-11",
     "pub": "2026-11-18",
     "text": "Z uwagi na wyjazd służbowy dnia 25.11 br. zajęcia z Podstaw zarządzania dla grupy 132 z dr Małgorzatą Smolską nie odbędą się. Termin odrobienia zajęć: 3.12. , godz. 12.00, sala 112."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c132-28/",
-    "title": "GRUPA C132",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Dnia 16.10.2026 zostają odwołane zajęcia z dr Magdaleną Kotnis Termin odrobienia: 13.11.2026 godz. 10:00 sala SIL 126/127"
    }
   ],
   "zmiany": {
@@ -737,29 +730,6 @@
    ],
    "C132": [
     {
-     "type": "cancel",
-     "date": "2026-10-16",
-     "start": "12:00",
-     "pl": "Technologie informatyczne",
-     "post": 3,
-     "posts": [
-      3
-     ]
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-13",
-     "start": "10:00",
-     "end": "11:30",
-     "pl": "Technologie informatyczne",
-     "k": "LAB",
-     "p": "dr Magdalena Kotnis",
-     "r": "s. SIL 126/127",
-     "post": 3,
-     "dup": true
-    },
-    {
      "type": "extra",
      "kind": "makeup",
      "date": "2026-11-25",
@@ -829,6 +799,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:41:30.808Z"
+  "updatedAt": "2026-11-30T17:00:48.614Z"
  }
 }

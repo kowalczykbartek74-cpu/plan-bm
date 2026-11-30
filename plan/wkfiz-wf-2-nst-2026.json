@@ -1,6 +1,6 @@
 {
  "source": "https://planyzajec-kfz.usz.edu.pl/index.html",
- "wersja": "o5.html 2026-11-26 10:44:39",
+ "wersja": "o5.html 2026-11-30 13:42:01",
  "kierunek": "Wychowanie fizyczne",
  "kierunekEn": "Physical Education",
  "id": "wkfiz-wf-2-nst-2026",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-26T14:59:47.591Z",
- "checkedAt": "2026-11-29T16:05:36.634Z",
+ "changedAt": "2026-11-30T16:56:01.520Z",
+ "checkedAt": "2026-11-30T16:56:01.520Z",
  "groups": {
   "WF1": {
    "odd": [
@@ -91,8 +91,7 @@
      "p": "dr Ryszard Stefanik",
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
-      "2026-11-07",
-      "2027-01-09"
+      "2026-11-07"
      ]
     },
     {
@@ -164,20 +163,6 @@
      "r": "s. 218",
      "dates": [
       "2027-01-30"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "10:00",
-      "13:15"
-     ],
-     "pl": "Statystyka",
-     "k": "W",
-     "p": "dr Jarosław Nadobnik",
-     "r": "s. 218",
-     "dates": [
-      "2027-01-09"
      ]
     },
     {
@@ -438,21 +423,6 @@
     {
      "d": 5,
      "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Wychowanie fizyczne",
-     "k": "W",
-     "p": "dr hab. Joanna Kruk, prof. US",
-     "r": "s. 218",
-     "dates": [
-      "2027-01-09"
-     ],
-     "n": "specjalne"
-    },
-    {
-     "d": 5,
-     "time": [
       "15:15",
       "16:45"
      ],
@@ -476,7 +446,8 @@
      "p": "dr Jarosław Nadobnik",
      "r": "s. 127 komputerowa",
      "dates": [
-      "2026-11-28"
+      "2026-11-28",
+      "2027-01-16"
      ]
     },
     {
@@ -490,7 +461,20 @@
      "p": "dr Ryszard Stefanik",
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
-      "2026-12-05",
+      "2026-12-05"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "15:15",
+      "18:30"
+     ],
+     "pl": "Teoria i metodyka sportów indywidualnych: piłka nożna",
+     "k": "CW",
+     "p": "dr Ryszard Stefanik",
+     "r": "hala WKFiZ al.Piastów 40b, bud.7",
+     "dates": [
       "2026-12-12"
      ]
     },
@@ -663,6 +647,21 @@
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
       "2026-11-22"
+     ],
+     "n": "specjalne"
+    },
+    {
+     "d": 6,
+     "time": [
+      "11:45",
+      "13:15"
+     ],
+     "pl": "Wychowanie fizyczne",
+     "k": "W",
+     "p": "dr hab. Joanna Kruk, prof. US",
+     "r": "s. 218",
+     "dates": [
+      "2026-12-06"
      ],
      "n": "specjalne"
     },
@@ -814,8 +813,7 @@
      "p": "dr Ryszard Stefanik",
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
-      "2026-11-07",
-      "2027-01-09"
+      "2026-11-07"
      ]
     },
     {
@@ -887,20 +885,6 @@
      "r": "s. 218",
      "dates": [
       "2027-01-30"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "10:00",
-      "13:15"
-     ],
-     "pl": "Statystyka",
-     "k": "W",
-     "p": "dr Jarosław Nadobnik",
-     "r": "s. 218",
-     "dates": [
-      "2027-01-09"
      ]
     },
     {
@@ -1161,21 +1145,6 @@
     {
      "d": 5,
      "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Wychowanie fizyczne",
-     "k": "W",
-     "p": "dr hab. Joanna Kruk, prof. US",
-     "r": "s. 218",
-     "dates": [
-      "2027-01-09"
-     ],
-     "n": "specjalne"
-    },
-    {
-     "d": 5,
-     "time": [
       "15:15",
       "16:45"
      ],
@@ -1199,7 +1168,8 @@
      "p": "dr Jarosław Nadobnik",
      "r": "s. 127 komputerowa",
      "dates": [
-      "2026-11-28"
+      "2026-11-28",
+      "2027-01-16"
      ]
     },
     {
@@ -1213,7 +1183,20 @@
      "p": "dr Ryszard Stefanik",
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
-      "2026-12-05",
+      "2026-12-05"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "15:15",
+      "18:30"
+     ],
+     "pl": "Teoria i metodyka sportów indywidualnych: piłka nożna",
+     "k": "CW",
+     "p": "dr Ryszard Stefanik",
+     "r": "hala WKFiZ al.Piastów 40b, bud.7",
+     "dates": [
       "2026-12-12"
      ]
     },
@@ -1386,6 +1369,21 @@
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
       "2026-11-22"
+     ],
+     "n": "specjalne"
+    },
+    {
+     "d": 6,
+     "time": [
+      "11:45",
+      "13:15"
+     ],
+     "pl": "Wychowanie fizyczne",
+     "k": "W",
+     "p": "dr hab. Joanna Kruk, prof. US",
+     "r": "s. 218",
+     "dates": [
+      "2026-12-06"
      ],
      "n": "specjalne"
     },

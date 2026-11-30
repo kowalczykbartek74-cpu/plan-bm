@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/FG-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-20-XI-2026.xlsx",
- "wersja": "2026-11-20",
- "sha256": "3c328ca8bb68ad6ba813b46a41cdbe63d5a669be16faf4672a4c5f1638d10a19",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/FG-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-30-XI-2026.xlsx",
+ "wersja": "2026-11-30",
+ "sha256": "890a7c59f96dcae4a6a88905f6c31a591e05cde7d06f29b8efa316f5ac3263b3",
  "kierunek": "Filologia germańska",
  "kierunekEn": "German Philology",
  "id": "wh-fg-2-st-2026",
@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-20T14:08:02.709Z",
- "checkedAt": "2026-11-29T16:05:44.144Z",
+ "checkedAt": "2026-11-30T16:56:08.984Z",
  "groups": {
   "FG1": {
    "odd": [
@@ -695,10 +695,47 @@
  },
  "dziekanat": {
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
-  "posts": [],
+  "posts": [
+   {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-hab-prof-us-anna-pilarski-odwolanie-zajec-2/",
+    "title": "dr hab.prof. US Anna Pilarski- odwołanie zajęć",
+    "ym": "2026-11",
+    "pub": "2026-11-30",
+    "text": "Dzień dobry, informujemy, że pracownik Anna Pilarski zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Językoznawstwa Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-07 11:45 2026-11-30 14:15 101, bud.4 FGER-SII.26-11 Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia germańska stacjonarne drugiego stopnia 1 współczesne tendencje językoznawcze wykład – Przyczyna nieobecności inne Uzasadnienie urlop wypoczynkowy w celu kompleksowych badań lekarskich Proponowana treść ogłoszenia dla studentów: badania lekarskie Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 2 2026-12-07 12:30 2026-12-14 13:30 101, bud.4 FGER-SII.26-11 Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia germańska stacjonarne drugiego stopnia 1 współczesne tendencje językoznawcze wykład – Przyczyna nieobecności inne Uzasadnienie urlop wypoczynkowy w celu kompleksowych badań lekarskich Proponowana treść ogłoszenia dla studentów: badania lekarskie"
+   }
+  ],
   "zmiany": {
-   "FG1": []
+   "FG1": [
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-11-30",
+     "start": "14:15",
+     "end": "15:45",
+     "pl": "Współczesne tendencje językoznawcze",
+     "k": "W",
+     "p": "dr hab. Anna Pilarski, prof. US",
+     "r": "s. 101, bud.4",
+     "post": 0
+    },
+    {
+     "type": "note",
+     "date": "2026-12-07",
+     "post": 0
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-07",
+     "start": "11:45",
+     "pl": "Współczesne tendencje językoznawcze",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    }
+   ]
   },
-  "updatedAt": "2026-11-09T18:07:27.867Z"
+  "updatedAt": "2026-11-30T17:07:42.198Z"
  }
 }

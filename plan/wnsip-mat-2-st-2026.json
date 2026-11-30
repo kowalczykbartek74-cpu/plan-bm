@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:37:44.669Z",
- "checkedAt": "2026-11-29T16:06:26.224Z",
+ "checkedAt": "2026-11-30T16:57:15.349Z",
  "groups": {
   "MAT1": {
    "odd": [
@@ -455,10 +455,29 @@
  },
  "dziekanat": {
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
-  "posts": [],
+  "posts": [
+   {
+    "url": "https://dos.usz.edu.pl/waska/2026/11/matematyka-ii-st-1-rok-odwolane-zajecia-z-analizy-rzeczywistej-z-dr-hab-prof-us-f-prusem-wisniowskim/",
+    "title": "Matematyka II st. 1 rok – odwołane zajęcia z analizy rzeczywistej z dr hab. prof. US F. Prusem-Wiśniowskim",
+    "ym": "2026-11",
+    "pub": "2026-11-30",
+    "text": "W dniach 1 i 2 grudnia odwołane zostały zajęcia z przedmiotu analiza rzeczywista (wykład i konwersatorium). Terminy odrobienia zajęć zostaną ustalone z prowadzącym na kolejnych spotkaniach."
+   }
+  ],
   "zmiany": {
-   "MAT1": []
+   "MAT1": [
+    {
+     "type": "cancel",
+     "date": "2026-12-02",
+     "start": "09:05",
+     "pl": "Analiza rzeczywista",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    }
+   ]
   },
-  "updatedAt": "2026-11-09T23:32:06.254Z"
+  "updatedAt": "2026-11-30T17:10:29.339Z"
  }
 }

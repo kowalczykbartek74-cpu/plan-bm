@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
+ "updated": "30.11.2026 13:38",
  "changedAt": "2026-11-08T20:19:40.503Z",
- "checkedAt": "2026-11-29T15:57:39.911Z",
+ "checkedAt": "2026-11-30T16:42:56.820Z",
  "groups": {
   "C511": {
    "odd": [
@@ -440,43 +440,11 @@
  },
  "dziekanat": {
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
-  "posts": [
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c511-49/",
-    "title": "Grupa C511",
-    "ym": "2026-10",
-    "pub": "2026-10-12",
-    "text": "Dnia 14.10.2026 zostają odwołane zajęcia z dr Barbarą Czerniachowicz. Termin odrobienia zajęć: 16.10.2026 godz. 13:45 sala SIL 323."
-   }
-  ],
+  "posts": [],
   "zmiany": {
-   "C511": [
-    {
-     "type": "cancel",
-     "date": "2026-10-14",
-     "start": "12:00",
-     "pl": "Przedsiębiorczość",
-     "post": 0,
-     "posts": [
-      0
-     ]
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-16",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Przedsiębiorczość",
-     "en": "Enterpreneurship",
-     "k": "K",
-     "p": "dr Barbara Czerniachowicz",
-     "r": "s. SIL 323",
-     "post": 0
-    }
-   ],
+   "C511": [],
    "C512": []
   },
-  "updatedAt": "2026-11-23T16:03:22.834Z"
+  "updatedAt": "2026-11-30T16:59:08.246Z"
  }
 }

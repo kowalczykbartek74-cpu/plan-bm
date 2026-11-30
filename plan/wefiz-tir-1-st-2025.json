@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
+ "updated": "30.11.2026 13:38",
  "changedAt": "2026-11-08T20:24:25.661Z",
- "checkedAt": "2026-11-29T15:57:39.933Z",
+ "checkedAt": "2026-11-30T16:47:14.511Z",
  "groups": {
   "M230": {
    "odd": [
@@ -477,6 +477,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/m230-zmiana-sali-na-zajecia-z-dr-anna-gardzinska-w-dniu-01-12-2026-r/",
+    "title": "M230- zmiana sali na zajęcia z dr Anną Gardzińską w dniu 01.12.2026 r.",
+    "ym": "2026-11",
+    "pub": "2026-11-30",
+    "text": "Zajęcia z hotelarstwa z dr Anną Gardzińską w dniu 01.12.2026 r. odbędą się wyjątkowo w sali N202 MBA."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/m230-odwolanie-zajec-z-dr-rafalem-szymanskim-w-dniu-26-11-2026-r/",
     "title": "M230- odwołanie zajęć z dr. Rafałem Szymańskim w dniu 26.11.2026 r.",
     "ym": "2026-11",
@@ -502,7 +509,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "N126",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -512,7 +519,7 @@
      "end": "11:30",
      "pl": "Odrabianie zajęć",
      "k": "X",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -522,7 +529,7 @@
      "end": "13:30",
      "pl": "Odrabianie zajęć",
      "k": "X",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -533,7 +540,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "N126",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -545,10 +552,15 @@
      "k": "LAB",
      "p": "dr Rafał Szymański",
      "r": "N08C lab M230B –",
+     "post": 1
+    },
+    {
+     "type": "note",
+     "date": "2026-12-01",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-15T12:47:19.501Z"
+  "updatedAt": "2026-11-30T17:01:19.437Z"
  }
 }

@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
+ "updated": "30.11.2026 13:38",
  "changedAt": "2026-11-23T15:52:04.013Z",
- "checkedAt": "2026-11-29T15:57:39.932Z",
+ "checkedAt": "2026-11-30T16:46:55.430Z",
  "groups": {
   "C181": {
    "odd": [
@@ -447,13 +447,6 @@
     "ym": "2026-10",
     "pub": "2026-10-13",
     "text": "Dnia 14.10.2026 o godz. 13:45 w sali SIL 314 odbędzie się odrabianie zajęć z dr Małgorzatą Zakrzewska-Grünwald z dnia 02.10.2026 r."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c181-61/",
-    "title": "GRUPA C181",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Dnia 16.10.2026 zostają odwołane zajęcia z dr Małgorzatą Zakrzewska-Grünwald Termin odrobienia zajęć: 14.10.2026 godz. 12:00 sala SIL 324"
    }
   ],
   "zmiany": {
@@ -467,18 +460,6 @@
      "posts": [
       6
      ]
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-14",
-     "start": "12:00",
-     "end": "13:30",
-     "pl": "Podstawy makroekonomii",
-     "k": "CW",
-     "p": "dr Małgorzata Zakrzewska-Grünwald",
-     "r": "s. SIL 324",
-     "post": 7
     },
     {
      "type": "extra",
@@ -503,16 +484,6 @@
      "p": "dr hab. prof. US Katarzyna Kozioł-Nadolna",
      "r": "s",
      "post": 5
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-16",
-     "start": "10:00",
-     "pl": "Podstawy makroekonomii",
-     "post": 7,
-     "posts": [
-      7
-     ]
     },
     {
      "type": "extra",
@@ -662,6 +633,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:05:27.011Z"
+  "updatedAt": "2026-11-30T17:01:13.031Z"
  }
 }

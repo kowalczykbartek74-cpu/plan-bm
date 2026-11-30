@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "27.11.2026 13:38",
+ "updated": "30.11.2026 13:38",
  "changedAt": "2026-11-08T20:23:13.992Z",
- "checkedAt": "2026-11-29T15:57:39.929Z",
+ "checkedAt": "2026-11-30T16:46:25.755Z",
  "groups": {
   "C531": {
    "odd": [
@@ -487,6 +487,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c531532/",
+    "title": "GRUPA C531,532",
+    "ym": "2026-11",
+    "pub": "2026-11-30",
+    "text": "Dnia 18.12.2026 zostają odwołane zajęcia z dr Arturem Pomianowskim. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c531-c532-14/",
     "title": "GRUPA C531, C532",
     "ym": "2026-11",
@@ -508,9 +515,9 @@
      "date": "2026-10-09",
      "start": "13:45",
      "pl": "Zarządzanie procesami logistycznymi",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -523,8 +530,18 @@
      "k": "W",
      "p": "dr Artur Pomianowski",
      "r": "s. 003",
-     "post": 0,
+     "post": 1,
      "dup": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-18",
+     "start": "13:45",
+     "pl": "Zarządzanie procesami logistycznymi",
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ],
    "C532": [
@@ -533,9 +550,9 @@
      "date": "2026-10-09",
      "start": "13:45",
      "pl": "Zarządzanie procesami logistycznymi",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -548,11 +565,21 @@
      "k": "W",
      "p": "dr Artur Pomianowski",
      "r": "s. 003",
-     "post": 0,
+     "post": 1,
      "dup": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-18",
+     "start": "13:45",
+     "pl": "Zarządzanie procesami logistycznymi",
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:05:07.211Z"
+  "updatedAt": "2026-11-30T17:00:53.202Z"
  }
 }
