@@ -1,6 +1,6 @@
 # Stan planów zajęć – cały US
 
-Wygenerowano 30.11.2026, 21:07 (`node scripts/stan-planow.mjs`). Ostatni przebieg importu: 30.11.2026, 21:02.
+Wygenerowano 30.11.2026, 21:26 (`node scripts/stan-planow.mjs`). Ostatni przebieg importu: 30.11.2026, 21:02.
 Statusy: **OK**; **uwaga** – do obejrzenia, plan jest na stronie; **błąd** – plan na stronie jest wątpliwy (patrz opis); **czeka na zatwierdzenie** – plan z PDF w kolejce Importy (zdawalni.pl), na stronie go nie ma; **brak planu** – nie ma pliku planu.
 
 | Wydział | Roczników | Na stronie | OK | uwaga | czeka | brak | błąd |
