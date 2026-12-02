@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
- "wersja": "55 plików zjazdów (16 dni)",
- "sha256": "295997e2133a9fbcea028ffc5a80ce1347a569fb91c9c8088e242da91a04d6f1",
+ "wersja": "63 plików zjazdów (18 dni)",
+ "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
  "kierunek": "Pedagogika specjalna",
  "kierunekEn": "Special Education",
  "id": "wns-pedsp-0-nst-2022",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-26T16:44:17.644Z",
- "checkedAt": "2026-11-30T20:01:00.277Z",
+ "changedAt": "2026-12-01T23:51:21.461Z",
+ "checkedAt": "2026-12-01T23:51:21.461Z",
  "groups": {
   "PEDSP5": {
    "odd": [
@@ -57,6 +57,20 @@
      "r": "s. 49 ul. /O",
      "dates": [
       "2026-10-24"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Rozwój mowy osob z niepełnosprawnością intelektualną",
+     "k": "CW",
+     "time": [
+      "08:15",
+      "10:45"
+     ],
+     "p": "dr hab. L. Konopska, prof. US",
+     "r": "s. 43 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -141,6 +155,20 @@
      "r": "s. 119 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "10:45",
+      "15:00"
+     ],
+     "p": "dr hab. M. Wlazło, prof. US",
+     "r": "s. 52 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -383,6 +411,20 @@
     },
     {
      "d": 6,
+     "pl": "Rozwój mowy osob z niepełnosprawnością intelektualną",
+     "k": "CW",
+     "time": [
+      "10:00",
+      "13:15"
+     ],
+     "p": "dr hab. L. Konopska, prof.",
+     "r": "s. 43 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Asertywność, selfadwokatura i empowerment osób z niepełnosprawnością intelektualną",
      "k": "CW",
      "time": [
@@ -463,6 +505,20 @@
      "r": "s. 118 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-10"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "13:30",
+      "17:45"
+     ],
+     "p": "dr hab. M. Wlazło, prof.",
+     "r": "s. 43 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
      ]
     },
     {
@@ -526,6 +582,20 @@
     {
      "d": 5,
      "pl": "Rozwój mowy osob z niepełnosprawnością intelektualną",
+     "k": "CW",
+     "time": [
+      "08:15",
+      "10:45"
+     ],
+     "p": "dr hab. L. Konopska, prof. US",
+     "r": "s. 43 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Rozwój mowy osob z niepełnosprawnością intelektualną",
      "k": "W",
      "time": [
       "09:00",
@@ -605,6 +675,20 @@
      "r": "s. 119 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "10:45",
+      "15:00"
+     ],
+     "p": "dr hab. M. Wlazło, prof. US",
+     "r": "s. 52 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -847,6 +931,20 @@
     },
     {
      "d": 6,
+     "pl": "Rozwój mowy osob z niepełnosprawnością intelektualną",
+     "k": "CW",
+     "time": [
+      "10:00",
+      "13:15"
+     ],
+     "p": "dr hab. L. Konopska, prof.",
+     "r": "s. 43 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Asertywność, selfadwokatura i empowerment osób z niepełnosprawnością intelektualną",
      "k": "CW",
      "time": [
@@ -927,6 +1025,20 @@
      "r": "s. 118 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-10"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "13:30",
+      "17:45"
+     ],
+     "p": "dr hab. M. Wlazło, prof.",
+     "r": "s. 43 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
      ]
     },
     {

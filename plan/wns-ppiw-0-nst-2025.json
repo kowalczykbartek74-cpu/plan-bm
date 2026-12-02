@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
- "wersja": "55 plików zjazdów (16 dni)",
- "sha256": "80abc0b8dabc29171b05cda2f3eb87c27f86a08906014ada86e926e63925811e",
+ "wersja": "63 plików zjazdów (19 dni)",
+ "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
  "kierunek": "Pedagogika przedszkolna i wczesnoszkolna",
  "kierunekEn": "Preschool and Early School Education",
  "id": "wns-ppiw-0-nst-2025",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-27T15:04:17.928Z",
- "checkedAt": "2026-11-30T20:01:00.277Z",
+ "changedAt": "2026-12-01T23:51:21.461Z",
+ "checkedAt": "2026-12-01T23:51:21.461Z",
  "groups": {
   "PPIW2": {
    "odd": [
@@ -131,6 +131,34 @@
     },
     {
      "d": 5,
+     "pl": "Podstawy edukacji technicznej",
+     "k": "LAB",
+     "time": [
+      "08:15",
+      "10:45"
+     ],
+     "p": "mgr A.Leśniewska",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy edukacji technicznej",
+     "k": "LAB",
+     "time": [
+      "08:15",
+      "13:15"
+     ],
+     "p": "mgr A.Leśniewska",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-30"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Podstawy edukacji matematycznej",
      "k": "W",
      "time": [
@@ -141,6 +169,20 @@
      "r": "s. 40 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-21"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy edukacji matematycznej",
+     "k": "CW",
+     "time": [
+      "10:45",
+      "12:30"
+     ],
+     "p": "dr L. Pawlusińska",
+     "r": "s. 2 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -218,6 +260,20 @@
      "pl": "Podstawy edukacji matematycznej",
      "k": "W",
      "time": [
+      "12:30",
+      "13:15"
+     ],
+     "p": "dr L. Pawlusińska",
+     "r": "s. 2 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy edukacji matematycznej",
+     "k": "W",
+     "time": [
       "13:30",
       "17:45"
      ],
@@ -225,6 +281,20 @@
      "r": "s. 40 ul. Ogińskiego 16-17",
      "dates": [
       "2026-12-12"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy edukacji technicznej",
+     "k": "LAB",
+     "time": [
+      "13:30",
+      "16:00"
+     ],
+     "p": "mgr A.Leśniewska",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -294,6 +364,20 @@
      "r": "s. 43 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-07"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy dydaktyki ogólnej",
+     "k": "W",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr hab.J. Moroz",
+     "r": "s. 40 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -369,6 +453,20 @@
     },
     {
      "d": 6,
+     "pl": "Język angielski",
+     "k": "CW",
+     "time": [
+      "08:15",
+      "10:45"
+     ],
+     "p": "mgr A. Meyer, mgr M. Grabowska",
+     "r": "s. 40 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Język niemiecki",
      "k": "CW",
      "time": [
@@ -407,7 +505,8 @@
      "r": "s. 308",
      "dates": [
       "2026-12-13",
-      "2027-01-10"
+      "2027-01-10",
+      "2027-01-31"
      ]
     },
     {
@@ -464,6 +563,20 @@
      "r": "s. 53 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-10"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Podstawy edukacji technicznej",
+     "k": "LAB",
+     "time": [
+      "10:45",
+      "12:30"
+     ],
+     "p": "mgr A.Leśniewska",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
      ]
     },
     {
@@ -651,6 +764,34 @@
     },
     {
      "d": 5,
+     "pl": "Podstawy edukacji technicznej",
+     "k": "LAB",
+     "time": [
+      "08:15",
+      "10:45"
+     ],
+     "p": "mgr A.Leśniewska",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy edukacji technicznej",
+     "k": "LAB",
+     "time": [
+      "08:15",
+      "13:15"
+     ],
+     "p": "mgr A.Leśniewska",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-30"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Podstawy edukacji matematycznej",
      "k": "W",
      "time": [
@@ -661,6 +802,20 @@
      "r": "s. 40 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-21"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy edukacji matematycznej",
+     "k": "CW",
+     "time": [
+      "10:45",
+      "12:30"
+     ],
+     "p": "dr L. Pawlusińska",
+     "r": "s. 2 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -738,6 +893,20 @@
      "pl": "Podstawy edukacji matematycznej",
      "k": "W",
      "time": [
+      "12:30",
+      "13:15"
+     ],
+     "p": "dr L. Pawlusińska",
+     "r": "s. 2 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy edukacji matematycznej",
+     "k": "W",
+     "time": [
       "13:30",
       "17:45"
      ],
@@ -745,6 +914,20 @@
      "r": "s. 40 ul. Ogińskiego 16-17",
      "dates": [
       "2026-12-12"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy edukacji technicznej",
+     "k": "LAB",
+     "time": [
+      "13:30",
+      "16:00"
+     ],
+     "p": "mgr A.Leśniewska",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -814,6 +997,20 @@
      "r": "s. 43 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-07"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Podstawy dydaktyki ogólnej",
+     "k": "W",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr hab.J. Moroz",
+     "r": "s. 40 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -889,6 +1086,20 @@
     },
     {
      "d": 6,
+     "pl": "Język angielski",
+     "k": "CW",
+     "time": [
+      "08:15",
+      "10:45"
+     ],
+     "p": "mgr A. Meyer, mgr M. Grabowska",
+     "r": "s. 40 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Język niemiecki",
      "k": "CW",
      "time": [
@@ -927,7 +1138,8 @@
      "r": "s. 308",
      "dates": [
       "2026-12-13",
-      "2027-01-10"
+      "2027-01-10",
+      "2027-01-31"
      ]
     },
     {
@@ -984,6 +1196,20 @@
      "r": "s. 53 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-10"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Podstawy edukacji technicznej",
+     "k": "LAB",
+     "time": [
+      "10:45",
+      "12:30"
+     ],
+     "p": "mgr A.Leśniewska",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
      ]
     },
     {

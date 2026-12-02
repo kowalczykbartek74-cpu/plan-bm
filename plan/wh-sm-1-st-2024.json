@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-11-30T20:00:59.645Z",
+ "checkedAt": "2026-12-01T23:51:20.614Z",
  "groups": {
   "SM3": {
    "odd": [
@@ -685,6 +685,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-regina-ptak-odrobienie-zajec/",
+    "title": "mgr Regina Ptak- Odrobienie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Dzień dobry, informujemy, że pracownik Regina Ptak zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Zespół Języków Klasycznych, Neołacińskich i Słowiańskich Sekcja kształcenia wg jednostki zatrudnienia: Akademickie Centrum Kształcenia Językowego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-11-09 15:15 2026-12-03 11:45 214 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo stosunki międzynarodowe stacjonarne pierwszego stopnia 3 język francuski lektorat – Przyczyna nieobecności inne Uzasadnienie Zajęcia z 09.11.2026 zostaną odrobione 03.12.2026 o godzinie 11:30 w sali 214 Proponowana treść ogłoszenia dla studentów: Przypominam o odrabianiu zajęć."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/mgr-agnieszka-jakobiak-odwolanie-zajec-2/",
     "title": "mgr Agnieszka Jakóbiak- odwołanie zajęć",
     "ym": "2026-11",
@@ -718,18 +725,29 @@
     {
      "type": "note",
      "date": "2026-10-05",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-09",
-     "post": 2
+     "post": 3
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-09",
+     "start": "15:15",
+     "pl": "Język francuski",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
@@ -737,29 +755,41 @@
      "date": "2026-11-26",
      "start": "15:15",
      "pl": "Język hiszpański",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 0,
+     "post": 1,
      "niska": true
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-03",
+     "start": "11:45",
+     "end": "13:15",
+     "pl": "Język francuski",
+     "k": "CW",
+     "p": "mgr R. Ptak",
+     "r": "s. 214",
+     "post": 0
     },
     {
      "type": "cancel",
      "date": "2026-12-03",
      "start": "15:15",
      "pl": "Język hiszpański",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     }
    ]
   },
-  "updatedAt": "2026-11-27T15:10:18.284Z"
+  "updatedAt": "2026-12-02T00:03:13.003Z"
  }
 }

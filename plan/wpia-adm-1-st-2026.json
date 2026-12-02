@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-11-30T20:02:03.734Z",
+ "checkedAt": "2026-12-01T23:52:19.458Z",
  "groups": {
   "ADM1": {
    "odd": [
@@ -947,6 +947,20 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssa-i-st-i-rok-zaliczenie-z-przedmiotu-techniki-negocjacji-i-mediacji-w-administracji-dr-e-jedrzejewska/",
+    "title": "SSA I st., I rok – zaliczenie z przedmiotu Techniki negocjacji i mediacji w administracji ( dr E. Jędrzejewska)",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że zaliczenie z przedmiotu Techniki negocjacji i mediacji w administracji odbędzie się 18.12.26 r. o godzinie 10.30 sala 217 Narutowicza."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/i-ssa-i-st-zaliczenie-z-przedmiotu-historia-administracji-dr-hab-m-tkaczuk-prof-us/",
+    "title": "I SSA I st. – zaliczenie z przedmiotu Historia administracji (dr hab. M.Tkaczuk, prof. US)",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że zaliczenie z przedmiotu Historia administracji odbędzie się 08.12.26 r. o godzinie 16.30 sala 7-9 al. Piastów 40b."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/2026/11/m270-odwolanie-cwiczen-z-postepowania-administracyjnego-w-dniu-27-11-2026-r/",
     "title": "M270- odwołanie ćwiczeń z postępowania administracyjnego w dniu 27.11.2026 r.",
     "ym": "2026-11",
@@ -1008,13 +1022,6 @@
     "ym": "2026-10",
     "pub": "2026-10-28",
     "text": "Informujemy, że wyjątkowo ćwiczenia z przedmiotu Podstawy prawoznawstwa dla grupy 1 w dniu 3.11.2026 r. odbędą się w sali 222 Narutowicza."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/ssa-i-st-i-r-przelozenie-zajec-z-przedmiotu-informatyka-w-administracji-dr-m-szaja-z-dn-28-10-2026-r/",
-    "title": "SSA I st. I r. – przełożenie zajęć z przedmiotu Informatyka w administracji (dr M. Szaja) z dn. 28.10.2026 r.",
-    "ym": "2026-10",
-    "pub": "2026-10-27",
-    "text": "Informujemy, że zajęcia z przedmiotu Informatyka w administracji w dn. 28.10.2026 r. nie odbędą się i zostają przełożone na następujące terminy: grupa 1 – 19.11.2026 r. w godzinach 10.00 – 11.30, s. 17a Narutowicza (sala komputerowa) grupa 2 – 7.12.2026 r. w godzinach 11.00 – 12.30, s. 17a Narutowicza (sala komputerowa) grupa 3 – 19.11.2026 r. w godzinach 15.15 – 16.45, s. 17a Narutowicza (sala komputerowa)"
    }
   ],
   "zmiany": {
@@ -1022,57 +1029,27 @@
     {
      "type": "note",
      "date": "2026-10-08",
-     "post": 5,
+     "post": 7,
      "niska": true
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-28",
-     "start": "08:15",
-     "pl": "Informatyka w administracji",
-     "post": 9,
-     "posts": [
-      9
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-28",
-     "start": "10:00",
-     "pl": "Informatyka w administracji",
-     "post": 9,
-     "posts": [
-      9
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-28",
-     "start": "11:45",
-     "pl": "Informatyka w administracji",
-     "post": 9,
-     "posts": [
-      9
-     ]
     },
     {
      "type": "note",
      "date": "2026-11-03",
-     "post": 8
+     "post": 10
     },
     {
      "type": "note",
      "date": "2026-11-04",
-     "post": 2
+     "post": 4
     },
     {
      "type": "cancel",
      "date": "2026-11-04",
      "start": "10:00",
      "pl": "Podstawy prawoznawstwa",
-     "post": 7,
+     "post": 9,
      "posts": [
-      7
+      9
      ]
     },
     {
@@ -1080,22 +1057,6 @@
      "date": "2026-11-18",
      "start": "08:15",
      "pl": "Nauka administracji z elementami teorii organizacji i zarządzania",
-     "post": 4,
-     "posts": [
-      4
-     ]
-    },
-    {
-     "type": "note",
-     "date": "2026-11-25",
-     "post": 3,
-     "niska": true
-    },
-    {
-     "type": "cancel",
-     "date": "2026-12-01",
-     "start": "14:30",
-     "pl": "Mikroekonomia",
      "post": 6,
      "posts": [
       6
@@ -1103,8 +1064,24 @@
     },
     {
      "type": "note",
+     "date": "2026-11-25",
+     "post": 5,
+     "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-01",
+     "start": "14:30",
+     "pl": "Mikroekonomia",
+     "post": 8,
+     "posts": [
+      8
+     ]
+    },
+    {
+     "type": "note",
      "date": "2026-12-03",
-     "post": 1
+     "post": 3
     },
     {
      "type": "extra",
@@ -1116,16 +1093,28 @@
      "k": "CW",
      "p": "dr D. Skoczylas",
      "r": "s. 217",
-     "post": 4
+     "post": 6
+    },
+    {
+     "type": "extra",
+     "kind": "change",
+     "date": "2026-12-18",
+     "start": "10:30",
+     "end": "12:00",
+     "pl": "Techniki negocjacji i mediacji w administracji",
+     "k": "X",
+     "p": "dr E. Jędrzejewska",
+     "r": "s. 217",
+     "post": 0
     },
     {
      "type": "note",
      "date": "2027-01-19",
-     "post": 5,
+     "post": 7,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:14:13.352Z"
+  "updatedAt": "2026-12-02T00:06:31.986Z"
  }
 }

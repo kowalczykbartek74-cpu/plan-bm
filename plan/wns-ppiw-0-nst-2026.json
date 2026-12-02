@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
- "wersja": "55 plików zjazdów (15 dni)",
- "sha256": "80abc0b8dabc29171b05cda2f3eb87c27f86a08906014ada86e926e63925811e",
+ "wersja": "63 plików zjazdów (17 dni)",
+ "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
  "kierunek": "Pedagogika przedszkolna i wczesnoszkolna",
  "kierunekEn": "Preschool and Early School Education",
  "id": "wns-ppiw-0-nst-2026",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-27T15:04:17.928Z",
- "checkedAt": "2026-11-30T20:01:00.277Z",
+ "changedAt": "2026-12-01T23:51:21.461Z",
+ "checkedAt": "2026-12-01T23:51:21.461Z",
  "groups": {
   "PPIW1": {
    "odd": [
@@ -34,6 +34,20 @@
     },
     {
      "d": 4,
+     "pl": "Psychologia rozwojowa",
+     "k": "W",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr M. Bratos-Stępień",
+     "r": "online",
+     "dates": [
+      "2027-01-22"
+     ]
+    },
+    {
+     "d": 4,
      "pl": "Psychologia rozwoju osobistego",
      "k": "W",
      "time": [
@@ -45,6 +59,20 @@
      "n": "kod MS Teams: 3i8ykkd",
      "dates": [
       "2026-10-09"
+     ]
+    },
+    {
+     "d": 4,
+     "pl": "Psychologia rozwoju osobistego",
+     "k": "W",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr M. Bratos-Stepień",
+     "r": "online (MS Teams)",
+     "dates": [
+      "2027-01-29"
      ]
     },
     {
@@ -353,8 +381,9 @@
      ],
      "p": "dr M. Bratos-Stepień",
      "r": "online (MS Teams)",
+     "n": "kod MS Teams: 3i8ykkd",
      "dates": [
-      "2026-12-13"
+      "2027-01-24"
      ]
     },
     {
@@ -461,6 +490,20 @@
     },
     {
      "d": 4,
+     "pl": "Psychologia rozwojowa",
+     "k": "W",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr M. Bratos-Stępień",
+     "r": "online",
+     "dates": [
+      "2027-01-22"
+     ]
+    },
+    {
+     "d": 4,
      "pl": "Psychologia rozwoju osobistego",
      "k": "W",
      "time": [
@@ -472,6 +515,20 @@
      "n": "kod MS Teams: 3i8ykkd",
      "dates": [
       "2026-10-09"
+     ]
+    },
+    {
+     "d": 4,
+     "pl": "Psychologia rozwoju osobistego",
+     "k": "W",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr M. Bratos-Stepień",
+     "r": "online (MS Teams)",
+     "dates": [
+      "2027-01-29"
      ]
     },
     {
@@ -780,8 +837,9 @@
      ],
      "p": "dr M. Bratos-Stepień",
      "r": "online (MS Teams)",
+     "n": "kod MS Teams: 3i8ykkd",
      "dates": [
-      "2026-12-13"
+      "2027-01-24"
      ]
     },
     {

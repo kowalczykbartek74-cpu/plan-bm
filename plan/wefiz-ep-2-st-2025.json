@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T23:22:54.646Z",
- "checkedAt": "2026-11-30T20:02:03.734Z",
+ "checkedAt": "2026-12-01T23:52:19.458Z",
  "groups": {
   "EP2": {
    "odd": [
@@ -543,10 +543,25 @@
  },
  "dziekanat": {
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
-  "posts": [],
+  "posts": [
+   {
+    "url": "https://dos.usz.edu.pl/narutowicza/2026/12/m670-odwolanie-zajec-z-prof-ewa-kowalewska-w-dniu-09-12-2026-r/",
+    "title": "M670- odwołanie zajęć z prof. Ewą Kowalewską w dniu 09.12.2026 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Wykład z prawa dewizowego na kierunku ekonomiczno-prawnym II rok II stopień odbędzie się w dniu 4.12.2026 r . w godz. 10:00-10:45 , sala 115, Al. Piastów (zamiast 9.12.2026 r. )"
+   }
+  ],
   "zmiany": {
-   "EP2": []
+   "EP2": [
+    {
+     "type": "note",
+     "date": "2026-12-09",
+     "post": 0,
+     "niska": true
+    }
+   ]
   },
-  "updatedAt": "2026-11-19T14:14:25.823Z"
+  "updatedAt": "2026-12-02T00:00:32.979Z"
  }
 }

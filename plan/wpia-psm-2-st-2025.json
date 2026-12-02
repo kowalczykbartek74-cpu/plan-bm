@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-11-30T20:02:03.734Z",
+ "checkedAt": "2026-12-01T23:52:19.458Z",
  "groups": {
   "PSM2": {
    "odd": [
@@ -543,6 +543,20 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-dra-hab-w-staszewski-prof-us-w-dn-10-12-2026-r/",
+    "title": "Odwołane konsultacje dra hab. W. Staszewski, prof. US w dn. 10.12.2026 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że konsultacje dra hab. W. Staszewskiego, prof. US w dniu 10.12.2026 nie odbędą się."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/konsultacje-dydaktyczne-dr-hab-k-flagi-gieruszynskiej-prof-us-przeniesione-z-dn-25-11-2026/",
+    "title": "Konsultacje dydaktyczne dr hab. K. Flagi-Gieruszyńskiej, prof. US (przeniesione z dn. 25.11.2026)",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że konsultacje dr hab. K. Flagi-Gieruszyńskiej, prof. US które nie odbyły się 25.11.2026 odbędą się 8.12.2026 w godzinach 18.30 – 20.00"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/przelozenie-konsultacji-dydaktycznych-z-dn-1-12-2026-dr-hab-d-wacinkiewicz-prof-us/",
     "title": "Przełożenie konsultacji dydaktycznych z dn. 1.12.2026 (dr hab. D. Wacinkiewicz, prof. US)",
     "ym": "2026-11",
@@ -604,53 +618,14 @@
     "ym": "2026-10",
     "pub": "2026-10-30",
     "text": "Informujemy, że konsultacje dydaktyczne dr M. Jasińskiej w dniu 10.11.26 nie odbędą się i zostaną odrobione dnia 12.11.2026 r. w godzinach 10.00 – 10.45"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolane-konsultacje-dr-hab-a-kosinskiej-prof-us-w-dn-15-10-2026-r/",
-    "title": "Odwołane konsultacje dr hab. A. Kosińskiej, prof. US w dn. 15.10.2026 r.",
-    "ym": "2026-10",
-    "pub": "2026-10-15",
-    "text": "Informujemy, że konsultacje dr hab. A. Kosińskiej, prof. US w dniu 15.10.2026 r. nie odbędą się."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolane-konsultacje-dydaktyczne-dr-hab-e-cala-wacinkiewicz-prof-us-w-dniu-15-10-2026-r/",
-    "title": "Odwołane konsultacje dydaktyczne dr hab. E. Cała-Wacinkiewicz, prof. US w dniu 15.10.2026 r.",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Informujemy, że konsultacje dydaktyczne dr hab. E. Cała-Wacinkiewicz, prof. US w dniu 15.10.2026 r. nie odbędą się."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolane-konsultacje-dr-a-pyrzynskiej-w-dniu-15-10-2026-r/",
-    "title": "Odwołane konsultacje dr A. Pyrzyńskiej w dniu 15.10.2026 r.",
-    "ym": "2026-10",
-    "pub": "2026-10-12",
-    "text": "Informujemy, że konsultacje dr A. Pyrzyńskiej w dniu 15.10.2026 r. nie odbędą się."
    }
   ],
   "zmiany": {
    "PSM2": [
     {
      "type": "note",
-     "date": "2026-10-15",
-     "post": 9,
-     "niska": true
-    },
-    {
-     "type": "note",
-     "date": "2026-10-15",
-     "post": 10,
-     "niska": true
-    },
-    {
-     "type": "note",
-     "date": "2026-10-15",
-     "post": 11,
-     "niska": true
-    },
-    {
-     "type": "note",
      "date": "2026-11-12",
-     "post": 8,
+     "post": 10,
      "niska": true
     },
     {
@@ -658,9 +633,9 @@
      "date": "2026-11-18",
      "start": "10:00",
      "pl": "Cyberbezpieczeństwo w sektorze ochrony i bezpieczeństwa państwa - PDW",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5
+      7
      ]
     },
     {
@@ -673,19 +648,7 @@
      "k": "K",
      "p": "dr D. Skoczylas",
      "r": "s. 218",
-     "post": 5
-    },
-    {
-     "type": "note",
-     "date": "2026-11-26",
-     "post": 2,
-     "niska": true
-    },
-    {
-     "type": "note",
-     "date": "2026-11-26",
-     "post": 3,
-     "niska": true
+     "post": 7
     },
     {
      "type": "note",
@@ -695,18 +658,36 @@
     },
     {
      "type": "note",
-     "date": "2026-12-10",
+     "date": "2026-11-26",
+     "post": 5,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-11-26",
      "post": 6,
      "niska": true
     },
     {
      "type": "note",
-     "date": "2027-01-07",
+     "date": "2026-12-10",
      "post": 0,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-10",
+     "post": 8,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2027-01-07",
+     "post": 2,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-30T17:10:29.883Z"
+  "updatedAt": "2026-12-02T00:06:32.288Z"
  }
 }

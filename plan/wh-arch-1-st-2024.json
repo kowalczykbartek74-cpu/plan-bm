@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-11-30T20:00:59.645Z",
+ "checkedAt": "2026-12-01T23:51:20.614Z",
  "groups": {
   "ARCH3": {
    "odd": [
@@ -677,6 +677,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/prof-michal-kupiec-odwolanie-w-dniu-03-12-2026-r-wykladu-dziedzinowego-z-przedmiotu-miasto-fenomen-przestrzenny-i-spoleczny/",
+    "title": "prof. Michał Kupiec-odwołanie w dniu 03.12.2026 r. wykładu dziedzinowego z przedmiotu „Miasto – fenomen przestrzenny i społeczny”,",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Przekazuję informację o odwołaniu w dniu 03.12.2026 r. wykładu dziedzinowego z przedmiotu „Miasto – fenomen przestrzenny i społeczny”, prowadzonego przez prof. Michała Kupca."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/mgr-agnieszka-jakobiak-odwolanie-zajec-2/",
     "title": "mgr Agnieszka Jakóbiak- odwołanie zajęć",
     "ym": "2026-11",
@@ -696,7 +703,7 @@
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
@@ -704,9 +711,15 @@
      "date": "2026-12-03",
      "post": 0,
      "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-03",
+     "post": 1,
+     "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-27T15:10:17.073Z"
+  "updatedAt": "2026-12-02T00:03:11.384Z"
  }
 }

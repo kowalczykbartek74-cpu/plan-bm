@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-12T13:45:02.656Z",
- "checkedAt": "2026-11-30T20:00:59.645Z",
+ "checkedAt": "2026-12-01T23:51:20.614Z",
  "groups": {
   "GC2": {
    "odd": [
@@ -759,6 +759,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-jolanta-mazurkiewicz-sokolowska-prof-us-odwolanie-wykladu/",
+    "title": "dr hab. Jolanta Mazurkiewicz-Sokołowska, prof. US- odwołanie wykładu",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Szanowni Studenci, wykład ogólnouczelniany How do meanings emerge? w dniu 3.12.2026 został odwołany z przyczyn losowych. Termin odrobienia podam po ustaleniu ze studentami. Dziękuję i pozdrawiam, dr hab. Jolanta Mazurkiewicz-Sokołowska, prof. US"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/zmiana-terminu-zajec-pietrzyk-karol-mgr-2/",
     "title": "zmiana terminu zajęć-Pietrzyk Karol mgr",
     "ym": "2026-11",
@@ -792,27 +799,33 @@
     {
      "type": "note",
      "date": "2026-10-08",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-29",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 1
+     "post": 2
+    },
+    {
+     "type": "note",
+     "date": "2026-12-03",
+     "post": 0,
+     "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-07",
-     "post": 0
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:43:28.416Z"
+  "updatedAt": "2026-12-02T00:03:12.522Z"
  }
 }

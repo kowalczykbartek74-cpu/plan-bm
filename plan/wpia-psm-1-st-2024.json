@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-11-30T20:02:03.734Z",
+ "checkedAt": "2026-12-01T23:52:19.458Z",
  "groups": {
   "PSM3": {
    "odd": [
@@ -713,6 +713,27 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolany-dyzur-dydaktyczny-dra-s-kowalskiego-w-dniu-03-12-2026-r/",
+    "title": "Odwołany dyżur dydaktyczny dra S. Kowalskiego w dniu 03.12.2026 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że dyżur dydaktyczny dra S. Kowalskiego w dniu 03.12.2026 r. nie odbędzie się."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/psm-i-st-iii-rok-przelozenie-seminarium-dyplomowego-dr-s-kowalski/",
+    "title": "PSM I st. III rok – przełożenie seminarium dyplomowego (dr S.Kowalski)",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że seminarium dyplomowe dra S. Kowalskiego z dnia 03.12.2026 r. zostają przełożone na 15.01.2027 r. godz. 15.15, gab. 302 Narutowicza."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/psm-i-st-iii-rok-zaliczenie-z-przedmiotu-przestepczosc-gospodarcza-dr-s-kowalski/",
+    "title": "PSM I st. III rok – zaliczenie z przedmiotu Przestępczość gospodarcza (dr S. Kowalski)",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że zaliczenie z przedmiotu Przestępczość gospodarcza odbędzie się 11.12.26 r. o godzinie 15.15, sala 219 Narutowicza."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/psm-i-st-iii-r-zmiana-sali-w-dn-25-11-2026-r-zajecia-z-przedmiotu-typologia-broni/",
     "title": "PSM I st. III r. – zmiana sali w dn. 25.11.2026 r. (zajęcia z przedmiotu Typologia broni)",
     "ym": "2026-11",
@@ -732,27 +753,14 @@
     "ym": "2026-10",
     "pub": "2026-10-30",
     "text": "Informujemy, że konsultacje dydaktyczne dr M. Jasińskiej w dniu 10.11.26 nie odbędą się i zostaną odrobione dnia 12.11.2026 r. w godzinach 10.00 – 10.45"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolany-dyzur-dydaktyczny-dra-s-kowalskiego-w-dn-22-10-2026-r/",
-    "title": "Odwołany dyżur dydaktyczny dra S. Kowalskiego w dn. 22.10.2026 r.",
-    "ym": "2026-10",
-    "pub": "2026-10-22",
-    "text": "Informujemy, że dyżur dydaktyczny dra S. Kowalskiego w dniu 22.10.2026 r. nie odbędzie się."
    }
   ],
   "zmiany": {
    "PSM3": [
     {
      "type": "note",
-     "date": "2026-10-22",
-     "post": 3,
-     "niska": true
-    },
-    {
-     "type": "note",
      "date": "2026-10-30",
-     "post": 1
+     "post": 4
     },
     {
      "type": "extra",
@@ -764,7 +772,7 @@
      "k": "K",
      "p": "mgr W. Szelestowicz",
      "r": "s. 117",
-     "post": 0
+     "post": 3
     },
     {
      "type": "cancel",
@@ -772,13 +780,64 @@
      "start": "15:15",
      "pl": "Typologia broni",
      "moved": true,
-     "post": 0,
+     "post": 3,
      "posts": [
-      0
+      3
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-03",
+     "post": 0,
+     "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-03",
+     "start": "13:30",
+     "pl": "Seminarium dyplomowe",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-11",
+     "start": "11:45",
+     "pl": "Przestępczość gospodarcza",
+     "moved": true,
+     "post": 2,
+     "posts": [
+      2
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "change",
+     "date": "2026-12-11",
+     "start": "15:15",
+     "end": "16:45",
+     "pl": "Przestępczość gospodarcza",
+     "k": "K",
+     "p": "dr S. Kowalski",
+     "r": "s. 219",
+     "post": 2
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-15",
+     "start": "15:15",
+     "end": "16:45",
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "p": "dr hab. M. Tkaczuk, prof. US, dr K. Dąbrowski, dr E. Koniuszewska, dr S. Kowalski",
+     "r": "s. 302",
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-11-24T15:59:17.083Z"
+  "updatedAt": "2026-12-02T00:06:32.241Z"
  }
 }

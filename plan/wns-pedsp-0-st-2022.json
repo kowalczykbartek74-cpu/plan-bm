@@ -1,7 +1,7 @@
 {
- "source": "https://nsp.usz.edu.pl/wp-content/uploads/PEDSPEC-JM-14.pdf",
- "wersja": "PEDSPEC-JM-14.pdf",
- "sha256": "92c6a9486961ebaa572cdb49b7e09ebbcf056579e023ad6bb550fb669e4cbcf8",
+ "source": "https://nsp.usz.edu.pl/wp-content/uploads/PEDSPEC-JM-15.pdf",
+ "wersja": "PEDSPEC-JM-15.pdf",
+ "sha256": "a9c310cf3d3b940071a9b63862c89cc5fc02371884d514ec2562187ed489a1ea",
  "kierunek": "Pedagogika specjalna",
  "kierunekEn": "Special Education",
  "id": "wns-pedsp-0-st-2022",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-09T22:36:16.379Z",
- "checkedAt": "2026-11-30T20:01:00.277Z",
+ "changedAt": "2026-12-01T23:51:21.461Z",
+ "checkedAt": "2026-12-01T23:51:21.461Z",
  "groups": {
   "PEDSP5": {
    "odd": [
@@ -25,7 +25,7 @@
       "10:00",
       "13:15"
      ],
-     "p": "dr J. Bułąwa-Halasz",
+     "p": "dr J. Buława-Halasz",
      "r": "s. 51 ul. Ogińskiego 16-17",
      "n": "ost zaj w g. 11:45-13:15",
      "dates": [
@@ -38,6 +38,30 @@
       "2026-11-16",
       "2026-11-23",
       "2026-11-30"
+     ]
+    },
+    {
+     "d": 0,
+     "pl": "Komunikacja alternatywna i wspomagająca",
+     "k": "W",
+     "time": [
+      "10:00",
+      "13:15"
+     ],
+     "p": "dr hab. L. Konopska, prof. US",
+     "r": "s. 51 ul. Ogińskiego 16-17",
+     "n": "pierwsze zaj od g. 15:15",
+     "dates": [
+      "2026-11-30",
+      "2026-12-07",
+      "2026-12-14",
+      "2026-12-21",
+      "2026-12-28",
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-01-25",
+      "2027-02-01"
      ]
     },
     {
@@ -125,7 +149,7 @@
     },
     {
      "d": 3,
-     "pl": "Metody wspomagania rozwoju osób ze spektrum autyzmu",
+     "pl": "Metody wspomagające rozwój osób ze spektrum autyzmu",
      "k": "W",
      "time": [
       "11:45",
@@ -155,7 +179,7 @@
     },
     {
      "d": 3,
-     "pl": "Metody wspomagania rozwoju osób ze spektrum autyzmu",
+     "pl": "Metody wspomagające rozwój osób ze spektrum autyzmu",
      "k": "CW",
      "time": [
       "13:30",
@@ -215,7 +239,7 @@
       "10:00",
       "13:15"
      ],
-     "p": "dr J. Bułąwa-Halasz",
+     "p": "dr J. Buława-Halasz",
      "r": "s. 51 ul. Ogińskiego 16-17",
      "n": "ost zaj w g. 11:45-13:15",
      "dates": [
@@ -228,6 +252,30 @@
       "2026-11-16",
       "2026-11-23",
       "2026-11-30"
+     ]
+    },
+    {
+     "d": 0,
+     "pl": "Komunikacja alternatywna i wspomagająca",
+     "k": "W",
+     "time": [
+      "10:00",
+      "13:15"
+     ],
+     "p": "dr hab. L. Konopska, prof. US",
+     "r": "s. 51 ul. Ogińskiego 16-17",
+     "n": "pierwsze zaj od g. 15:15",
+     "dates": [
+      "2026-11-30",
+      "2026-12-07",
+      "2026-12-14",
+      "2026-12-21",
+      "2026-12-28",
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-18",
+      "2027-01-25",
+      "2027-02-01"
      ]
     },
     {
@@ -315,7 +363,7 @@
     },
     {
      "d": 3,
-     "pl": "Metody wspomagania rozwoju osób ze spektrum autyzmu",
+     "pl": "Metody wspomagające rozwój osób ze spektrum autyzmu",
      "k": "W",
      "time": [
       "11:45",
@@ -345,7 +393,7 @@
     },
     {
      "d": 3,
-     "pl": "Metody wspomagania rozwoju osób ze spektrum autyzmu",
+     "pl": "Metody wspomagające rozwój osób ze spektrum autyzmu",
      "k": "CW",
      "time": [
       "13:30",
@@ -604,7 +652,7 @@
      "type": "cancel",
      "date": "2026-11-26",
      "start": "11:45",
-     "pl": "Metody wspomagania rozwoju osób ze spektrum autyzmu",
+     "pl": "Metody wspomagające rozwój osób ze spektrum autyzmu",
      "post": 0,
      "posts": [
       0
@@ -612,6 +660,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-26T15:05:54.826Z"
+  "updatedAt": "2026-12-02T00:04:46.749Z"
  }
 }

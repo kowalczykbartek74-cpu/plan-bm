@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:37:44.669Z",
- "checkedAt": "2026-11-30T20:01:45.048Z",
+ "checkedAt": "2026-12-01T23:52:02.167Z",
  "groups": {
   "HYDRO3": {
    "odd": [
@@ -547,6 +547,20 @@
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/waska/2026/12/hydrobiology-1st-degree-3rd-year-environmental-policy-class-cancelled-on-2nd-dec/",
+    "title": "Hydrobiology 1st degree 3rd year – Environmental policy class cancelled on December 2nd",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Notice of Class Rescheduling. Please be informed that the Environmental Policy class scheduled for 2 December has been cancelled. The class will be rescheduled to: Date: 9 December Time: 13:30-15:00 Room: 102W We apologise for any inconvenience and thank you for your understanding."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/waska/2026/12/hydrobiology-1st-degree-3rd-year-change-of-class-time-on-december-1st/",
+    "title": "Hydrobiology 1st degree 3rd year – change of class time on December 1st",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Phylogeny of water organisms class moved to 3 PM"
+   },
+   {
     "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/11/wyklad-ogolnouczelniany-bioterrorism-dr-inz-j-skorupski/",
     "title": "wykład ogólnouczelniany-Bioterrorism-dr inż. J. Skorupski",
     "ym": "2026-11",
@@ -587,25 +601,25 @@
     {
      "type": "note",
      "date": "2026-10-13",
-     "post": 4,
+     "post": 6,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-14",
-     "post": 3,
+     "post": 5,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-14",
-     "post": 4,
+     "post": 6,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-03",
-     "post": 1
+     "post": 3
     },
     {
      "type": "extra",
@@ -617,10 +631,25 @@
      "k": "X",
      "p": "dr J. Skorupski",
      "r": "s. 112",
+     "post": 3
+    },
+    {
+     "type": "note",
+     "date": "2026-12-01",
      "post": 1
+    },
+    {
+     "type": "note",
+     "date": "2026-12-02",
+     "post": 0
+    },
+    {
+     "type": "note",
+     "date": "2026-12-09",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:32:06.204Z"
+  "updatedAt": "2026-12-02T00:06:31.678Z"
  }
 }

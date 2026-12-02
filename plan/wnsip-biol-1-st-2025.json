@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:37:44.669Z",
- "checkedAt": "2026-11-30T20:01:45.048Z",
+ "checkedAt": "2026-12-01T23:52:02.167Z",
  "groups": {
   "BIOL2": {
    "odd": [
@@ -1247,6 +1247,13 @@
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/waska/2026/12/odwolane-zajecia-z-dr-agata-poniewierska-baran-w-dniach-30-11-4-12-2026/",
+    "title": "Odwołane zajęcia z dr Agatą Poniewierską-Baran w dniach 30.11-4.12.2026",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "W tygodniu 30.11-4.12 odwołane zostaja następujące zajęcia: mikrobiologia [w] – biologia I st. 2 rok immunodiagnostyka [w] – mikrobiologia I st. 3 rok Microbiology of the aquatic environment [w] – hydrobiology I st. 2 rok diagnostyka bakteriologiczna [lb] GR.1 – mikrobiologia II st. 1 rok"
+   },
+   {
     "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/11/zajecia-z-fizjologii-zwierzat-w-dn-15-12-biologia-i-st-2-rok-odwolane/",
     "title": "zajęcia z fizjologii zwierząt w dn. 15.12. Biologia I st. 2 rok odwołane",
     "ym": "2026-11",
@@ -1289,9 +1296,9 @@
      "date": "2026-10-23",
      "start": "13:30",
      "pl": "Immunologia",
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
@@ -1299,9 +1306,9 @@
      "date": "2026-11-25",
      "start": "11:45",
      "pl": "Biochemia",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -1314,7 +1321,7 @@
      "k": "X",
      "p": "dr n. med. A. Nowakowska",
      "r": "s. 23a_F",
-     "post": 3,
+     "post": 4,
      "dup": true
     },
     {
@@ -1322,9 +1329,9 @@
      "date": "2026-11-25",
      "start": "15:15",
      "pl": "Biochemia",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -1337,7 +1344,7 @@
      "k": "X",
      "p": "dr n. med. A. Nowakowska",
      "r": "s. 30aF",
-     "post": 2
+     "post": 3
     },
     {
      "type": "extra",
@@ -1349,20 +1356,20 @@
      "k": "LAB",
      "p": "dr inż. E. Skotnicka",
      "r": ". 401",
-     "post": 0
+     "post": 1
     },
     {
      "type": "cancel",
      "date": "2026-12-15",
      "start": "13:30",
      "pl": "Fizjologia zwierząt",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     }
    ]
   },
-  "updatedAt": "2026-11-24T15:59:16.365Z"
+  "updatedAt": "2026-12-02T00:06:31.403Z"
  }
 }

@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "30.11.2026 13:38",
- "changedAt": "2026-11-08T20:22:01.747Z",
- "checkedAt": "2026-11-30T19:52:56.110Z",
+ "updated": "01.12.2026 14:16",
+ "changedAt": "2026-12-01T23:40:12.090Z",
+ "checkedAt": "2026-12-01T23:40:12.090Z",
  "groups": {
   "C671": {
    "odd": [
@@ -131,6 +131,18 @@
      "n": "Jednorazowo: 18.11.2026"
     },
     {
+     "d": 4,
+     "s": 3,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "p": "dr hab. prof. US Adam Stecyk",
+     "r": "sala SIL 145/146",
+     "dates": [
+      "2026-12-18"
+     ],
+     "n": "Jednorazowo: 18.12.2026"
+    },
+    {
      "d": 2,
      "s": 4,
      "pl": "Odrabianie zajęć",
@@ -140,6 +152,18 @@
       "2026-11-18"
      ],
      "n": "Jednorazowo: 18.11.2026"
+    },
+    {
+     "d": 4,
+     "s": 4,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "p": "dr hab. prof. US Adam Stecyk",
+     "r": "sala SIL 145/146",
+     "dates": [
+      "2026-12-18"
+     ],
+     "n": "Jednorazowo: 18.12.2026"
     },
     {
      "d": 0,
@@ -401,6 +425,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c671-21/",
+    "title": "GRUPA C671",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Dnia 11.12.2026 zostają odwołane zajęcia z dr hab. prof. US Adamem Stecyk. Termin odrobienia: 18.11.2026 godz. 13:45 sala SIL 145/146 Przełożenie zajęć z dnia 18.12. z godz. 8:15 na dzień 18.12 na godz. 15:30"
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c671-20/",
     "title": "GRUPA C671",
     "ym": "2026-10",
@@ -415,10 +446,23 @@
      "date": "2026-11-03",
      "start": "10:00",
      "pl": "Seminarium dyplomowe",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-11-18",
+     "start": "13:45",
+     "end": "15:15",
+     "pl": "Business intelligence",
+     "k": "LAB",
+     "p": "dr hab. prof. US Adam Stecyk",
+     "r": "s. SIL 145/146",
+     "post": 0,
+     "dup": true
     },
     {
      "type": "extra",
@@ -430,11 +474,21 @@
      "k": "S",
      "p": "dr hab. inż. prof. US Mariusz Borawski",
      "r": "s. 424",
-     "post": 0,
+     "post": 1,
      "dup": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-11",
+     "start": "8:15",
+     "pl": "Business intelligence",
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-11-19T14:09:22.580Z"
+  "updatedAt": "2026-12-01T23:54:25.358Z"
  }
 }

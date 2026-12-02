@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-30T20:02:03.734Z",
- "checkedAt": "2026-11-30T20:02:03.734Z",
+ "changedAt": "2026-12-01T23:52:19.458Z",
+ "checkedAt": "2026-12-01T23:52:19.458Z",
  "groups": {
   "PRAWO3": {
    "odd": [
@@ -2719,6 +2719,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-dra-hab-w-staszewski-prof-us-w-dn-10-12-2026-r/",
+    "title": "Odwołane konsultacje dra hab. W. Staszewski, prof. US w dn. 10.12.2026 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że konsultacje dra hab. W. Staszewskiego, prof. US w dniu 10.12.2026 nie odbędą się."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/ssp-iii-odwolanie-zajec-z-przedmiotu-podstawy-retoryki-i-erystyki-w-dn-26-11-2026-r/",
     "title": "SSP III – odwołanie zajęć z przedmiotu Podstawy retoryki i erystyki w dn. 26.11.2026 r.",
     "ym": "2026-11",
@@ -2787,59 +2794,39 @@
     "ym": "2026-10",
     "pub": "2026-10-28",
     "text": "Informujemy, że wyjątkowo w dn. 3.11.2026 r. ćwiczenia z przedmiotu Prawo samorządu terytorialnego dla grupy 2 i 6 odbędą się w sali 222 Narutowicza."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/ssp-termin-egzaminu-z-przedmiotu-prawo-handlowe-ii-prof-z-kuniewicz-dla-osob-ktorym-przysluguje-przystapienie-do-egzaminu/",
-    "title": "SSP – termin egzaminu z przedmiotu Prawo handlowe II (prof. Z. Kuniewicz) dla osób, którym przysługuje przystąpienie do egzaminu",
-    "ym": "2026-10",
-    "pub": "2026-10-15",
-    "text": "Informujemy, że egzamin z przedmiotu Prawo handlowe II dla osób, którym przysługuje jeszcze przystąpienie do egzaminu (w tym dla osób, które mają usprawiedliwione nieobecności) odbędzie się dnia 29.10.2026 r. o godzinie 11.00, sala 118 Narutowicza."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/ssp-iii-gr-7-zmiana-sali-cwiczenia-z-przedmiotu-prawo-cywilne-zobowiazania-i/",
-    "title": "SSP III (gr. 7) – zmiana sali – ćwiczenia z przedmiotu Prawo cywilne – zobowiązania I",
-    "ym": "2026-10",
-    "pub": "2026-10-12",
-    "text": "Uprzejmie informuję, że nastąpiła zmiana sali na ćwiczenia z przedmiotu Prawo cywilne – zobowiązania I (grupa 7) – ćwiczenia w poniedziałki. Zaktualizowany rozkład zajęć znajduje się na stronie: https://wpia.usz.edu.pl/rozklady-zajec/"
    }
   ],
   "zmiany": {
    "PRAWO3": [
     {
      "type": "note",
-     "date": "2026-10-29",
-     "post": 10,
-     "niska": true
-    },
-    {
-     "type": "note",
      "date": "2026-11-03",
-     "post": 9
+     "post": 10
     },
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 2
+     "post": 3
     },
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 7,
+     "post": 8,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-24",
-     "post": 4
+     "post": 5
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "14:30",
      "pl": "Prawo gospodarcze publiczne",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -2847,20 +2834,20 @@
      "date": "2026-11-24",
      "start": "16:15",
      "pl": "Postępowanie administracyjne i sądowoadministracyjne",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 0
+     "post": 1
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 6,
+     "post": 7,
      "niska": true
     },
     {
@@ -2873,12 +2860,12 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 220",
-     "post": 1
+     "post": 2
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 6,
+     "post": 7,
      "niska": true
     },
     {
@@ -2891,7 +2878,7 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 201",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -2902,10 +2889,10 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr A. Tomczyk",
-     "post": 5
+     "post": 6
     }
    ]
   },
-  "updatedAt": "2026-11-26T15:06:05.181Z"
+  "updatedAt": "2026-12-02T00:06:32.147Z"
  }
 }

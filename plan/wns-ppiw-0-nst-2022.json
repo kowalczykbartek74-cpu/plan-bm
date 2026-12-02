@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
- "wersja": "55 plików zjazdów (12 dni)",
- "sha256": "80abc0b8dabc29171b05cda2f3eb87c27f86a08906014ada86e926e63925811e",
+ "wersja": "63 plików zjazdów (14 dni)",
+ "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
  "kierunek": "Pedagogika przedszkolna i wczesnoszkolna",
  "kierunekEn": "Preschool and Early School Education",
  "id": "wns-ppiw-0-nst-2022",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-27T15:04:17.928Z",
- "checkedAt": "2026-11-30T20:01:00.277Z",
+ "changedAt": "2026-12-01T23:51:21.461Z",
+ "checkedAt": "2026-12-01T23:51:21.461Z",
  "groups": {
   "PPIW5": {
    "odd": [
@@ -98,6 +98,20 @@
      "r": "s. 53 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Tutoring",
+     "k": "CW",
+     "time": [
+      "08:15",
+      "11:30"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -227,6 +241,34 @@
     },
     {
      "d": 5,
+     "pl": "Ocenianie i ewaluacja procesu edukacyjnego w przedszkolu i kl. I-III",
+     "k": "W",
+     "time": [
+      "11:45",
+      "12:30"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Tutoring",
+     "k": "CW",
+     "time": [
+      "11:45",
+      "14:15"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 118 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-30"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Modele wspierania rozwoju małego dziecka",
      "k": "W",
      "time": [
@@ -250,6 +292,20 @@
      "p": "dr A. Draszkiewicz",
      "dates": [
       "2026-12-12"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Ocenianie i ewaluacja procesu edukacyjnego w przedszkolu i kl. I-III",
+     "k": "CW",
+     "time": [
+      "12:30",
+      "13:15"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -293,6 +349,20 @@
      "r": "s. 53 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "13:30",
+      "16:45"
+     ],
+     "p": "dr hab. L. Orzelska, prof. US",
+     "r": "s. 51 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -390,6 +460,20 @@
      "r": "s. 51 ul. Ogińskiego 16-17",
      "dates": [
       "2026-10-10"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Trudności i niepowodzenia szkolne uczniów w młodszym wieku szkolnym",
+     "k": "W",
+     "time": [
+      "17:00",
+      "17:45"
+     ],
+     "p": "mgr J. Majchrzak",
+     "r": "s. 53 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -524,7 +608,7 @@
      "k": "W",
      "time": [
       "11:45",
-      "16:00"
+      "15:00"
      ],
      "p": "mgr J. Majchrzak",
      "r": "s. 53 ul. Ogińskiego 16-17",
@@ -647,6 +731,20 @@
     },
     {
      "d": 5,
+     "pl": "Tutoring",
+     "k": "CW",
+     "time": [
+      "08:15",
+      "11:30"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Ocenianie i ewaluacja procesu edukacyjnego w przedszkolu i kl. I-III",
      "k": "W",
      "time": [
@@ -772,6 +870,34 @@
     },
     {
      "d": 5,
+     "pl": "Ocenianie i ewaluacja procesu edukacyjnego w przedszkolu i kl. I-III",
+     "k": "W",
+     "time": [
+      "11:45",
+      "12:30"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Tutoring",
+     "k": "CW",
+     "time": [
+      "11:45",
+      "14:15"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 118 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-30"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Modele wspierania rozwoju małego dziecka",
      "k": "W",
      "time": [
@@ -795,6 +921,20 @@
      "p": "dr A. Draszkiewicz",
      "dates": [
       "2026-12-12"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Ocenianie i ewaluacja procesu edukacyjnego w przedszkolu i kl. I-III",
+     "k": "CW",
+     "time": [
+      "12:30",
+      "13:15"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -838,6 +978,20 @@
      "r": "s. 53 ul. Ogińskiego 16-17",
      "dates": [
       "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "13:30",
+      "16:45"
+     ],
+     "p": "dr hab. L. Orzelska, prof. US",
+     "r": "s. 51 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -935,6 +1089,20 @@
      "r": "s. 51 ul. Ogińskiego 16-17",
      "dates": [
       "2026-10-10"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Trudności i niepowodzenia szkolne uczniów w młodszym wieku szkolnym",
+     "k": "W",
+     "time": [
+      "17:00",
+      "17:45"
+     ],
+     "p": "mgr J. Majchrzak",
+     "r": "s. 53 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -1069,7 +1237,7 @@
      "k": "W",
      "time": [
       "11:45",
-      "16:00"
+      "15:00"
      ],
      "p": "mgr J. Majchrzak",
      "r": "s. 53 ul. Ogińskiego 16-17",

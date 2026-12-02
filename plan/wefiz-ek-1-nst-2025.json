@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-74031e9868b3",
+ "wersja": "planynst-082cd4edd604",
  "kierunek": "Ekonomia",
  "kierunekEn": "Economics",
  "id": "wefiz-ek-1-nst-2025",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-09T22:31:18.542Z",
- "checkedAt": "2026-11-30T19:56:58.400Z",
+ "changedAt": "2026-12-01T23:47:18.940Z",
+ "checkedAt": "2026-12-01T23:47:18.940Z",
  "groups": {
   "B10": {
    "odd": [
@@ -364,6 +364,20 @@
       "15:30",
       "18:00"
      ],
+     "pl": "Ekonomia behawioralna",
+     "k": "CW",
+     "p": "dr hab. prof. US Piotr Szkudlarek",
+     "r": "s. S03 Mic.64",
+     "dates": [
+      "2026-12-12"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "15:30",
+      "18:00"
+     ],
      "pl": "Ekonomia sektora publicznego",
      "k": "W",
      "p": "dr hab. prof. US Danuta Miłaszewicz",
@@ -612,26 +626,26 @@
       "13:45",
       "16:15"
      ],
-     "pl": "Ekonomia behawioralna",
-     "k": "CW",
-     "p": "dr hab. prof. US Piotr Szkudlarek",
-     "r": "s. S017 Mic.64",
-     "dates": [
-      "2026-12-13"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "13:45",
-      "16:15"
-     ],
      "pl": "Międzynarodowe stosunki gospodarcze",
      "k": "CW",
      "p": "dr Ewa Bilewicz",
      "r": "s. S04/05 Mic.64",
      "dates": [
       "2026-11-29"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
+      "13:45",
+      "17:05"
+     ],
+     "pl": "Warsztaty badań ekonomicznych",
+     "k": "LAB",
+     "p": "dr Joanna Kowalik",
+     "r": "s. N103 lab Mic.64",
+     "dates": [
+      "2026-12-13"
      ]
     },
     {
@@ -646,20 +660,6 @@
      "r": "s. N08d lab Mic.64",
      "dates": [
       "2027-01-31"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "14:35",
-      "18:00"
-     ],
-     "pl": "Warsztaty badań ekonomicznych",
-     "k": "LAB",
-     "p": "dr Joanna Kowalik",
-     "r": "s. N103 lab Mic.64",
-     "dates": [
-      "2026-12-06"
      ]
     },
     {
@@ -1026,6 +1026,20 @@
       "15:30",
       "18:00"
      ],
+     "pl": "Ekonomia behawioralna",
+     "k": "CW",
+     "p": "dr hab. prof. US Piotr Szkudlarek",
+     "r": "s. S03 Mic.64",
+     "dates": [
+      "2026-12-12"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "15:30",
+      "18:00"
+     ],
      "pl": "Ekonomia sektora publicznego",
      "k": "W",
      "p": "dr hab. prof. US Danuta Miłaszewicz",
@@ -1274,26 +1288,26 @@
       "13:45",
       "16:15"
      ],
-     "pl": "Ekonomia behawioralna",
-     "k": "CW",
-     "p": "dr hab. prof. US Piotr Szkudlarek",
-     "r": "s. S017 Mic.64",
-     "dates": [
-      "2026-12-13"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "13:45",
-      "16:15"
-     ],
      "pl": "Międzynarodowe stosunki gospodarcze",
      "k": "CW",
      "p": "dr Ewa Bilewicz",
      "r": "s. S04/05 Mic.64",
      "dates": [
       "2026-11-29"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
+      "13:45",
+      "17:05"
+     ],
+     "pl": "Warsztaty badań ekonomicznych",
+     "k": "LAB",
+     "p": "dr Joanna Kowalik",
+     "r": "s. N103 lab Mic.64",
+     "dates": [
+      "2026-12-13"
      ]
     },
     {
@@ -1308,20 +1322,6 @@
      "r": "s. N08d lab Mic.64",
      "dates": [
       "2027-01-31"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "14:35",
-      "18:00"
-     ],
-     "pl": "Warsztaty badań ekonomicznych",
-     "k": "LAB",
-     "p": "dr Joanna Kowalik",
-     "r": "s. N103 lab Mic.64",
-     "dates": [
-      "2026-12-06"
      ]
     },
     {

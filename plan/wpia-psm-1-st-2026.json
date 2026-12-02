@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-11-30T20:02:03.734Z",
+ "checkedAt": "2026-12-01T23:52:19.458Z",
  "groups": {
   "PSM1": {
    "odd": [
@@ -869,6 +869,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/psm-i-st-i-rok-zaliczenie-z-przedmiotu-spoleczenstwo-obywatelskie-dr-k-dabrowski/",
+    "title": "PSM I st. I rok – zaliczenie z przedmiotu Społeczeństwo obywatelskie (dr K. Dąbrowski)",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Informujemy, że zaliczenie z przedmiotu Społeczeństwo obywatelskie odbędzie się 15.12.26 r. o godzinie 12.30, sala 222 Narutowicza."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/psm-ist-i-rok-przelozenie-wykladu-z-przedmiotu-stany-nadzwyczajne-z-dnia-17-12-2026-dr-a-pyrzynska/",
     "title": "PSM Ist. I rok – przełożenie wykładu z przedmiotu stany nadzwyczajne z dnia 17.12.2026 (dr A. Pyrzyńska)",
     "ym": "2026-11",
@@ -916,36 +923,23 @@
     "ym": "2026-10",
     "pub": "2026-10-30",
     "text": "Informujemy, że wyjątkowo w dn. 30.X zajęcia z przedmiotu Podstawy prawoznawstwa odbędą się w sali 219 Narutowicza"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolane-konsultacje-dr-a-pyrzynskiej-w-dniu-15-10-2026-r/",
-    "title": "Odwołane konsultacje dr A. Pyrzyńskiej w dniu 15.10.2026 r.",
-    "ym": "2026-10",
-    "pub": "2026-10-12",
-    "text": "Informujemy, że konsultacje dr A. Pyrzyńskiej w dniu 15.10.2026 r. nie odbędą się."
    }
   ],
   "zmiany": {
    "PSM1": [
     {
      "type": "note",
-     "date": "2026-10-15",
-     "post": 7,
-     "niska": true
-    },
-    {
-     "type": "note",
      "date": "2026-10-30",
-     "post": 6
+     "post": 7
     },
     {
      "type": "cancel",
      "date": "2026-11-03",
      "start": "08:15",
      "pl": "Podstawy prawoznawstwa",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -953,15 +947,15 @@
      "date": "2026-11-20",
      "start": "13:45",
      "pl": "Podstawy prawoznawstwa",
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
@@ -969,9 +963,9 @@
      "date": "2026-11-26",
      "start": "13:30",
      "pl": "Filozofia prawa",
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
@@ -979,19 +973,31 @@
      "date": "2026-12-15",
      "start": "10:00",
      "pl": "Źródła prawa",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
+    },
+    {
+     "type": "extra",
+     "kind": "change",
+     "date": "2026-12-15",
+     "start": "12:30",
+     "end": "14:00",
+     "pl": "Społeczeństwo obywatelskie",
+     "k": "W",
+     "p": "dr K. Dąbrowski",
+     "r": "s. 222",
+     "post": 0
     },
     {
      "type": "cancel",
      "date": "2026-12-17",
      "start": "10:00",
      "pl": "Stany nadzwyczajne",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -1004,7 +1010,7 @@
      "k": "W",
      "p": "dr A. Pyrzyńska",
      "r": "s. 222",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -1016,10 +1022,10 @@
      "k": "W",
      "p": "dr A. Pyrzyńska",
      "r": "s. 222",
-     "post": 1
+     "post": 2
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:43:47.498Z"
+  "updatedAt": "2026-12-02T00:06:32.272Z"
  }
 }

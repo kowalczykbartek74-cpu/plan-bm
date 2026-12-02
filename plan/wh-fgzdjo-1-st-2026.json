@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-30T16:56:08.984Z",
- "checkedAt": "2026-11-30T20:00:59.645Z",
+ "checkedAt": "2026-12-01T23:51:20.614Z",
  "groups": {
   "FGZDJO1": {
    "odd": [
@@ -1365,6 +1365,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-ramona-funke-odwolanie-zajec-5/",
+    "title": "mgr Ramona Funke-odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Szanowni Studenci, zajęcia w tym tygodniu z mgr Ramoną Funke zostały odwołane z powodu choroby."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-katarzyna-sztandarska-odrobienie-zajec/",
     "title": "dr Katarzyna Sztandarska- odrobienie zajęć",
     "ym": "2026-11",
@@ -1433,7 +1440,7 @@
     {
      "type": "note",
      "date": "2026-10-07",
-     "post": 8,
+     "post": 9,
      "niska": true
     },
     {
@@ -1446,7 +1453,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 7
+     "post": 8
     },
     {
      "type": "extra",
@@ -1458,7 +1465,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 7
+     "post": 8
     },
     {
      "type": "cancel",
@@ -1466,9 +1473,9 @@
      "start": "17:00",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 7,
+     "post": 8,
      "posts": [
-      7
+      8
      ]
     },
     {
@@ -1477,15 +1484,15 @@
      "start": "18:45",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 7,
+     "post": 8,
      "posts": [
-      7
+      8
      ]
     },
     {
      "type": "note",
      "date": "2026-11-19",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
@@ -1498,7 +1505,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -1510,7 +1517,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 0
+     "post": 1
     },
     {
      "type": "cancel",
@@ -1518,9 +1525,9 @@
      "start": "17:00",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -1529,13 +1536,13 @@
      "start": "18:45",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     }
    ]
   },
-  "updatedAt": "2026-11-30T17:07:42.287Z"
+  "updatedAt": "2026-12-02T00:03:11.980Z"
  }
 }

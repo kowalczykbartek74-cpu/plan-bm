@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-18T13:57:56.018Z",
- "checkedAt": "2026-11-30T20:00:59.645Z",
+ "checkedAt": "2026-12-01T23:51:20.614Z",
  "groups": {
   "ARCH2": {
    "odd": [
@@ -727,6 +727,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/prof-michal-kupiec-odwolanie-w-dniu-03-12-2026-r-wykladu-dziedzinowego-z-przedmiotu-miasto-fenomen-przestrzenny-i-spoleczny/",
+    "title": "prof. Michał Kupiec-odwołanie w dniu 03.12.2026 r. wykładu dziedzinowego z przedmiotu „Miasto – fenomen przestrzenny i społeczny”,",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Przekazuję informację o odwołaniu w dniu 03.12.2026 r. wykładu dziedzinowego z przedmiotu „Miasto – fenomen przestrzenny i społeczny”, prowadzonego przez prof. Michała Kupca."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/10/dr-frithjof-strauss-zastepstwo-dla-lektoratu-dla-kierunkow-itaarchhistsmdiksfilo/",
     "title": "dr Frithjof Strauss- zastępstwo dla lektoratu dla kierunków: ITA+ARCH+HIST+SM+DiKS+FILO",
     "ym": "2026-10",
@@ -735,8 +742,15 @@
    }
   ],
   "zmiany": {
-   "ARCH2": []
+   "ARCH2": [
+    {
+     "type": "note",
+     "date": "2026-12-03",
+     "post": 0,
+     "niska": true
+    }
+   ]
   },
-  "updatedAt": "2026-11-09T18:07:27.515Z"
+  "updatedAt": "2026-12-02T00:03:11.431Z"
  }
 }

@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:48:25.524Z",
- "checkedAt": "2026-11-30T20:00:59.645Z",
+ "checkedAt": "2026-12-01T23:51:20.614Z",
  "groups": {
   "BSK1": {
    "odd": [
@@ -631,6 +631,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/prof-michal-kupiec-odwolanie-w-dniu-03-12-2026-r-wykladu-dziedzinowego-z-przedmiotu-miasto-fenomen-przestrzenny-i-spoleczny/",
+    "title": "prof. Michał Kupiec-odwołanie w dniu 03.12.2026 r. wykładu dziedzinowego z przedmiotu „Miasto – fenomen przestrzenny i społeczny”,",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Przekazuję informację o odwołaniu w dniu 03.12.2026 r. wykładu dziedzinowego z przedmiotu „Miasto – fenomen przestrzenny i społeczny”, prowadzonego przez prof. Michała Kupca."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/mgr-aleksandra-majewicz-odrobienie-zajec/",
     "title": "mgr Aleksandra Majewicz-odrobienie zajęć",
     "ym": "2026-11",
@@ -653,9 +660,9 @@
      "start": "17:00",
      "pl": "Literackie antropologie życia codziennego",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -668,10 +675,10 @@
      "k": "K",
      "p": "mgr Aleksandra Majewicz",
      "r": "s. 304",
-     "post": 0
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:29:59.360Z"
+  "updatedAt": "2026-12-02T00:03:11.508Z"
  }
 }

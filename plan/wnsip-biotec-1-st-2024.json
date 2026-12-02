@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:37:44.669Z",
- "checkedAt": "2026-11-30T20:01:45.048Z",
+ "checkedAt": "2026-12-01T23:52:02.167Z",
  "groups": {
   "BIOTEC3": {
    "odd": [
@@ -1011,6 +1011,20 @@
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/waska/2026/12/biotechnologia-i-st-3-rok-odwolane-cwiczenia-z-imunologii-w-dniu-3-12-2026/",
+    "title": "Biotechnologia I st. 3 rok – odwołane ćwiczenia z imunologii w dniu 3.12.2026",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Drodzy, w związku z pełnieniem innych obowiązków służbowych, zajęcia w dn. 3 grudnia zostają odwołane. Zajęcia zostaną odrobione w dniu 7 grudnia o godz. 10:00 w sali 109F. mgr Filip Lewandowski"
+   },
+   {
+    "url": "https://dos.usz.edu.pl/waska/2026/12/biotechnologia-i-st-3-rok-odwolany-wyklad-z-prof-us-m-soroka-w-dniu-2-grudnia/",
+    "title": "Biotechnologia I st. 3 rok – odwołany wykład z prof US M. Soroką w dniu 2 grudnia",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Szanowni Studenci, 25 listopada nie odbył się nasz wykład, ponieważ uczestniczyłam w konferencji (informacja o konferencji była na drzwiach naszego Instytutu). Ten wykład odrabiamy 9 grudnia w naszym terminie i sali, jak dotychczas. Dnia 2 grudnia z powodu rodzinnego pogrzebu muszę odwołać wykład, ale odrabiamy go 10 grudnia o 11:30 w sali 104. Termin sprawdziłam w sekcji kształcenia i nie koliduje z Waszymi innymi zajęciami. Do zobaczenia 9 grudnia, M. Soroka"
+   },
+   {
     "url": "https://dos.usz.edu.pl/waska/2026/11/biotechnologia-i-st-3-rok-przelozone-zajecia-biofarmaceutyki-w-endokrynologii-z-dr-ewa-skotnicka/",
     "title": "Biotechnologia I st. 3 rok – przełożone zajęcia – biofarmaceutyki w endokrynologii z dr Ewą Skotnicką",
     "ym": "2026-11",
@@ -1067,9 +1081,9 @@
      "date": "2026-10-19",
      "start": "10:00",
      "pl": "Zarys histologii i organografii roślin",
-     "post": 4,
+     "post": 6,
      "posts": [
-      4
+      6
      ]
     },
     {
@@ -1077,9 +1091,9 @@
      "date": "2026-10-19",
      "start": "11:45",
      "pl": "Zarys histologii i organografii roślin",
-     "post": 4,
+     "post": 6,
      "posts": [
-      4
+      6
      ]
     },
     {
@@ -1087,9 +1101,9 @@
      "date": "2026-10-20",
      "start": "10:00",
      "pl": "Immunologia",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5
+      7
      ]
     },
     {
@@ -1097,9 +1111,9 @@
      "date": "2026-10-27",
      "start": "10:00",
      "pl": "Immunologia",
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
@@ -1111,17 +1125,49 @@
      "pl": "Immunologia",
      "k": "X",
      "p": "Prof. P. Niedźwiedzka-Rystwej",
-     "post": 6
+     "post": 8
     },
     {
      "type": "cancel",
      "date": "2026-11-25",
      "start": "10:00",
      "pl": "Diagnostyka molekularna w medycynie",
+     "post": 3,
+     "posts": [
+      3
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-02",
+     "start": "10:00",
+     "pl": "Diagnostyka molekularna w medycynie",
      "post": 1,
      "posts": [
       1
      ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-03",
+     "start": "13:15",
+     "pl": "Immunologia",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-07",
+     "start": "10:00",
+     "end": "11:30",
+     "pl": "Immunologia",
+     "k": "LAB",
+     "p": "mgr F. Lewandowski",
+     "r": "s. 109F",
+     "post": 0
     },
     {
      "type": "extra",
@@ -1132,7 +1178,7 @@
      "pl": "Diagnostyka molekularna w medycynie",
      "k": "W",
      "p": "prof US dr hab M. Soroka",
-     "post": 1,
+     "post": 3,
      "dup": true
     },
     {
@@ -1144,16 +1190,28 @@
      "pl": "Epigenetyka",
      "k": "LAB",
      "p": "dr A. Kalinka",
-     "post": 2
+     "post": 4
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-10",
+     "start": "11:30",
+     "end": "13:00",
+     "pl": "Diagnostyka molekularna w medycynie",
+     "k": "W",
+     "p": "prof US dr hab M. Soroka",
+     "r": "s. 104",
+     "post": 1
     },
     {
      "type": "cancel",
      "date": "2026-12-15",
      "start": "08:15",
      "pl": "Biofarmaceutyki w endokrynologii",
-     "post": 0,
+     "post": 2,
      "posts": [
-      0
+      2
      ]
     },
     {
@@ -1161,13 +1219,13 @@
      "date": "2026-12-15",
      "start": "10:00",
      "pl": "Biofarmaceutyki w endokrynologii",
-     "post": 0,
+     "post": 2,
      "posts": [
-      0
+      2
      ]
     }
    ]
   },
-  "updatedAt": "2026-11-24T15:59:16.401Z"
+  "updatedAt": "2026-12-02T00:06:31.443Z"
  }
 }

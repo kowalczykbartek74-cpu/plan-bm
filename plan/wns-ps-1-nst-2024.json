@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
- "wersja": "55 plików zjazdów (19 dni)",
- "sha256": "295997e2133a9fbcea028ffc5a80ce1347a569fb91c9c8088e242da91a04d6f1",
+ "wersja": "63 plików zjazdów (23 dni)",
+ "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
  "kierunek": "Praca socjalna",
  "kierunekEn": "Social Work",
  "id": "wns-ps-1-nst-2024",
@@ -12,11 +12,25 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-26T16:44:17.644Z",
- "checkedAt": "2026-11-30T20:01:00.277Z",
+ "changedAt": "2026-12-01T23:51:21.461Z",
+ "checkedAt": "2026-12-01T23:51:21.461Z",
  "groups": {
   "PS3": {
    "odd": [
+    {
+     "d": 4,
+     "pl": "Patologie społeczne",
+     "k": "W",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr P. Popek",
+     "r": "online",
+     "dates": [
+      "2027-01-29"
+     ]
+    },
     {
      "d": 4,
      "pl": "Pedagogika resocjalizacyjna",
@@ -60,6 +74,34 @@
      "n": "kod MS Teams: 3nfhdob",
      "dates": [
       "2027-01-08"
+     ]
+    },
+    {
+     "d": 4,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr E. Sielicka",
+     "r": "s. 116 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-22"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Patologie społeczne",
+     "k": "W",
+     "time": [
+      "08:15",
+      "12:30"
+     ],
+     "p": "drP. Popek",
+     "r": "online",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -359,6 +401,20 @@
     },
     {
      "d": 5,
+     "pl": "Patologie społeczne",
+     "k": "CW",
+     "time": [
+      "17:45",
+      "19:30"
+     ],
+     "p": "dr P. Popek",
+     "r": "s. 100 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Poradnictwo socjalne",
      "k": "CW",
      "time": [
@@ -458,6 +514,20 @@
     },
     {
      "d": 6,
+     "pl": "Patologie społeczne",
+     "k": "CW",
+     "time": [
+      "09:00",
+      "11:30"
+     ],
+     "p": "dr P. Popek",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Poradnictwo socjalne",
      "k": "W",
      "time": [
@@ -515,6 +585,20 @@
     },
     {
      "d": 6,
+     "pl": "Język angielski",
+     "k": "CW",
+     "time": [
+      "11:45",
+      "14:15"
+     ],
+     "p": "mgr M. Schneider, mgr J. Stankiewicz-Rycielska",
+     "r": "s. 2 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Język niemiecki",
      "k": "CW",
      "time": [
@@ -552,7 +636,8 @@
      "p": "mgr Magdalenę Kisiel",
      "r": "s. ul. Narutowicza 17A",
      "dates": [
-      "2026-12-13"
+      "2026-12-13",
+      "2027-01-31"
      ]
     },
     {
@@ -599,20 +684,6 @@
     },
     {
      "d": 6,
-     "pl": "Patologie społeczne",
-     "k": "CW",
-     "time": [
-      "14:15",
-      "17:45"
-     ],
-     "p": "dr P. Popek",
-     "r": "s. 100 ul. Ogińskiego 16-17",
-     "dates": [
-      "2027-01-10"
-     ]
-    },
-    {
-     "d": 6,
      "pl": "Seminarium dyplomowe",
      "k": "S",
      "time": [
@@ -622,13 +693,28 @@
      "p": "dr E. Sielicka",
      "r": "s. 116 ul. Ogińskiego 16-17",
      "dates": [
-      "2026-12-13"
+      "2026-12-13",
+      "2027-01-31"
      ]
     }
    ],
    "even": [
     {
      "d": 4,
+     "pl": "Patologie społeczne",
+     "k": "W",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr P. Popek",
+     "r": "online",
+     "dates": [
+      "2027-01-29"
+     ]
+    },
+    {
+     "d": 4,
      "pl": "Pedagogika resocjalizacyjna",
      "k": "W",
      "time": [
@@ -670,6 +756,34 @@
      "n": "kod MS Teams: 3nfhdob",
      "dates": [
       "2027-01-08"
+     ]
+    },
+    {
+     "d": 4,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "16:00",
+      "20:15"
+     ],
+     "p": "dr E. Sielicka",
+     "r": "s. 116 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-22"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Patologie społeczne",
+     "k": "W",
+     "time": [
+      "08:15",
+      "12:30"
+     ],
+     "p": "drP. Popek",
+     "r": "online",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -969,6 +1083,20 @@
     },
     {
      "d": 5,
+     "pl": "Patologie społeczne",
+     "k": "CW",
+     "time": [
+      "17:45",
+      "19:30"
+     ],
+     "p": "dr P. Popek",
+     "r": "s. 100 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Poradnictwo socjalne",
      "k": "CW",
      "time": [
@@ -1068,6 +1196,20 @@
     },
     {
      "d": 6,
+     "pl": "Patologie społeczne",
+     "k": "CW",
+     "time": [
+      "09:00",
+      "11:30"
+     ],
+     "p": "dr P. Popek",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Poradnictwo socjalne",
      "k": "W",
      "time": [
@@ -1125,6 +1267,20 @@
     },
     {
      "d": 6,
+     "pl": "Język angielski",
+     "k": "CW",
+     "time": [
+      "11:45",
+      "14:15"
+     ],
+     "p": "mgr M. Schneider, mgr J. Stankiewicz-Rycielska",
+     "r": "s. 2 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Język niemiecki",
      "k": "CW",
      "time": [
@@ -1162,7 +1318,8 @@
      "p": "mgr Magdalenę Kisiel",
      "r": "s. ul. Narutowicza 17A",
      "dates": [
-      "2026-12-13"
+      "2026-12-13",
+      "2027-01-31"
      ]
     },
     {
@@ -1209,20 +1366,6 @@
     },
     {
      "d": 6,
-     "pl": "Patologie społeczne",
-     "k": "CW",
-     "time": [
-      "14:15",
-      "17:45"
-     ],
-     "p": "dr P. Popek",
-     "r": "s. 100 ul. Ogińskiego 16-17",
-     "dates": [
-      "2027-01-10"
-     ]
-    },
-    {
-     "d": 6,
      "pl": "Seminarium dyplomowe",
      "k": "S",
      "time": [
@@ -1232,7 +1375,8 @@
      "p": "dr E. Sielicka",
      "r": "s. 116 ul. Ogińskiego 16-17",
      "dates": [
-      "2026-12-13"
+      "2026-12-13",
+      "2027-01-31"
      ]
     }
    ]

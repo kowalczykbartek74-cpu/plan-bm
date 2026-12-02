@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-11-30T20:02:03.734Z",
+ "checkedAt": "2026-12-01T23:52:19.458Z",
  "groups": {
   "EP1": {
    "odd": [
@@ -325,6 +325,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolanm570-odwolanie-zajec-z-prof-andrzejem-balabanem-w-dniu-02-12-2026-r-ie-wykladu/",
+    "title": "Grupa M570- odwołanie zajęć z prof. Andrzejem Bałabanem w dniu 02.12.2026 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-01",
+    "text": "Wykład z przedmiotu „ Źródła prawa polskiego i międzynarodowego ” z prof. Andrzejem Bałabanem na kierunku ekonomiczno-prawnym I rok II stopień ( grupa M570 ) w dniu 02.12.2026 r. zostaje odwołany ."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/odwolane-konsultacje-dydaktyczne-dra-hab-o-boguckiego-prof-us-w-dniu-26-11-2026-r/",
     "title": "Odwołane konsultacje dydaktyczne dra hab. O. Boguckiego, prof. US w dniu 26.11.2026 r.",
     "ym": "2026-11",
@@ -346,13 +353,19 @@
      "date": "2026-11-25",
      "start": "11:00",
      "pl": "Wykładnia prawa",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-02",
+     "post": 0,
+     "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:09:48.880Z"
+  "updatedAt": "2026-12-02T00:00:32.988Z"
  }
 }

@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
- "wersja": "55 plików zjazdów (15 dni)",
- "sha256": "295997e2133a9fbcea028ffc5a80ce1347a569fb91c9c8088e242da91a04d6f1",
+ "wersja": "63 plików zjazdów (18 dni)",
+ "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
  "kierunek": "Pedagogika resocjalizacyjna",
  "kierunekEn": "Rehabilitation Pedagogy",
  "id": "wns-reso-1-nst-2025",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-26T16:44:17.644Z",
- "checkedAt": "2026-11-30T20:01:00.277Z",
+ "changedAt": "2026-12-01T23:51:21.461Z",
+ "checkedAt": "2026-12-01T23:51:21.461Z",
  "groups": {
   "RESO2": {
    "odd": [
@@ -28,7 +28,8 @@
      "p": "dr P. Popek",
      "r": "online (MS Teams)",
      "dates": [
-      "2026-11-20"
+      "2026-11-20",
+      "2027-01-22"
      ]
     },
     {
@@ -131,6 +132,20 @@
     },
     {
      "d": 5,
+     "pl": "Warsztaty umiejetności wychowawczych i terapeutycznych",
+     "k": "W",
+     "time": [
+      "09:00",
+      "12:30"
+     ],
+     "p": "dr U. Kazubowska",
+     "r": "s. 117 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Metodyka rozwijania kompetencji społecznych w resocjalizacji",
      "k": "CW",
      "time": [
@@ -211,6 +226,20 @@
      "r": "s. 52 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-07"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Warsztaty umiejetności wychowawczych i terapeutycznych",
+     "k": "CW",
+     "time": [
+      "12:30",
+      "16:00"
+     ],
+     "p": "dr U. Kazubowska",
+     "r": "s. 117 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -326,6 +355,33 @@
     },
     {
      "d": 5,
+     "pl": "Warsztaty pracy kuratora sądowego",
+     "k": "W",
+     "time": [
+      "16:00",
+      "16:45"
+     ],
+     "p": "dr P. Popek",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Problemy niedostosowania społecznego",
+     "k": "W",
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "p": "dr P. Popek",
+     "r": "s. 117 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Profilaktyka społeczna",
      "k": "CW",
      "time": [
@@ -392,7 +448,8 @@
      "r": "s. 2 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-22",
-      "2027-01-10"
+      "2027-01-10",
+      "2027-01-31"
      ]
     },
     {
@@ -481,6 +538,20 @@
     },
     {
      "d": 6,
+     "pl": "Warsztaty umiejetności wychowawczych i terapeutycznych",
+     "k": "CW",
+     "time": [
+      "11:45",
+      "13:15"
+     ],
+     "p": "dr u. Kazubowska",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Profilaktyka społeczna",
      "k": "CW",
      "time": [
@@ -491,6 +562,20 @@
      "r": "s. 51 ul. Ogińskiego 16-17",
      "dates": [
       "2026-10-25"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Warsztaty umiejetności wychowawczych i terapeutycznych",
+     "k": "W",
+     "time": [
+      "13:30",
+      "14:15"
+     ],
+     "p": "dr u. Kazubowska",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
      ]
     },
     {
@@ -576,7 +661,8 @@
      "p": "dr P. Popek",
      "r": "online (MS Teams)",
      "dates": [
-      "2026-11-20"
+      "2026-11-20",
+      "2027-01-22"
      ]
     },
     {
@@ -679,6 +765,20 @@
     },
     {
      "d": 5,
+     "pl": "Warsztaty umiejetności wychowawczych i terapeutycznych",
+     "k": "W",
+     "time": [
+      "09:00",
+      "12:30"
+     ],
+     "p": "dr U. Kazubowska",
+     "r": "s. 117 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Metodyka rozwijania kompetencji społecznych w resocjalizacji",
      "k": "CW",
      "time": [
@@ -759,6 +859,20 @@
      "r": "s. 52 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-07"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Warsztaty umiejetności wychowawczych i terapeutycznych",
+     "k": "CW",
+     "time": [
+      "12:30",
+      "16:00"
+     ],
+     "p": "dr U. Kazubowska",
+     "r": "s. 117 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -874,6 +988,33 @@
     },
     {
      "d": 5,
+     "pl": "Warsztaty pracy kuratora sądowego",
+     "k": "W",
+     "time": [
+      "16:00",
+      "16:45"
+     ],
+     "p": "dr P. Popek",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Problemy niedostosowania społecznego",
+     "k": "W",
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "p": "dr P. Popek",
+     "r": "s. 117 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-23"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Profilaktyka społeczna",
      "k": "CW",
      "time": [
@@ -940,7 +1081,8 @@
      "r": "s. 2 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-22",
-      "2027-01-10"
+      "2027-01-10",
+      "2027-01-31"
      ]
     },
     {
@@ -1029,6 +1171,20 @@
     },
     {
      "d": 6,
+     "pl": "Warsztaty umiejetności wychowawczych i terapeutycznych",
+     "k": "CW",
+     "time": [
+      "11:45",
+      "13:15"
+     ],
+     "p": "dr u. Kazubowska",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Profilaktyka społeczna",
      "k": "CW",
      "time": [
@@ -1039,6 +1195,20 @@
      "r": "s. 51 ul. Ogińskiego 16-17",
      "dates": [
       "2026-10-25"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Warsztaty umiejetności wychowawczych i terapeutycznych",
+     "k": "W",
+     "time": [
+      "13:30",
+      "14:15"
+     ],
+     "p": "dr u. Kazubowska",
+     "r": "s. 50 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
      ]
     },
     {
