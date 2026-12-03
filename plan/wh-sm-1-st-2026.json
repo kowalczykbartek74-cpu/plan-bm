@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-27T18:31:05.805Z",
- "checkedAt": "2026-12-02T03:59:54.312Z",
+ "checkedAt": "2026-12-03T04:59:17.680Z",
  "groups": {
   "SM1": {
    "odd": [
@@ -923,6 +923,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-katarzyna-ciarcinska-odwolanie-zajec-2/",
+    "title": "dr Katarzyna Ciarcińska – odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Szanowni Studenci, zajęcia w dniu 03.12.2026 r. są odwołane ze względu na wyjazd służbowy. Termin odrobienia zajęć (dot. kierunków Kognitywstyka Komunikacji/Filozofia II stopnia) zostanie ustalony po powrocie. Zajęcia na kierunku Filozofia I stopnia, zgodnie z ustaleniami ze studentami, zostaną odrobione w dniu 02.12.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/odwolane-zajecia-dr-k-ciarcinska/",
     "title": "odwołane zajęcia- dr K. Ciarcińska",
     "ym": "2026-11",
@@ -956,7 +963,7 @@
     {
      "type": "note",
      "date": "2026-10-05",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
@@ -965,9 +972,9 @@
      "start": "17:00",
      "pl": "Historia stosunków międzynarodowych 1815-1918",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -976,9 +983,9 @@
      "start": "18:45",
      "pl": "Historia stosunków międzynarodowych 1815-1918",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -991,10 +998,10 @@
      "k": "CW",
      "p": "dr J. Morawska-Tołek",
      "r": "s. 071",
-     "post": 1
+     "post": 2
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:30:00.329Z"
+  "updatedAt": "2026-12-03T05:11:09.546Z"
  }
 }

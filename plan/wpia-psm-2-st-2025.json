@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-02T04:00:57.552Z",
+ "checkedAt": "2026-12-03T05:00:16.762Z",
  "groups": {
   "PSM2": {
    "odd": [
@@ -543,6 +543,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-prof-dra-hab-w-patryasa-w-dn-4-12-2026-oraz-egzaminy-zaplanowane-w-dniach-3-4-12-2026/",
+    "title": "Odwołane konsultacje prof. dra hab. W. Patryasa w dn. 4.12.2026 oraz egzaminy zaplanowane w dniach 3-4.12.2026",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Informujemy, że konsultacje dydaktyczne prof. dra hab. W. Patryasa w dn. 4.12.2026 nie odbędą się. Nie odbędą się również egzaminy, które zostały indywidualnie ustalone z Profesorem w terminie 3-4.12.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-dra-hab-w-staszewski-prof-us-w-dn-10-12-2026-r/",
     "title": "Odwołane konsultacje dra hab. W. Staszewski, prof. US w dn. 10.12.2026 r.",
     "ym": "2026-12",
@@ -625,7 +632,7 @@
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 10,
+     "post": 11,
      "niska": true
     },
     {
@@ -633,9 +640,9 @@
      "date": "2026-11-18",
      "start": "10:00",
      "pl": "Cyberbezpieczeństwo w sektorze ochrony i bezpieczeństwa państwa - PDW",
-     "post": 7,
+     "post": 8,
      "posts": [
-      7
+      8
      ]
     },
     {
@@ -648,13 +655,7 @@
      "k": "K",
      "p": "dr D. Skoczylas",
      "r": "s. 218",
-     "post": 7
-    },
-    {
-     "type": "note",
-     "date": "2026-11-26",
-     "post": 4,
-     "niska": true
+     "post": 8
     },
     {
      "type": "note",
@@ -670,24 +671,30 @@
     },
     {
      "type": "note",
-     "date": "2026-12-10",
-     "post": 0,
+     "date": "2026-11-26",
+     "post": 7,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 8,
+     "post": 1,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-10",
+     "post": 9,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-07",
-     "post": 2,
+     "post": 3,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:06:32.288Z"
+  "updatedAt": "2026-12-03T05:14:33.300Z"
  }
 }

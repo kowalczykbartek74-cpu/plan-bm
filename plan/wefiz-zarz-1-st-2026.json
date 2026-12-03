@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "01.12.2026 14:16",
- "changedAt": "2026-11-08T00:54:45.527Z",
- "checkedAt": "2026-12-02T03:51:43.816Z",
+ "updated": "02.12.2026 14:12",
+ "changedAt": "2026-12-03T04:50:34.777Z",
+ "checkedAt": "2026-12-03T04:50:34.777Z",
  "groups": {
   "C151": {
    "odd": [
@@ -571,6 +571,17 @@
      "r": "s. 623"
     },
     {
+     "d": 0,
+     "s": 2,
+     "pl": "Odrabianie zajęć grupa 153a",
+     "k": "X",
+     "r": "sala SIL 126/127 LAB dr Dominika Kordela",
+     "dates": [
+      "2027-02-01"
+     ],
+     "n": "Jednorazowo: 1.02.2027"
+    },
+    {
      "d": 1,
      "s": 2,
      "pl": "Nauka o przedsiębiorstwie",
@@ -906,6 +917,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c153-a/",
+    "title": "GRUPA C153 A",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Dnia 11.12.2026 zostają odwołane zajęcia z dr Dominiką Kordelą. Termin odrobienia: 01.02.2027 godz. 12:00 sala SIL 126/127"
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c151-52/",
     "title": "GRUPA C151",
     "ym": "2026-11",
@@ -935,9 +953,9 @@
      "start": "10:00",
      "pl": "Podstawy finansów",
      "g": "A",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -946,9 +964,9 @@
      "start": "12:00",
      "pl": "Podstawy finansów",
      "g": "B",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -961,7 +979,7 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL116lab 151A-",
-     "post": 2,
+     "post": 3,
      "dup": true
     },
     {
@@ -974,7 +992,7 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL116lab",
-     "post": 2,
+     "post": 3,
      "dup": true
     },
     {
@@ -982,9 +1000,9 @@
      "date": "2026-11-25",
      "start": "10:00",
      "pl": "Podstawy prawa",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     }
    ],
@@ -995,9 +1013,9 @@
      "start": "8:15",
      "pl": "Podstawy finansów",
      "g": "A",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -1006,9 +1024,9 @@
      "start": "13:45",
      "pl": "Podstawy finansów",
      "g": "B",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -1021,7 +1039,7 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL323 lab",
-     "post": 1,
+     "post": 2,
      "dup": true
     },
     {
@@ -1034,12 +1052,48 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL 116 lab 152A-",
-     "post": 1,
+     "post": 2,
      "dup": true
     }
    ],
-   "C153": []
+   "C153": [
+    {
+     "type": "cancel",
+     "date": "2026-12-11",
+     "start": "8:15",
+     "pl": "Podstawy finansów",
+     "g": "B",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-11",
+     "start": "10:00",
+     "pl": "Podstawy finansów",
+     "g": "A",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-02-01",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Podstawy finansów",
+     "k": "LAB",
+     "p": "dr Dominika Kordela",
+     "r": "s. SIL 126/127",
+     "post": 0,
+     "dup": true
+    }
+   ]
   },
-  "updatedAt": "2026-11-27T15:09:14.213Z"
+  "updatedAt": "2026-12-03T05:04:09.568Z"
  }
 }

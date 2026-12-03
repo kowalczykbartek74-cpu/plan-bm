@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:36:16.379Z",
- "checkedAt": "2026-12-02T03:59:55.027Z",
+ "checkedAt": "2026-12-03T04:59:18.563Z",
  "groups": {
   "SS1": {
    "odd": [
@@ -997,6 +997,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/odwolanie-zajec-z-drem-robertem-bartlomiejskim/",
+    "title": "Odwołanie zajęć z drem Robertem Bartłomiejskim",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-02 10:00 – – – – Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo Social Sciences stacjonarne pierwszego stopnia 1 Introduction to Social Science (wprowadzenie do nauk społecznych) wykład Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-02 11:45 – – – SS-SI.25-21 Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo Social Sciences stacjonarne pierwszego stopnia 2 Maritime and Oceans’s Sociology (socjologia morska) konwersatorium Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-02 13:30 – – – SiOS-SI.25-21 Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo socjotechnika i oddziaływanie społeczne stacjonarne pierwszego stopnia 2 struktury życia publicznego wykład"
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/10/odwolanie-zajec-na-kier-social-sciences-z-dr-anna-linka/",
     "title": "Odwołanie zajęć na kier. Social Sciences z dr Anna Linką",
     "ym": "2026-10",
@@ -1030,29 +1037,39 @@
     {
      "type": "note",
      "date": "2026-10-12",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-16",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-19",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-26",
-     "post": 3,
+     "post": 4,
      "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-02",
+     "start": "10:00",
+     "pl": "Wprowadzenie do nauk społecznych",
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:31:07.060Z"
+  "updatedAt": "2026-12-03T05:12:48.313Z"
  }
 }

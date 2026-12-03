@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-02T03:59:54.312Z",
+ "checkedAt": "2026-12-03T04:59:17.680Z",
  "groups": {
   "FILO1": {
    "odd": [
@@ -647,6 +647,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-katarzyna-ciarcinska-odwolanie-zajec-2/",
+    "title": "dr Katarzyna Ciarcińska – odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Szanowni Studenci, zajęcia w dniu 03.12.2026 r. są odwołane ze względu na wyjazd służbowy. Termin odrobienia zajęć (dot. kierunków Kognitywstyka Komunikacji/Filozofia II stopnia) zostanie ustalony po powrocie. Zajęcia na kierunku Filozofia I stopnia, zgodnie z ustaleniami ze studentami, zostaną odrobione w dniu 02.12.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-tomasz-szubart-odwolanie-zajec-5/",
     "title": "dr Tomasz Szubart – odwołanie zajęć",
     "ym": "2026-11",
@@ -683,10 +690,22 @@
      "start": "15:15",
      "pl": "Seminarium dyplomowe s",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-02",
+     "post": 0,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-03",
+     "post": 0,
+     "niska": true
     },
     {
      "type": "extra",
@@ -698,10 +717,10 @@
      "k": "S",
      "p": "dr Tomasz Szubart",
      "r": "s. 089",
-     "post": 0
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-11-27T15:10:17.599Z"
+  "updatedAt": "2026-12-03T05:11:08.490Z"
  }
 }

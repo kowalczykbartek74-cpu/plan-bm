@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-02T04:00:57.552Z",
- "checkedAt": "2026-12-02T04:00:57.552Z",
+ "changedAt": "2026-12-03T05:00:16.762Z",
+ "checkedAt": "2026-12-03T05:00:16.762Z",
  "groups": {
   "PRAWO3": {
    "odd": [
@@ -2719,6 +2719,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iii-rok-gr-1-7-przelozenie-zajec-z-przedmiotu-prawo-cywilne-zobowiazania-i-dr-s-slotwinski/",
+    "title": "SSP III rok (gr. 1, 7) – przełożenie zajęć z przedmiotu Prawo cywilne – zobowiązania I (dr S.Słotwiński)",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Informujemy, że zajęcia z przedmiotu Prawo cywilne – zobowiązania I z dnia 07.12.2026 r. zostają przełożone dla poszczególnych grup w następujący sposób: dla grupy 1 na dzień 08.12.2026 r. godz. 16.15 dla grupy 7 na dzień 10.12.2026 r. godz. 8.15"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-dra-hab-w-staszewski-prof-us-w-dn-10-12-2026-r/",
     "title": "Odwołane konsultacje dra hab. W. Staszewski, prof. US w dn. 10.12.2026 r.",
     "ym": "2026-12",
@@ -2801,32 +2808,32 @@
     {
      "type": "note",
      "date": "2026-11-03",
-     "post": 10
+     "post": 11
     },
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 3
+     "post": 4
     },
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 8,
+     "post": 9,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-24",
-     "post": 5
+     "post": 6
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "14:30",
      "pl": "Prawo gospodarcze publiczne",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -2834,20 +2841,20 @@
      "date": "2026-11-24",
      "start": "16:15",
      "pl": "Postępowanie administracyjne i sądowoadministracyjne",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 1
+     "post": 2
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 7,
+     "post": 8,
      "niska": true
     },
     {
@@ -2860,13 +2867,55 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 220",
-     "post": 2
+     "post": 3
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 7,
+     "post": 8,
      "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-07",
+     "start": "13:30",
+     "pl": "Prawo cywilne - zobowiązania I",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-07",
+     "start": "15:15",
+     "pl": "Prawo cywilne - zobowiązania I",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-08",
+     "start": "16:15",
+     "end": "17:45",
+     "pl": "Prawo cywilne - zobowiązania I",
+     "k": "CW",
+     "p": "dr I. Mycko-Katner, dr S. Słotwiński",
+     "post": 0
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-10",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Prawo cywilne - zobowiązania I",
+     "k": "CW",
+     "p": "dr I. Mycko-Katner, dr S. Słotwiński",
+     "post": 0
     },
     {
      "type": "extra",
@@ -2878,7 +2927,7 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 201",
-     "post": 2
+     "post": 3
     },
     {
      "type": "extra",
@@ -2889,10 +2938,10 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr A. Tomczyk",
-     "post": 6
+     "post": 7
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:06:32.147Z"
+  "updatedAt": "2026-12-03T05:14:33.150Z"
  }
 }

@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/FG-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-23-XI-2026.xlsx",
- "wersja": "2026-11-23",
- "sha256": "a94e62e2582424905b8b2b7f9ae00b062b888cb410c25ea189db05f7aac28bdc",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/FG-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-02-XII-2026.xlsx",
+ "wersja": "2026-12-02",
+ "sha256": "83ec1226da4448089d3622f81ffa76237e9aa47f449855e37b8a276ebe7ac587",
  "kierunek": "Filologia germańska",
  "kierunekEn": "German Philology",
  "id": "wh-fg-1-st-2024",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-23T16:01:02.980Z",
- "checkedAt": "2026-12-02T03:59:54.312Z",
+ "changedAt": "2026-12-03T04:59:17.680Z",
+ "checkedAt": "2026-12-03T04:59:17.680Z",
  "groups": {
   "FG3": {
    "odd": [
@@ -69,28 +69,6 @@
       "2026-11-16",
       "2026-11-23",
       "2026-11-30"
-     ]
-    },
-    {
-     "d": 0,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 3 (język pisany )",
-     "k": "S",
-     "p": "dr Alexander Jakovljević",
-     "r": "s. 216, bud. 4 WH",
-     "dates": [
-      "2026-12-07",
-      "2026-12-14",
-      "2026-12-21",
-      "2026-12-28",
-      "2027-01-04",
-      "2027-01-11",
-      "2027-01-18",
-      "2027-01-25",
-      "2027-02-01"
      ]
     },
     {
@@ -169,6 +147,22 @@
       "15:15",
       "16:45"
      ],
+     "pl": "R Praktyczna nauka języka niemieckiego – kurs podstawowy 3 (język pisany )",
+     "k": "X",
+     "p": "dr Alexander Jakovljević",
+     "r": "s. 120 bud. 6 WKFiZ",
+     "dates": [
+      "2026-12-15",
+      "2027-01-12",
+      "2027-01-19"
+     ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "15:15",
+      "16:45"
+     ],
      "pl": "Warsztaty pisania prac naukowych (literaturoznawstwo) ĆW",
      "k": "CW",
      "p": "dr Ewa Hendryk",
@@ -181,6 +175,23 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24"
+     ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "pl": "R Praktyczna nauka języka niemieckiego – kurs podstawowy 3 (język pisany )",
+     "k": "X",
+     "p": "dr Alexander Jakovljević",
+     "r": "s. 101, bud. 6 WKFiZ",
+     "dates": [
+      "2026-12-08",
+      "2026-12-15",
+      "2027-01-12",
+      "2027-01-19"
      ]
     },
     {
@@ -327,28 +338,6 @@
      ]
     },
     {
-     "d": 0,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 3 (język pisany )",
-     "k": "S",
-     "p": "dr Alexander Jakovljević",
-     "r": "s. 216, bud. 4 WH",
-     "dates": [
-      "2026-12-07",
-      "2026-12-14",
-      "2026-12-21",
-      "2026-12-28",
-      "2027-01-04",
-      "2027-01-11",
-      "2027-01-18",
-      "2027-01-25",
-      "2027-02-01"
-     ]
-    },
-    {
      "d": 1,
      "time": [
       "10:00",
@@ -424,6 +413,22 @@
       "15:15",
       "16:45"
      ],
+     "pl": "R Praktyczna nauka języka niemieckiego – kurs podstawowy 3 (język pisany )",
+     "k": "X",
+     "p": "dr Alexander Jakovljević",
+     "r": "s. 120 bud. 6 WKFiZ",
+     "dates": [
+      "2026-12-15",
+      "2027-01-12",
+      "2027-01-19"
+     ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "15:15",
+      "16:45"
+     ],
      "pl": "Warsztaty pisania prac naukowych (literaturoznawstwo) ĆW",
      "k": "CW",
      "p": "dr Ewa Hendryk",
@@ -436,6 +441,23 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24"
+     ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "pl": "R Praktyczna nauka języka niemieckiego – kurs podstawowy 3 (język pisany )",
+     "k": "X",
+     "p": "dr Alexander Jakovljević",
+     "r": "s. 101, bud. 6 WKFiZ",
+     "dates": [
+      "2026-12-08",
+      "2026-12-15",
+      "2027-01-12",
+      "2027-01-19"
      ]
     },
     {

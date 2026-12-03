@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "01.12.2026 14:16",
- "changedAt": "2026-11-08T20:22:49.739Z",
- "checkedAt": "2026-12-02T03:51:43.809Z",
+ "updated": "02.12.2026 14:12",
+ "changedAt": "2026-12-03T04:48:54.805Z",
+ "checkedAt": "2026-12-03T04:48:54.805Z",
  "groups": {
   "C261": {
    "odd": [
@@ -112,6 +112,17 @@
      "k": "CW",
      "p": "SWFiS",
      "r": "Sala Sportowa"
+    },
+    {
+     "d": 2,
+     "s": 4,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "sala 041 dr Agnieszka Pokorska",
+     "dates": [
+      "2026-12-16"
+     ],
+     "n": "Jednorazowo: 16.12.2026"
     },
     {
      "d": 0,
@@ -459,6 +470,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c261-27/",
+    "title": "GRUPA C261",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Odrabianie zajęć z dr Agnieszką Pokorską odbędzie się: 16.12.2026 godz. 15:30 sala 041."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c261-26/",
     "title": "GRUPA C261",
     "ym": "2026-11",
@@ -474,13 +492,26 @@
      "start": "13:45",
      "pl": "Technologie i procesy magazynowe",
      "guess": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-16",
+     "start": "15:30",
+     "end": "17:00",
+     "pl": "Technologie i procesy magazynowe",
+     "k": "CW",
+     "p": "dr Agnieszka Pokorska",
+     "r": "s. 041",
+     "post": 0,
+     "dup": true
     }
    ]
   },
-  "updatedAt": "2026-11-13T13:13:20.492Z"
+  "updatedAt": "2026-12-03T05:03:05.748Z"
  }
 }

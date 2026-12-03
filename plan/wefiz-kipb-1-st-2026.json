@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "01.12.2026 14:16",
+ "updated": "02.12.2026 14:12",
  "changedAt": "2026-11-13T12:59:03.433Z",
- "checkedAt": "2026-12-02T03:51:43.807Z",
+ "checkedAt": "2026-12-03T04:48:30.608Z",
  "groups": {
   "C121": {
    "odd": [
@@ -913,53 +913,10 @@
     "ym": "2026-10",
     "pub": "2026-10-19",
     "text": "Dnia 28.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 28.10.2026 godz. 13:45 s. SIL 314"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c123-20/",
-    "title": "GRUPA C123",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Dnia 20.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 15.10.2026 godz. 12:00 s. SIL 315"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c122-25/",
-    "title": "GRUPA C122",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Dnia 20.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 15.10.2026 godz. 10:00 s. SIL 315"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c121-23/",
-    "title": "GRUPA C121",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Dnia 20.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 15.10.2026 godz. 13:45 s. SIL 315"
    }
   ],
   "zmiany": {
    "C121": [
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-15",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Kultura organizacyjna",
-     "k": "K",
-     "p": "dr hab. prof. US Katarzyna Gadomska-Lila",
-     "r": "s. SIL 315",
-     "post": 10
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-20",
-     "start": "13:45",
-     "pl": "Kultura organizacyjna",
-     "post": 10,
-     "posts": [
-      10
-     ]
-    },
     {
      "type": "extra",
      "kind": "makeup",
@@ -1023,23 +980,6 @@
    ],
    "C122": [
     {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-15",
-     "start": "10:00",
-     "end": "11:30",
-     "pl": "Kultura organizacyjna",
-     "k": "K",
-     "p": "dr hab. prof. US Katarzyna Gadomska-Lila",
-     "r": "s. SIL 315",
-     "post": 9
-    },
-    {
-     "type": "note",
-     "date": "2026-10-20",
-     "post": 9
-    },
-    {
      "type": "cancel",
      "date": "2026-10-21",
      "start": "8:15",
@@ -1097,23 +1037,6 @@
    ],
    "C123": [
     {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-15",
-     "start": "12:00",
-     "end": "13:30",
-     "pl": "Kultura organizacyjna",
-     "k": "K",
-     "p": "dr hab. prof. US Katarzyna Gadomska-Lila",
-     "r": "s. SIL 315",
-     "post": 8
-    },
-    {
-     "type": "note",
-     "date": "2026-10-20",
-     "post": 8
-    },
-    {
      "type": "cancel",
      "date": "2026-10-21",
      "start": "13:45",
@@ -1170,6 +1093,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-30T17:00:14.660Z"
+  "updatedAt": "2026-12-03T05:02:42.640Z"
  }
 }

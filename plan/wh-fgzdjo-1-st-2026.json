@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/FGzDJO-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-30-XI-2026.xlsx",
- "wersja": "2026-11-30",
- "sha256": "5c99130f48c3341151eb6d3dd20b0de6c2db9482372c2de174eeffaf23fa7c60",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/FGzDJO-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-02-XII-2026.xlsx",
+ "wersja": "2026-12-02",
+ "sha256": "2fe3686faaa8f0b8ecfb4c35896833bcbf25e48bcab50cf255533237744e1870",
  "kierunek": "Filologia germańska z dodatkowym językiem obcym",
  "kierunekEn": "German Philology with an Additional Foreign Language",
  "id": "wh-fgzdjo-1-st-2026",
@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-30T16:56:08.984Z",
- "checkedAt": "2026-12-02T03:59:54.312Z",
+ "checkedAt": "2026-12-03T04:59:17.680Z",
  "groups": {
   "FGZDJO1": {
    "odd": [
@@ -1365,6 +1365,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-katarzyna-ciarcinska-odwolanie-zajec-2/",
+    "title": "dr Katarzyna Ciarcińska – odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Szanowni Studenci, zajęcia w dniu 03.12.2026 r. są odwołane ze względu na wyjazd służbowy. Termin odrobienia zajęć (dot. kierunków Kognitywstyka Komunikacji/Filozofia II stopnia) zostanie ustalony po powrocie. Zajęcia na kierunku Filozofia I stopnia, zgodnie z ustaleniami ze studentami, zostaną odrobione w dniu 02.12.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-ramona-funke-odwolanie-zajec-5/",
     "title": "mgr Ramona Funke-odwołanie zajęć",
     "ym": "2026-12",
@@ -1440,7 +1447,7 @@
     {
      "type": "note",
      "date": "2026-10-07",
-     "post": 9,
+     "post": 10,
      "niska": true
     },
     {
@@ -1453,7 +1460,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 8
+     "post": 9
     },
     {
      "type": "extra",
@@ -1465,7 +1472,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 8
+     "post": 9
     },
     {
      "type": "cancel",
@@ -1473,9 +1480,9 @@
      "start": "17:00",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
@@ -1484,15 +1491,15 @@
      "start": "18:45",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
      "type": "note",
      "date": "2026-11-19",
-     "post": 4,
+     "post": 5,
      "niska": true
     },
     {
@@ -1505,7 +1512,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -1517,7 +1524,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 1
+     "post": 2
     },
     {
      "type": "cancel",
@@ -1525,9 +1532,9 @@
      "start": "17:00",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -1536,13 +1543,13 @@
      "start": "18:45",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:03:11.980Z"
+  "updatedAt": "2026-12-03T05:11:08.322Z"
  }
 }

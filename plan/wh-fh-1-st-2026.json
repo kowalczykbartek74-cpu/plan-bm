@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/FH-I-i-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-25-XI-2026.xlsx",
- "wersja": "2026-11-25",
- "sha256": "e2da5d817f45768c869f4d3e09754620e3661cf93e9a9700c5136ac818ca4830",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/FH-I-i-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-01-XII-2026.xlsx",
+ "wersja": "2026-12-01",
+ "sha256": "bd84d8b5a1ec4a66d5285ad30b9f814cf83117cedabc1cced8907b2afc5fcfff",
  "kierunek": "Filologia hiszpańska",
  "kierunekEn": "Spanish Philology",
  "id": "wh-fh-1-st-2026",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-24T15:52:18.717Z",
- "checkedAt": "2026-12-02T03:59:54.312Z",
+ "changedAt": "2026-12-03T04:59:17.680Z",
+ "checkedAt": "2026-12-03T04:59:17.680Z",
  "groups": {
   "FH1": {
    "odd": [
@@ -56,6 +56,16 @@
      "k": "LAB",
      "p": "mgr W. Kudyba",
      "r": "s.119 WH"
+    },
+    {
+     "d": 0,
+     "time": [
+      "13:30",
+      "15:00"
+     ],
+     "pl": "PNJH – ćwiczenia konwersacyjne, mgrA. Skalska, bud 6",
+     "k": "LAB",
+     "r": "s.220"
     },
     {
      "d": 0,
@@ -145,16 +155,6 @@
      "k": "LAB",
      "p": "mgr J. Kurdelska",
      "r": "s.14 WH"
-    },
-    {
-     "d": 1,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "PNJH – ćwiczenia konwersacyjne, mgrA. Skalska",
-     "k": "LAB",
-     "r": "s.119 WH"
     },
     {
      "d": 1,
@@ -399,6 +399,16 @@
     {
      "d": 0,
      "time": [
+      "13:30",
+      "15:00"
+     ],
+     "pl": "PNJH – ćwiczenia konwersacyjne, mgrA. Skalska, bud 6",
+     "k": "LAB",
+     "r": "s.220"
+    },
+    {
+     "d": 0,
+     "time": [
       "17:00",
       "18:30"
      ],
@@ -484,16 +494,6 @@
      "k": "LAB",
      "p": "mgr J. Kurdelska",
      "r": "s.14 WH"
-    },
-    {
-     "d": 1,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "PNJH – ćwiczenia konwersacyjne, mgrA. Skalska",
-     "k": "LAB",
-     "r": "s.119 WH"
     },
     {
      "d": 1,
@@ -839,6 +839,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-katarzyna-ciarcinska-odwolanie-zajec-2/",
+    "title": "dr Katarzyna Ciarcińska – odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Szanowni Studenci, zajęcia w dniu 03.12.2026 r. są odwołane ze względu na wyjazd służbowy. Termin odrobienia zajęć (dot. kierunków Kognitywstyka Komunikacji/Filozofia II stopnia) zostanie ustalony po powrocie. Zajęcia na kierunku Filozofia I stopnia, zgodnie z ustaleniami ze studentami, zostaną odrobione w dniu 02.12.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-justyna-tomczak-boczko/",
     "title": "dr Justyna Tomczak-Boczko",
     "ym": "2026-11",
@@ -872,16 +879,16 @@
     {
      "type": "note",
      "date": "2026-11-05",
-     "post": 2
+     "post": 3
     },
     {
      "type": "cancel",
      "date": "2026-11-05",
      "start": "17:00",
      "pl": "PNJH – gramatyka praktyczna i słownictwo",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -889,9 +896,9 @@
      "date": "2026-11-26",
      "start": "17:00",
      "pl": "PNJH – gramatyka praktyczna i słownictwo",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -899,13 +906,13 @@
      "date": "2026-11-26",
      "start": "18:45",
      "pl": "PNJH – gramatyka praktyczna i słownictwo",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:11:47.160Z"
+  "updatedAt": "2026-12-03T05:11:08.417Z"
  }
 }

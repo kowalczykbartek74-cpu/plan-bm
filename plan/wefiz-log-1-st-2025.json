@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "01.12.2026 14:16",
- "changedAt": "2026-11-25T15:27:17.705Z",
- "checkedAt": "2026-12-02T03:51:43.810Z",
+ "updated": "02.12.2026 14:12",
+ "changedAt": "2026-12-03T04:49:09.116Z",
+ "checkedAt": "2026-12-03T04:49:09.116Z",
  "groups": {
   "C231": {
    "odd": [
@@ -225,6 +225,17 @@
       "2027-01-26"
      ],
      "n": "Jednorazowo: 26.01.2027"
+    },
+    {
+     "d": 2,
+     "s": 0,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "sala SIL 314 dr Agnieszka Pokorska",
+     "dates": [
+      "2026-12-09"
+     ],
+     "n": "Jednorazowo: 9.12.2026"
     },
     {
      "d": 3,
@@ -502,6 +513,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c231-39/",
+    "title": "GRUPA C231",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Odrabianie zajęć z dr Agnieszką Pokorską odbędzie się: 9.12.2026 godz. 8:15 sala SIL 314."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c231-38/",
     "title": "GRUPA C231",
     "ym": "2026-11",
@@ -537,17 +555,6 @@
      "date": "2026-11-18",
      "start": "10:00",
      "pl": "Gospodarka magazynowa",
-     "post": 2,
-     "posts": [
-      2
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-18",
-     "start": "12:00",
-     "pl": "Gospodarka magazynowa",
-     "guess": true,
      "post": 3,
      "posts": [
       3
@@ -556,11 +563,22 @@
     {
      "type": "cancel",
      "date": "2026-11-18",
+     "start": "12:00",
+     "pl": "Gospodarka magazynowa",
+     "guess": true,
+     "post": 4,
+     "posts": [
+      4
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-18",
      "start": "13:45",
      "pl": "Zarządzanie jakością w logistyce",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -573,7 +591,19 @@
      "k": "W",
      "p": "dr Joanna Drobiazgiewicz",
      "r": "s. 034",
-     "post": 1,
+     "post": 2,
+     "dup": true
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-09",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "s. SIL 314",
+     "post": 0,
      "dup": true
     },
     {
@@ -581,9 +611,9 @@
      "date": "2027-01-12",
      "start": "12:00",
      "pl": "Transport w handlu międzynarodowym",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -596,11 +626,11 @@
      "k": "CW",
      "p": "dr Marta Sidorkiewicz",
      "r": "s. 046",
-     "post": 0,
+     "post": 1,
      "dup": true
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:04:56.323Z"
+  "updatedAt": "2026-12-03T05:03:15.664Z"
  }
 }

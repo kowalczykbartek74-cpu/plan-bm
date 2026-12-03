@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:48:25.524Z",
- "checkedAt": "2026-12-02T03:59:54.312Z",
+ "checkedAt": "2026-12-03T04:59:17.680Z",
  "groups": {
   "FA2": {
    "odd": [
@@ -1563,6 +1563,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/prof-dr-hab-mariak-leonarda-odwolanie-zajec-2/",
+    "title": "prof. dr hab Mariak Leonarda -odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Dzień dobry, informujemy, że pracownik Leonarda Mariak zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Językoznawstwa Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-02 13:30 2026-12-03 17:00 219 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia angielska stacjonarne pierwszego stopnia 2 emisja głosu ćwiczenia – Przyczyna nieobecności inne Uzasadnienie Wizyta lekarska Proponowana treść ogłoszenia dla studentów: Szanowni Państwo, zajęcia z emisji głosu w dniu 02.12.2026 r. nie odbędą się. Zapraszam na ich odrobienie 03.12.2026 r. s. 219, godz. 17.00-18.30. L. Mariak"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-mariusz-strzezek-zastepstwo-na-zajeciach/",
     "title": "dr Mariusz Strzeżek- zastępstwo na zajęciach",
     "ym": "2026-11",
@@ -1617,13 +1624,13 @@
     {
      "type": "note",
      "date": "2026-10-14",
-     "post": 5,
+     "post": 6,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-21",
-     "post": 5,
+     "post": 6,
      "niska": true
     },
     {
@@ -1632,9 +1639,9 @@
      "start": "13:30",
      "pl": "Literatura Wysp Brytyjskich",
      "moved": true,
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
@@ -1643,9 +1650,9 @@
      "start": "13:30",
      "pl": "Literatura Wysp Brytyjskich",
      "moved": true,
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -1658,7 +1665,7 @@
      "k": "CW",
      "p": "dr Jacqueline Woroniec",
      "r": "s. 218",
-     "post": 4
+     "post": 5
     },
     {
      "type": "cancel",
@@ -1666,15 +1673,38 @@
      "start": "13:30",
      "pl": "Literatura Wysp Brytyjskich",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-02",
+     "start": "13:30",
+     "pl": "Emisja głosu GRUPA 1",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-03",
+     "start": "17:00",
+     "end": "18:30",
+     "pl": "Emisja głosu GRUPA 1",
+     "k": "X",
+     "p": "prof.dr hab. Leonarda Mariak",
+     "r": "s. 219",
+     "post": 0
     },
     {
      "type": "note",
      "date": "2026-12-09",
-     "post": 5,
+     "post": 6,
      "niska": true
     },
     {
@@ -1687,7 +1717,7 @@
      "k": "CW",
      "p": "dr Jacqueline Woroniec",
      "r": "s. 310a",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -1699,10 +1729,10 @@
      "k": "CW",
      "p": "dr Monika Szymczak-Kordulasińska",
      "r": "s. 310",
-     "post": 2
+     "post": 3
     }
    ]
   },
-  "updatedAt": "2026-11-24T15:58:44.175Z"
+  "updatedAt": "2026-12-03T05:11:07.974Z"
  }
 }

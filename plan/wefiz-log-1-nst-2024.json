@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-082cd4edd604",
+ "wersja": "planynst-ee98c2ababb9",
  "kierunek": "Logistyka",
  "kierunekEn": "Logistics",
  "id": "wefiz-log-1-nst-2024",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-24T15:48:17.294Z",
- "checkedAt": "2026-12-02T03:55:52.932Z",
+ "changedAt": "2026-12-03T04:55:15.419Z",
+ "checkedAt": "2026-12-03T04:55:15.419Z",
  "groups": {
   "C31": {
    "odd": [
@@ -47,6 +47,21 @@
      "n": "e-zajęcia",
      "dates": [
       "2026-11-13"
+     ]
+    },
+    {
+     "d": 4,
+     "time": [
+      "17:15",
+      "18:50"
+     ],
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "p": "dr Agnieszka Gozdek",
+     "r": "MS Teams",
+     "n": "e-zajęcia",
+     "dates": [
+      "2026-12-04"
      ]
     },
     {
@@ -465,21 +480,6 @@
      "n": "e-zajęcia",
      "dates": [
       "2026-10-03"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "16:20",
-      "18:50"
-     ],
-     "pl": "Seminarium dyplomowe",
-     "k": "S",
-     "p": "dr Agnieszka Gozdek",
-     "r": "MS Teams",
-     "n": "e-zajęcia",
-     "dates": [
-      "2026-12-05"
      ]
     },
     {
@@ -912,6 +912,21 @@
     {
      "d": 4,
      "time": [
+      "17:15",
+      "18:50"
+     ],
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "p": "dr Agnieszka Gozdek",
+     "r": "MS Teams",
+     "n": "e-zajęcia",
+     "dates": [
+      "2026-12-04"
+     ]
+    },
+    {
+     "d": 4,
+     "time": [
       "19:00",
       "20:35"
      ],
@@ -1325,21 +1340,6 @@
      "n": "e-zajęcia",
      "dates": [
       "2026-10-03"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "16:20",
-      "18:50"
-     ],
-     "pl": "Seminarium dyplomowe",
-     "k": "S",
-     "p": "dr Agnieszka Gozdek",
-     "r": "MS Teams",
-     "n": "e-zajęcia",
-     "dates": [
-      "2026-12-05"
      ]
     },
     {

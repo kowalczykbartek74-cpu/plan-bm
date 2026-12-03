@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "01.12.2026 14:16",
+ "updated": "02.12.2026 14:12",
  "changedAt": "2026-11-23T15:48:10.849Z",
- "checkedAt": "2026-12-02T03:51:43.796Z",
+ "checkedAt": "2026-12-03T04:46:00.413Z",
  "groups": {
   "M640": {
    "odd": [
@@ -794,6 +794,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m640-m641-odwolanie-zajec-z-prof-adamem-stecykiem-w-dniu-08-12-2026-r/",
+    "title": "M640, M641- odwołanie zajęć z prof. Adamem Stecykiem w dniu 08.12.2026 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-02",
+    "text": "Zajęcia z prof. Adamem Stecykiem w dniu 08.12.2026 r. nie odbędą się. Termin odrobienia zajęć: M640- 17.12.2026 r., godz. 12.00, sala N105 lab M641- 17.12.2026 r., godz. 13.45, sala N105 lab"
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/10/m550-m641-m350-odwolanie-zajec-z-mgrem-mateuszem-mostowskim-w-dniach-13-14-10-2026-r/",
     "title": "M550, M641, M350- odwołanie zajęć z mgrem Mateuszem Mostowskim w dniach 13-14.10.2026 r.",
     "ym": "2026-10",
@@ -802,15 +809,64 @@
    }
   ],
   "zmiany": {
-   "M640": [],
+   "M640": [
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-17",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Sztuczna inteligencja w analizie danych",
+     "k": "X",
+     "p": "dr hab. prof. US Adam Stecyk",
+     "r": "N105 lab M641-",
+     "post": 0
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-17",
+     "start": "13:45",
+     "end": "15:15",
+     "pl": "Sztuczna inteligencja w analizie danych",
+     "k": "X",
+     "p": "dr hab. prof. US Adam Stecyk",
+     "r": "N105 lab",
+     "post": 0
+    }
+   ],
    "M641": [
     {
      "type": "note",
      "date": "2026-10-14",
+     "post": 1
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-17",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Sztuczna inteligencja w analizie danych",
+     "k": "X",
+     "p": "dr hab. prof. US Adam Stecyk",
+     "r": "N105 lab M641-",
+     "post": 0
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-17",
+     "start": "13:45",
+     "end": "15:15",
+     "pl": "Sztuczna inteligencja w analizie danych",
+     "k": "X",
+     "p": "dr hab. prof. US Adam Stecyk",
+     "r": "N105 lab",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-08T20:37:42.322Z"
+  "updatedAt": "2026-12-03T05:01:41.041Z"
  }
 }
