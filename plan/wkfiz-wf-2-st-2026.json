@@ -1,6 +1,6 @@
 {
  "source": "https://planyzajec-kfz.usz.edu.pl/index.html",
- "wersja": "dane-6fe9b139d867",
+ "wersja": "dane-ce519264de49",
  "kierunek": "Wychowanie fizyczne",
  "kierunekEn": "Physical Education",
  "id": "wkfiz-wf-2-st-2026",
@@ -11,8 +11,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-27T15:04:09.685Z",
- "checkedAt": "2026-12-03T06:45:12.507Z",
+ "changedAt": "2026-12-03T08:43:26.660Z",
+ "checkedAt": "2026-12-03T08:43:26.660Z",
  "groups": {
   "WF1": {
    "odd": [
@@ -48,16 +48,7 @@
      "k": "CW",
      "p": "dr Wioletta Łubkowska, prof. US",
      "r": "pływalnia Politechniki Morskiej ul.Starzyńskiego 9",
-     "dates": [
-      "2026-11-24",
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-15",
-      "2026-12-22",
-      "2026-12-29",
-      "2027-01-05",
-      "2027-01-12"
-     ]
+     "n": "grupa żeńska - 24.11.26-16.01.27"
     },
     {
      "d": 1,
@@ -97,8 +88,8 @@
     {
      "d": 2,
      "time": [
-      "10:00",
-      "11:30"
+      "08:15",
+      "09:45"
      ],
      "pl": "Metodyka edukacji zdrowotnej",
      "k": "W",
@@ -120,8 +111,8 @@
     {
      "d": 2,
      "time": [
-      "11:45",
-      "13:15"
+      "10:00",
+      "11:30"
      ],
      "pl": "Metodyka edukacji zdrowotnej",
      "k": "LAB",
@@ -139,6 +130,18 @@
       "2027-01-20",
       "2027-01-27"
      ]
+    },
+    {
+     "d": 2,
+     "time": [
+      "12:35",
+      "14:05"
+     ],
+     "pl": "Teoria i metodyka sportów indywidualnych: pływanie",
+     "k": "CW",
+     "p": "dr Wioletta Łubkowska, prof. US",
+     "r": "pływalnia Politechniki Morskiej ul.Starzyńskiego 9",
+     "n": "grupa męska - 9,16.12; 13,20,27.01.27"
     },
     {
      "d": 3,
@@ -324,16 +327,7 @@
      "k": "CW",
      "p": "dr Wioletta Łubkowska, prof. US",
      "r": "pływalnia Politechniki Morskiej ul.Starzyńskiego 9",
-     "dates": [
-      "2026-11-24",
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-15",
-      "2026-12-22",
-      "2026-12-29",
-      "2027-01-05",
-      "2027-01-12"
-     ]
+     "n": "grupa żeńska - 24.11.26-16.01.27"
     },
     {
      "d": 1,
@@ -373,8 +367,8 @@
     {
      "d": 2,
      "time": [
-      "10:00",
-      "11:30"
+      "08:15",
+      "09:45"
      ],
      "pl": "Metodyka edukacji zdrowotnej",
      "k": "W",
@@ -396,8 +390,8 @@
     {
      "d": 2,
      "time": [
-      "11:45",
-      "13:15"
+      "10:00",
+      "11:30"
      ],
      "pl": "Metodyka edukacji zdrowotnej",
      "k": "LAB",
@@ -415,6 +409,18 @@
       "2027-01-20",
       "2027-01-27"
      ]
+    },
+    {
+     "d": 2,
+     "time": [
+      "12:35",
+      "14:05"
+     ],
+     "pl": "Teoria i metodyka sportów indywidualnych: pływanie",
+     "k": "CW",
+     "p": "dr Wioletta Łubkowska, prof. US",
+     "r": "pływalnia Politechniki Morskiej ul.Starzyńskiego 9",
+     "n": "grupa męska - 9,16.12; 13,20,27.01.27"
     },
     {
      "d": 3,

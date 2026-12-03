@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:36:16.379Z",
- "checkedAt": "2026-12-03T06:45:20.743Z",
+ "checkedAt": "2026-12-03T08:43:34.948Z",
  "groups": {
   "POL3": {
    "odd": [
@@ -859,6 +859,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/termin-odpracowania-zaleglych-zajec-z-mgr-radoslawem-dziedzicem/",
+    "title": "Termin odpracowania zaległych zajęć z mgr. Radosławem Dziedzicem",
+    "ym": "2026-12",
+    "pub": "2026-12-03",
+    "text": "Uprzejmie informujemy, że zaległe zajęcia na kier. Politologia z przedmiotu Partie i ugrupowania polityczne w Polsce za dzień 25 listopada br. zostaną odpracowane w dniu 8 grudnia br. w godz. 17:00-18:30, sala 141"
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/11/odwolanie-zajec-z-mgr-radoslawem-dziedzicem/",
     "title": "Odwołanie zajęć z mgr. Radosławem Dziedzicem",
     "ym": "2026-11",
@@ -876,12 +883,18 @@
     },
     {
      "type": "note",
+     "date": "2026-11-25",
+     "post": 1,
+     "niska": true
+    },
+    {
+     "type": "note",
      "date": "2026-12-02",
-     "post": 0,
+     "post": 1,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:43:38.917Z"
+  "updatedAt": "2026-12-03T08:49:31.906Z"
  }
 }

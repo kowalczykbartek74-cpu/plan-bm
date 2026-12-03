@@ -1,6 +1,6 @@
 {
  "opis": "Stan importu planów (update-plan.mjs --wszystkie). status: ok / bez zmian / czeka na zatwierdzenie / błąd (szczegoly: nowy, zmiana, bez zmian uczelni…). wydzial, zrodlo (adres strony/pliku), wersja (Aktualizacja planu albo data z nazwy pliku). Błąd = w plan/<id>.json zostaje poprzednia wersja.",
- "at": "2026-12-03T06:47:00.080Z",
+ "at": "2026-12-03T08:44:58.873Z",
  "roczniki": [
   {
    "id": "wefiz-af-2-st-2025",
@@ -1206,11 +1206,11 @@
    "id": "wkfiz-wf-2-st-2026",
    "wydzial": "wkfiz",
    "zrodlo": "https://planyzajec-kfz.usz.edu.pl/index.html",
-   "wersja": "dane-6fe9b139d867",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "wersja": "dane-ce519264de49",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
-   "zajec": 28
+   "zajec": 30
   },
   {
    "id": "wkfiz-mws-1-st-2024",
@@ -4092,10 +4092,10 @@
   {
    "id": "wnsip-kosmo-1-st-2026",
    "wydzial": "wnsip",
-   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/kosmo_1-rok-I-st.-akt.-13.10.pdf",
-   "wersja": "2026-10-13",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/kosmo_1-rok-I-st.-akt.-02.12.pdf",
+   "wersja": "2026-12-02",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 24,
    "kolejka": {
@@ -4109,10 +4109,10 @@
   {
    "id": "wnsip-mat-1-st-2026",
    "wydzial": "wnsip",
-   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/mat_I-st.-1-rok-akt.-19.10.pdf",
-   "wersja": "2026-10-19",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/mat_I-st.-1-rok-akt.-02.12.pdf",
+   "wersja": "2026-12-02",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 26,
    "kolejka": {
@@ -4160,10 +4160,10 @@
   {
    "id": "wnsip-mat-2-st-2026",
    "wydzial": "wnsip",
-   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/mat_II-st.-1-rok-1.pdf",
-   "wersja": "mat_II-st.-1-rok-1.pdf",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/mat_II-st.-1-rok-akt.-02.12.pdf",
+   "wersja": "2026-12-02",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 20,
    "kolejka": {
@@ -5111,16 +5111,6 @@
   }
  ],
  "log": [
-  {
-   "at": "2026-11-20T07:43:38.363Z",
-   "id": "wefiz-zarz-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-11-20T07:43:38.363Z",
-   "id": "wefiz-zarz-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
   {
    "at": "2026-11-20T07:43:38.363Z",
    "id": "wefiz-zarz-1-st-2026",
@@ -6108,6 +6098,16 @@
   },
   {
    "at": "2026-12-03T06:47:00.080Z",
+   "id": "wns-pedsp-0-st-2024",
+   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
+  },
+  {
+   "at": "2026-12-03T08:44:58.873Z",
+   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
+   "blad": "brak kierunku undefined w config/kierunki-us.json"
+  },
+  {
+   "at": "2026-12-03T08:44:58.873Z",
    "id": "wns-pedsp-0-st-2024",
    "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
   }
