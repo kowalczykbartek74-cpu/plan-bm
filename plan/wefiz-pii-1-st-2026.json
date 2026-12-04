@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "02.12.2026 14:12",
+ "updated": "03.12.2026 12:04",
  "changedAt": "2026-11-23T15:52:04.013Z",
- "checkedAt": "2026-12-03T08:35:18.587Z",
+ "checkedAt": "2026-12-04T05:53:14.983Z",
  "groups": {
   "C181": {
    "odd": [
@@ -433,29 +433,10 @@
     "ym": "2026-10",
     "pub": "2026-10-21",
     "text": "Dnia 23.10.2026 zostają odwołane zajęcia z dr Małgorzatą Zakrzewską-Grünwald. Termin odrobienia: 28.10.2026 godz. 8:15 sala 041"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c181-63/",
-    "title": "GRUPA C181",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Dnia 10.11.2026 zostają odwołane zajęcia z prof. Katarzyną Kozioł-Nadolna. Termin odrabiania zajęć: 15.10.2026 godz. 12:00 sala s. 607"
    }
   ],
   "zmiany": {
    "C181": [
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-15",
-     "start": "12:00",
-     "end": "13:30",
-     "pl": "Podstawy ekonomiki przedsiębiorstw",
-     "k": "W",
-     "p": "dr hab. prof. US Katarzyna Kozioł-Nadolna",
-     "r": "s",
-     "post": 5
-    },
     {
      "type": "extra",
      "kind": "change",
@@ -500,16 +481,6 @@
      "p": "dr Małgorzata Zakrzewska-Grünwald",
      "r": "s. 041",
      "post": 4
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-10",
-     "start": "12:00",
-     "pl": "Podstawy ekonomiki przedsiębiorstw",
-     "post": 5,
-     "posts": [
-      5
-     ]
     },
     {
      "type": "cancel",
@@ -604,6 +575,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-01T23:55:45.531Z"
+  "updatedAt": "2026-12-04T06:07:01.919Z"
  }
 }

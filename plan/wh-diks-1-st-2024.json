@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:48:25.524Z",
- "checkedAt": "2026-12-03T08:43:34.186Z",
+ "checkedAt": "2026-12-04T06:02:37.367Z",
  "groups": {
   "DIKS3": {
    "odd": [
@@ -765,6 +765,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-anna-kapuscinska-jawara-odwolanie-zajec-9/",
+    "title": "dr hab. Anna Kapuścińska-Jawara- odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-03",
+    "text": "Dzień dobry, informujemy, że pracownik Anna Kapuścińska-Jawara zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Literatury i Nowych Mediów Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-03 10:00 2026-12-10 8:15 303 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia polska stacjonarne drugiego stopnia 1 piśmiennictwo staropolskie konwersatorium – Przyczyna nieobecności inne Uzasadnienie opieka nad dzieckiem – nagła sytuacja Proponowana treść ogłoszenia dla studentów: sa już poinformowani Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 2 2026-12-03 13:30 2026-12-17 8:15 314 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia polska stacjonarne pierwszego stopnia 1 historia literatury polskiej – renesans wykład – Przyczyna nieobecności inne Uzasadnienie opieka nad dzieckiem – nagła sytuacja Proponowana treść ogłoszenia dla studentów: studenci zostali poinformownai Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 3 2026-12-03 15:15 2026-11-30 13:30 117 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo dziennikarstwo i komunikacja społeczna stacjonarne pierwszego stopnia 3 seminarium dyplomowe seminarium – Przyczyna nieobecności inne Uzasadnienie zajęcia niezaleznie od opieki nad dzieckiem wdniu dzisiejszym odbyły się w pełnym wymiarze 30.12 o 13.30 – jako dodatkowe, które teraz wolno uznać za seminrium planowe Proponowana treść ogłoszenia dla studentów: studenci znaja sytuację"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-barbara-popiel-kobielska-odwolanie-i-przelozenie-zajec/",
     "title": "dr Barbara Popiel-Kobielska – odwołanie i przełożenie zajęć",
     "ym": "2026-11",
@@ -791,12 +798,22 @@
     {
      "type": "note",
      "date": "2026-10-05",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
      "type": "cancel",
      "date": "2026-11-10",
+     "start": "13:30",
+     "pl": "Seminarium dyplomowe s",
+     "post": 2,
+     "posts": [
+      2
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-24",
      "start": "13:30",
      "pl": "Seminarium dyplomowe s",
      "post": 1,
@@ -805,10 +822,23 @@
      ]
     },
     {
-     "type": "cancel",
-     "date": "2026-11-24",
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-11-30",
      "start": "13:30",
+     "end": "15:00",
      "pl": "Seminarium dyplomowe s",
+     "k": "S",
+     "p": "dr hab. Anna Kapuścińska-Jawara, prof. US, dr Krzysztof Flasiński",
+     "r": "s. 117",
+     "post": 0
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-03",
+     "start": "15:15",
+     "pl": "Seminarium dyplomowe s",
+     "moved": true,
      "post": 0,
      "posts": [
       0
@@ -816,6 +846,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:11:46.785Z"
+  "updatedAt": "2026-12-04T06:14:31.978Z"
  }
 }

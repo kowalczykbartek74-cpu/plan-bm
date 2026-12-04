@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "02.12.2026 14:12",
+ "updated": "03.12.2026 12:04",
  "changedAt": "2026-11-08T20:20:40.509Z",
- "checkedAt": "2026-12-03T08:35:18.568Z",
+ "checkedAt": "2026-12-04T05:50:25.948Z",
  "groups": {
   "M520": {
    "odd": [
@@ -345,6 +345,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m520-m660-terminy-odrobienia-zajec-z-dr-hanna-czaja-cieszynska/",
+    "title": "M520, M660- terminy odrobienia zajęć z dr Hanną Czają-Cieszyńską",
+    "ym": "2026-12",
+    "pub": "2026-12-03",
+    "text": "FiR, II st, 1 rok: Teoria i zasady rachunkowości: (w) online 11.01.2027 godz. 8:15, Teoria i zasady rachunkowości (ćw) 12.01.2027, godz. 13:45, s. N104 AF, II st., 2 rok: Raportowanie zrównoważonego rozwoju (ćw) 11.01.2027, godz. 13.45, s. S0102"
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/10/grupa-m520-9/",
     "title": "Grupa M520",
     "ym": "2026-10",
@@ -364,7 +371,7 @@
     {
      "type": "note",
      "date": "2026-10-13",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -375,7 +382,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "p": "dr Hanna Czaja-Cieszyńska",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -387,10 +394,43 @@
      "k": "X",
      "p": "dr Hanna Czaja-Cieszyńska",
      "r": "N104",
-     "post": 1
+     "post": 2
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-11",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "post": 0
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-11",
+     "start": "13:45",
+     "end": "15:15",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "S0102",
+     "post": 0,
+     "dup": true
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-12",
+     "start": "13:45",
+     "end": "15:15",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "N104 AF",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-09T18:02:49.151Z"
+  "updatedAt": "2026-12-04T06:05:23.991Z"
  }
 }

@@ -8,9 +8,9 @@
  "rok": 3,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "02.12.2026 14:12",
+ "updated": "03.12.2026 12:04",
  "changedAt": "2026-11-30T16:45:19.998Z",
- "checkedAt": "2026-12-03T08:35:18.577Z",
+ "checkedAt": "2026-12-04T05:51:39.252Z",
  "groups": {
   "C321": {
    "odd": [
@@ -983,22 +983,10 @@
     "ym": "2026-10",
     "pub": "2026-10-16",
     "text": "Dnia 21.10.2026 zostają odwołane zajęcia z dr Marcinem Janowskim. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c321322-3/",
-    "title": "GRUPA C321,322",
-    "ym": "2026-10",
-    "pub": "2026-10-13",
-    "text": "Dnia 20.10.2026 zostają odwołane zajęcia z dr hab. Moniką Różycką. Termin odrabiania zajęć: 29.10.2026 godz. 13:45 sala 112 Termin odrobienia zajęć z dnia 06.10.2026: 29.10.2026 godz. 15:30 sala 112"
    }
   ],
   "zmiany": {
    "C321": [
-    {
-     "type": "note",
-     "date": "2026-10-06",
-     "post": 3
-    },
     {
      "type": "cancel",
      "date": "2026-10-06",
@@ -1008,11 +996,6 @@
      "posts": [
       0
      ]
-    },
-    {
-     "type": "note",
-     "date": "2026-10-20",
-     "post": 3
     },
     {
      "type": "note",
@@ -1028,30 +1011,6 @@
      "posts": [
       1
      ]
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-29",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "s. 112",
-     "post": 3,
-     "dup": true
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-29",
-     "start": "15:30",
-     "end": "17:00",
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "s. 112",
-     "post": 3,
-     "dup": true
     },
     {
      "type": "extra",
@@ -1081,11 +1040,6 @@
    ],
    "C322": [
     {
-     "type": "note",
-     "date": "2026-10-06",
-     "post": 3
-    },
-    {
      "type": "cancel",
      "date": "2026-10-06",
      "start": "10:00",
@@ -1094,11 +1048,6 @@
      "posts": [
       0
      ]
-    },
-    {
-     "type": "note",
-     "date": "2026-10-20",
-     "post": 3
     },
     {
      "type": "note",
@@ -1114,30 +1063,6 @@
      "posts": [
       1
      ]
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-29",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "s. 112",
-     "post": 3,
-     "dup": true
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-29",
-     "start": "15:30",
-     "end": "17:00",
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "s. 112",
-     "post": 3,
-     "dup": true
     },
     {
      "type": "extra",
@@ -1166,6 +1091,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-30T16:59:58.925Z"
+  "updatedAt": "2026-12-04T06:05:49.171Z"
  }
 }

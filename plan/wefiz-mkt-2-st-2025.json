@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "02.12.2026 14:12",
+ "updated": "03.12.2026 12:04",
  "changedAt": "2026-11-30T16:46:36.007Z",
- "checkedAt": "2026-12-03T08:35:18.585Z",
+ "checkedAt": "2026-12-04T05:52:55.372Z",
  "groups": {
   "C691": {
    "odd": [
@@ -674,6 +674,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c691-c692-4/",
+    "title": "GRUPA C691, C692",
+    "ym": "2026-12",
+    "pub": "2026-12-04",
+    "text": "Dnia 04.12. 2026 stają odwołane zajęcia z języka angielskiego z mgr Magdaleną Troczyńską. Termin odrobienia zostanie ustalony później."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c691-c692-3/",
     "title": "GRUPA C691, C692",
     "ym": "2026-11",
@@ -695,9 +702,9 @@
      "date": "2026-11-24",
      "start": "10:00",
      "pl": "Zarządzanie projektami",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -705,9 +712,9 @@
      "date": "2026-12-01",
      "start": "12:00",
      "pl": "Seminarium magisterskie",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -719,7 +726,7 @@
      "pl": "Seminarium magisterskie",
      "k": "S",
      "p": "dr Monika Spychalska-Wojtkiewicz",
-     "post": 0,
+     "post": 1,
      "dup": true
     }
    ],
@@ -729,9 +736,9 @@
      "date": "2026-11-24",
      "start": "10:00",
      "pl": "Zarządzanie projektami",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -739,9 +746,9 @@
      "date": "2026-12-01",
      "start": "12:00",
      "pl": "Seminarium magisterskie",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -753,11 +760,11 @@
      "pl": "Seminarium magisterskie",
      "k": "S",
      "p": "dr Monika Spychalska-Wojtkiewicz",
-     "post": 0,
+     "post": 1,
      "dup": true
     }
    ]
   },
-  "updatedAt": "2026-11-30T17:00:55.236Z"
+  "updatedAt": "2026-12-04T06:06:46.512Z"
  }
 }

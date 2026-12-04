@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-ee98c2ababb9",
+ "wersja": "planynst-f3be39f7ced0",
  "kierunek": "Audyt finansowy",
  "kierunekEn": "Financial Audit",
  "id": "wefiz-af-2-nst-2026",
@@ -12,7 +12,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-18T13:53:56.065Z",
- "checkedAt": "2026-12-03T08:39:31.801Z",
+ "checkedAt": "2026-12-04T05:58:36.152Z",
  "groups": {
   "E60": {
    "odd": [
@@ -2834,6 +2834,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m520-m660-terminy-odrobienia-zajec-z-dr-hanna-czaja-cieszynska/",
+    "title": "M520, M660- terminy odrobienia zajęć z dr Hanną Czają-Cieszyńską",
+    "ym": "2026-12",
+    "pub": "2026-12-03",
+    "text": "FiR, II st, 1 rok: Teoria i zasady rachunkowości: (w) online 11.01.2027 godz. 8:15, Teoria i zasady rachunkowości (ćw) 12.01.2027, godz. 13:45, s. N104 AF, II st., 2 rok: Raportowanie zrównoważonego rozwoju (ćw) 11.01.2027, godz. 13.45, s. S0102"
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/af-1-rok-st-terminy-odrobienia-zajec-z-dr-hanna-czaja-cieszynska/",
     "title": "AF 1 rok ST- terminy odrobienia zajęć z dr Hanną Czają-Cieszyńską",
     "ym": "2026-11",
@@ -2860,7 +2867,7 @@
      "k": "X",
      "p": "dr Hanna Czaja-Cieszyńska",
      "r": "S017",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -2872,7 +2879,7 @@
      "k": "X",
      "p": "dr Hanna Czaja-Cieszyńska",
      "r": "S017",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -2884,7 +2891,7 @@
      "k": "X",
      "p": "dr Hanna Czaja-Cieszyńska",
      "r": "S017",
-     "post": 0
+     "post": 1
     }
    ],
    "E61": [
@@ -2898,7 +2905,7 @@
      "k": "X",
      "p": "dr Hanna Czaja-Cieszyńska",
      "r": "S017",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -2910,7 +2917,7 @@
      "k": "X",
      "p": "dr Hanna Czaja-Cieszyńska",
      "r": "S017",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -2922,10 +2929,10 @@
      "k": "X",
      "p": "dr Hanna Czaja-Cieszyńska",
      "r": "S017",
-     "post": 0
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-11-27T15:09:42.917Z"
+  "updatedAt": "2026-12-04T06:08:46.525Z"
  }
 }

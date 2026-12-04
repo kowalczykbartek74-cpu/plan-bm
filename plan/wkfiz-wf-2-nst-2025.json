@@ -1,6 +1,6 @@
 {
  "source": "https://planyzajec-kfz.usz.edu.pl/index.html",
- "wersja": "o6.html 2026-12-02 09:57:42",
+ "wersja": "o6.html 2026-12-03 14:23:01",
  "kierunek": "Wychowanie fizyczne",
  "kierunekEn": "Physical Education",
  "id": "wkfiz-wf-2-nst-2025",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-26T14:59:47.591Z",
- "checkedAt": "2026-12-03T08:43:26.660Z",
+ "changedAt": "2026-12-04T06:02:29.893Z",
+ "checkedAt": "2026-12-04T06:02:29.893Z",
  "groups": {
   "WF2": {
    "odd": [
@@ -430,6 +430,20 @@
     {
      "d": 6,
      "time": [
+      "08:15",
+      "09:45"
+     ],
+     "pl": "Teoria i metodyka sportów zespołowych: piłka siatkowa",
+     "k": "CW",
+     "p": "mgr Kacper Cieśluk",
+     "r": "hala WKFiZ",
+     "dates": [
+      "2027-01-17"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
       "09:00",
       "09:45"
      ],
@@ -601,6 +615,20 @@
     {
      "d": 6,
      "time": [
+      "13:30",
+      "15:00"
+     ],
+     "pl": "Teoria i metodyka sportów zespołowych: piłka siatkowa",
+     "k": "CW",
+     "p": "mgr Kacper Cieśluk",
+     "r": "hala WKFiZ",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
       "15:15",
       "16:45"
      ],
@@ -612,8 +640,6 @@
       "2026-11-08",
       "2026-11-22",
       "2026-11-29",
-      "2026-12-06",
-      "2026-12-13",
       "2027-01-10"
      ]
     },
@@ -1062,6 +1088,20 @@
     {
      "d": 6,
      "time": [
+      "08:15",
+      "09:45"
+     ],
+     "pl": "Teoria i metodyka sportów zespołowych: piłka siatkowa",
+     "k": "CW",
+     "p": "mgr Kacper Cieśluk",
+     "r": "hala WKFiZ",
+     "dates": [
+      "2027-01-17"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
       "09:00",
       "09:45"
      ],
@@ -1233,6 +1273,20 @@
     {
      "d": 6,
      "time": [
+      "13:30",
+      "15:00"
+     ],
+     "pl": "Teoria i metodyka sportów zespołowych: piłka siatkowa",
+     "k": "CW",
+     "p": "mgr Kacper Cieśluk",
+     "r": "hala WKFiZ",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
       "15:15",
       "16:45"
      ],
@@ -1244,8 +1298,6 @@
       "2026-11-08",
       "2026-11-22",
       "2026-11-29",
-      "2026-12-06",
-      "2026-12-13",
       "2027-01-10"
      ]
     },

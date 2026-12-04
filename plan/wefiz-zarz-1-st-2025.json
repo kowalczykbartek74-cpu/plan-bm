@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "02.12.2026 14:12",
+ "updated": "03.12.2026 12:04",
  "changedAt": "2026-12-03T04:50:28.369Z",
- "checkedAt": "2026-12-03T08:35:18.590Z",
+ "checkedAt": "2026-12-04T05:53:49.518Z",
  "groups": {
   "C251": {
    "odd": [
@@ -538,29 +538,10 @@
     "ym": "2026-10",
     "pub": "2026-10-19",
     "text": "Dnia 28.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 28.10.2026 godz. 8:15 s. SIL 323"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c251-39/",
-    "title": "GRUPA C251",
-    "ym": "2026-10",
-    "pub": "2026-10-14",
-    "text": "Dnia 15.10.2026 o godz. 15:30 w sali SIL 315 odbędzie się odrabianie zajęć dr hab. prof. US Katarzyną Gadomska-Lila z dnia 20.10.2026 r."
    }
   ],
   "zmiany": {
    "C251": [
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-15",
-     "start": "15:30",
-     "end": "17:00",
-     "pl": "Zachowania organizacyjne",
-     "k": "CW",
-     "p": "dr hab. prof. US Katarzyna Gadomska-Lila",
-     "r": "s. SIL 315",
-     "post": 3
-    },
     {
      "type": "cancel",
      "date": "2026-10-20",
@@ -570,16 +551,6 @@
      "post": 1,
      "posts": [
       1
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-20",
-     "start": "12:00",
-     "pl": "Zachowania organizacyjne",
-     "post": 3,
-     "posts": [
-      3
      ]
     },
     {
@@ -615,6 +586,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-03T05:04:05.164Z"
+  "updatedAt": "2026-12-04T06:07:24.997Z"
  }
 }

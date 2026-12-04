@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-03T08:43:34.186Z",
+ "checkedAt": "2026-12-04T06:02:37.367Z",
  "groups": {
   "FP1": {
    "odd": [
@@ -707,6 +707,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-anna-kapuscinska-jawara-odwolanie-zajec-9/",
+    "title": "dr hab. Anna Kapuścińska-Jawara- odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-03",
+    "text": "Dzień dobry, informujemy, że pracownik Anna Kapuścińska-Jawara zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Literatury i Nowych Mediów Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-03 10:00 2026-12-10 8:15 303 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia polska stacjonarne drugiego stopnia 1 piśmiennictwo staropolskie konwersatorium – Przyczyna nieobecności inne Uzasadnienie opieka nad dzieckiem – nagła sytuacja Proponowana treść ogłoszenia dla studentów: sa już poinformowani Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 2 2026-12-03 13:30 2026-12-17 8:15 314 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia polska stacjonarne pierwszego stopnia 1 historia literatury polskiej – renesans wykład – Przyczyna nieobecności inne Uzasadnienie opieka nad dzieckiem – nagła sytuacja Proponowana treść ogłoszenia dla studentów: studenci zostali poinformownai Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 3 2026-12-03 15:15 2026-11-30 13:30 117 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo dziennikarstwo i komunikacja społeczna stacjonarne pierwszego stopnia 3 seminarium dyplomowe seminarium – Przyczyna nieobecności inne Uzasadnienie zajęcia niezaleznie od opieki nad dzieckiem wdniu dzisiejszym odbyły się w pełnym wymiarze 30.12 o 13.30 – jako dodatkowe, które teraz wolno uznać za seminrium planowe Proponowana treść ogłoszenia dla studentów: studenci znaja sytuację"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-katarzyna-ciarcinska-odwolanie-zajec-2/",
     "title": "dr Katarzyna Ciarcińska – odwołanie zajęć",
     "ym": "2026-12",
@@ -775,7 +782,7 @@
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 4,
+     "post": 5,
      "niska": true
     },
     {
@@ -783,9 +790,9 @@
      "date": "2026-11-12",
      "start": "17:00",
      "pl": "Literatura biblijna i antyczna",
-     "post": 6,
+     "post": 7,
      "posts": [
-      6
+      7
      ]
     },
     {
@@ -794,9 +801,9 @@
      "start": "15:15",
      "pl": "Historia literatury polskiej – średniowiecze",
      "moved": true,
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -804,9 +811,9 @@
      "date": "2026-11-26",
      "start": "17:00",
      "pl": "Literatura biblijna i antyczna",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -819,10 +826,33 @@
      "k": "K",
      "p": "mgr Aleksandra Majewicz",
      "r": "s. 319",
-     "post": 5
+     "post": 6
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-03",
+     "start": "13:30",
+     "pl": "Historia literatury polskiej – renesans w",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-17",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Historia literatury polskiej – renesans w",
+     "k": "W",
+     "p": "dr hab. Anna Kapuścińska-Jawara, prof. US",
+     "r": "s. 314",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-03T05:11:08.635Z"
+  "updatedAt": "2026-12-04T06:14:32.782Z"
  }
 }
