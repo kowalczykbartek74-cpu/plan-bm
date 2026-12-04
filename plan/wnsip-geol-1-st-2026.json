@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-04T06:03:18.770Z",
- "checkedAt": "2026-12-04T06:03:18.770Z",
+ "changedAt": "2026-12-04T14:45:05.167Z",
+ "checkedAt": "2026-12-04T14:45:05.167Z",
  "groups": {
   "GEOL1": {
    "odd": [
@@ -661,6 +661,13 @@
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/geologia-1-rok-i-st-zmiana-terminu-zajec-z-dr-hab-d-zawadzkim/",
+    "title": "Geologia 1 rok I st.-zmiana terminu zajęć z dr hab. D. Zawadzkim",
+    "ym": "2026-12",
+    "pub": "2026-12-04",
+    "text": "Zajęcia z Geologii fizycznej z elementami planisekcji zostają przełożone z dnia 23.12. (środa) na dzień 22.12.2026 (wtorek). Zajęcia odbędą się w godz. 10:50-12:20 w sali 218 M16a."
+   },
+   {
     "url": "https://dos.usz.edu.pl/waska/2026/11/geologia-i-st-1-rok-odwolane-zajecia-z-chemii-z-dr-t-millerem-w-dniu-4-11/",
     "title": "Geologia I st. 1 rok – odwołane zajęcia z chemii z dr T. Millerem w dniu 4.11",
     "ym": "2026-11",
@@ -675,6 +682,39 @@
      "date": "2026-11-04",
      "start": "14:20",
      "pl": "Chemia",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "change",
+     "date": "2026-12-22",
+     "start": "10:50",
+     "end": "12:20",
+     "pl": "Geologia fizyczna z elementami planisekcji",
+     "k": "W",
+     "p": "dr hab. D. Zawadzki",
+     "r": "s. 218 M16a",
+     "post": 0
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
+     "start": "12:35",
+     "pl": "Geologia fizyczna z elementami planisekcji",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-23",
+     "start": "12:45",
+     "pl": "Geologia fizyczna z elementami planisekcji",
      "post": 0,
      "posts": [
       0
@@ -682,6 +722,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:32:06.169Z"
+  "updatedAt": "2026-12-04T14:50:39.881Z"
  }
 }

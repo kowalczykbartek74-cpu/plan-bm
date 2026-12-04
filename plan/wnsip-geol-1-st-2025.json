@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:37:44.669Z",
- "checkedAt": "2026-12-04T06:03:18.770Z",
+ "checkedAt": "2026-12-04T14:45:05.167Z",
  "groups": {
   "GEOL2": {
    "odd": [
@@ -1017,10 +1017,52 @@
  },
  "dziekanat": {
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
-  "posts": [],
+  "posts": [
+   {
+    "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/geologia-2-rok-i-st-zmiana-terminu-zajec-z-dr-hab-d-zawadzkim/",
+    "title": "Geologia 2 rok I st.-zmiana terminu zajęć z dr hab. D. Zawadzkim",
+    "ym": "2026-12",
+    "pub": "2026-12-04",
+    "text": "Zajęcia z Geologii dna mórz i oceanów zostają przełożone z dnia 23.12.(środa) na dzień 21.12.2026(poniedziałek). Zajęcia odbędą się w godz. 9:00-10:30 w sali 210 M16a."
+   }
+  ],
   "zmiany": {
-   "GEOL2": []
+   "GEOL2": [
+    {
+     "type": "extra",
+     "kind": "change",
+     "date": "2026-12-21",
+     "start": "9:00",
+     "end": "10:30",
+     "pl": "Geologia mórz i oceanów",
+     "k": "W",
+     "p": "dr hab. D. Zawadzki",
+     "r": "s. 210 M16a",
+     "post": 0
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-21",
+     "start": "14:20",
+     "pl": "Geologia mórz i oceanów",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-23",
+     "start": "10:50",
+     "pl": "Geologia mórz i oceanów",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    }
+   ]
   },
-  "updatedAt": "2026-11-09T23:32:06.162Z"
+  "updatedAt": "2026-12-04T14:50:39.872Z"
  }
 }

@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:54:22.756Z",
- "checkedAt": "2026-12-04T06:03:35.185Z",
+ "checkedAt": "2026-12-04T14:45:25.453Z",
  "groups": {
   "IEBL2": {
    "odd": [
@@ -631,6 +631,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/zmiana-terminu-konsultacji-dr-hab-a-kosinskiej-prof-us-z-dnia-4-12-2026/",
+    "title": "Zmiana terminu konsultacji dr hab. A. Kosińskiej, prof. US z dnia 4.12.2026",
+    "ym": "2026-12",
+    "pub": "2026-12-04",
+    "text": "Informujemy, że konsultacje dr hab. A. Kosińskiej, prof. US z dnia 4.12.2026 zostają przełożone na dzień 11.12.2026 w godzinach 18.00 – 19.30"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/2nd-year-iebl-rescheduling-spanish-classes-a-jakobiak-2-12-2026/",
     "title": "2nd year IEBL – rescheduling Spanish classes (A. Jakóbiak) 2.12.2026",
     "ym": "2026-12",
@@ -699,13 +706,6 @@
     "ym": "2026-11",
     "pub": "2026-11-03",
     "text": "There has been a change in the class schedule – the updated schedule is on the website Rozkłady zajęć – Wydział Prawa i Administracji Uniwersytetu Szczecińskiego"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/2026/10/1-st-iebl-ma-studies-results-of-registration-for-elective-course-4/",
-    "title": "1 st. IEBL MA studies – results of registration for Elective course",
-    "ym": "2026-10",
-    "pub": "2026-10-28",
-    "text": "We would like to inform you that in the summer semester of 2026/2027 the subjects will be carried out for all students: European Competition Law (europejskie prawo konkurencji); Cybersecurity and Business (cyberbezpieczeństwo w biznesie)."
    }
   ],
   "zmiany": {
@@ -715,39 +715,6 @@
      "date": "2026-10-09",
      "start": "17:00",
      "pl": "International Trade Dispute Resolution",
-     "post": 1,
-     "posts": [
-      1
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-04",
-     "start": "17:00",
-     "pl": "Environmental Law and Business",
-     "post": 6,
-     "posts": [
-      6,
-      8
-     ]
-    },
-    {
-     "type": "note",
-     "date": "2026-11-18",
-     "post": 4,
-     "niska": true
-    },
-    {
-     "type": "note",
-     "date": "2026-11-18",
-     "post": 7,
-     "niska": true
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-18",
-     "start": "18:45",
-     "pl": "Business English",
      "post": 2,
      "posts": [
       2
@@ -755,39 +722,72 @@
     },
     {
      "type": "cancel",
+     "date": "2026-11-04",
+     "start": "17:00",
+     "pl": "Environmental Law and Business",
+     "post": 7,
+     "posts": [
+      7,
+      9
+     ]
+    },
+    {
+     "type": "note",
+     "date": "2026-11-18",
+     "post": 5,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-11-18",
+     "post": 8,
+     "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-18",
+     "start": "18:45",
+     "pl": "Business English",
+     "post": 3,
+     "posts": [
+      3
+     ]
+    },
+    {
+     "type": "cancel",
      "date": "2026-11-26",
      "start": "13:45",
      "pl": "German language",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
      "type": "note",
      "date": "2026-12-02",
-     "post": 0
+     "post": 1
     },
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-07",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-20",
-     "post": 7,
+     "post": 8,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:06:32.036Z"
+  "updatedAt": "2026-12-04T14:50:40.212Z"
  }
 }

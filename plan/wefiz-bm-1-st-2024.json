@@ -8,9 +8,9 @@
  "rok": 3,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "03.12.2026 12:04",
+ "updated": "04.12.2026 14:21",
  "changedAt": "2026-11-30T16:42:41.384Z",
- "checkedAt": "2026-12-04T05:49:00.986Z",
+ "checkedAt": "2026-12-04T14:30:45.976Z",
  "groups": {
   "C311": {
    "odd": [
@@ -610,28 +610,10 @@
     "ym": "2026-11",
     "pub": "2026-11-16",
     "text": "Dnia 17.11.2026 zostaje odwołane seminarium dyplomowe z dr hab. prof. US Jarosławem Korpysa . Termin odrobienia zajęć: 30.11.2026 godz. 17:00 gab. 405"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c311-20/",
-    "title": "GRUPA C311B",
-    "ym": "2026-10",
-    "pub": "2026-10-14",
-    "text": "Dnia 21.10.2026 zostają odwołane zajęcia z mgr inż. Justyną Szydłowska-Samsel Termin odrobienia zostanie ustalony na kolejnych zajęciach."
    }
   ],
   "zmiany": {
    "C311": [
-    {
-     "type": "cancel",
-     "date": "2026-10-21",
-     "start": "13:45",
-     "pl": "Uczenie maszynowe w aplikacjach biznesowych",
-     "g": "B",
-     "post": 7,
-     "posts": [
-      7
-     ]
-    },
     {
      "type": "cancel",
      "date": "2026-11-17",
@@ -789,6 +771,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-30T16:58:52.744Z"
+  "updatedAt": "2026-12-04T14:46:34.936Z"
  }
 }

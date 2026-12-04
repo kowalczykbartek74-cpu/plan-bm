@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "03.12.2026 12:04",
+ "updated": "04.12.2026 14:21",
  "changedAt": "2026-11-08T18:35:54.901Z",
- "checkedAt": "2026-12-04T05:49:48.276Z",
+ "checkedAt": "2026-12-04T14:31:33.306Z",
  "groups": {
   "M110": {
    "odd": [
@@ -355,6 +355,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-m110-13/",
+    "title": "Grupa M110",
+    "ym": "2026-12",
+    "pub": "2026-12-04",
+    "text": "W dniu 08.12.2026 r. zajęcia z dr Izabelą Szamrej – Baran nie odbędą się. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/m110-odrabianie-zajec-z-dr-anna-scibior-butrym-w-dniu-08-12-2026-r/",
     "title": "M110-odrabianie zajęć z dr Anną Ścibior-Butrym w dniu 08.12.2026 r.",
     "ym": "2026-11",
@@ -390,10 +397,10 @@
      "date": "2026-10-19",
      "start": "13:45",
      "pl": "Wstęp do zarządzania",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2,
-      3
+      3,
+      4
      ]
     },
     {
@@ -406,17 +413,22 @@
      "k": "W",
      "p": "dr Anna Ścibior-Butrym",
      "r": "N020",
-     "post": 2
+     "post": 3
     },
     {
      "type": "cancel",
      "date": "2026-11-16",
      "start": "13:45",
      "pl": "Wstęp do zarządzania",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-08",
+     "post": 0
     },
     {
      "type": "extra",
@@ -428,10 +440,10 @@
      "k": "W",
      "p": "dr Anna Ścibior-Butrym",
      "r": "S03",
-     "post": 0
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-11-24T15:55:16.410Z"
+  "updatedAt": "2026-12-04T14:47:09.060Z"
  }
 }

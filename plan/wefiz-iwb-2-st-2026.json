@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "03.12.2026 12:04",
+ "updated": "04.12.2026 14:21",
  "changedAt": "2026-11-23T15:50:22.587Z",
- "checkedAt": "2026-12-04T05:51:33.920Z",
+ "checkedAt": "2026-12-04T14:33:19.018Z",
  "groups": {
   "C571": {
    "odd": [
@@ -314,27 +314,10 @@
     "ym": "2026-11",
     "pub": "2026-11-23",
     "text": "Dnia 25.11.2026 zostają odwołane zajęcia z mgr inż. Justyną Szydłowska-Samsel. Termin odrobienia zajęć: 09.12.2026 godz. 15:30 sala SIL 116"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c571-23/",
-    "title": "GRUPA C571",
-    "ym": "2026-10",
-    "pub": "2026-10-14",
-    "text": "Dnia 21.10.2026 zostają odwołane zajęcia z mgr inż. Justyną Szydłowska-Samsel Termin odrobienia zostanie ustalony na kolejnych zajęciach."
    }
   ],
   "zmiany": {
    "C571": [
-    {
-     "type": "cancel",
-     "date": "2026-10-21",
-     "start": "12:00",
-     "pl": "Administrowanie systemami środowiska linux",
-     "post": 1,
-     "posts": [
-      1
-     ]
-    },
     {
      "type": "cancel",
      "date": "2026-11-25",
@@ -360,6 +343,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-03T05:02:26.157Z"
+  "updatedAt": "2026-12-04T14:47:42.002Z"
  }
 }

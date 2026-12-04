@@ -1,6 +1,6 @@
 {
  "opis": "Stan importu planów (update-plan.mjs --wszystkie). status: ok / bez zmian / czeka na zatwierdzenie / błąd (szczegoly: nowy, zmiana, bez zmian uczelni…). wydzial, zrodlo (adres strony/pliku), wersja (Aktualizacja planu albo data z nazwy pliku). Błąd = w plan/<id>.json zostaje poprzednia wersja.",
- "at": "2026-12-04T06:03:52.015Z",
+ "at": "2026-12-04T14:45:46.250Z",
  "roczniki": [
   {
    "id": "wefiz-af-2-st-2025",
@@ -8,7 +8,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 31
   },
@@ -18,7 +18,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 24
   },
@@ -28,7 +28,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 26
   },
@@ -38,7 +38,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 30
   },
@@ -48,7 +48,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 25
   },
@@ -58,7 +58,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 42
   },
@@ -68,7 +68,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 91
   },
@@ -78,7 +78,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 33
   },
@@ -88,7 +88,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 32
   },
@@ -98,7 +98,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 74
   },
@@ -108,7 +108,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 23
   },
@@ -118,7 +118,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 29
   },
@@ -128,7 +128,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 27
   },
@@ -138,7 +138,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 30
   },
@@ -148,7 +148,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 30
   },
@@ -158,7 +158,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 21
   },
@@ -168,7 +168,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 27
   },
@@ -178,7 +178,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 17
   },
@@ -188,7 +188,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 68
   },
@@ -198,7 +198,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 3,
    "zajec": 120
   },
@@ -208,7 +208,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 4,
    "zajec": 92
   },
@@ -218,7 +218,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 39
   },
@@ -228,7 +228,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 21
   },
@@ -238,7 +238,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 43
   },
@@ -248,7 +248,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 78
   },
@@ -258,7 +258,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 57
   },
@@ -268,7 +268,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 17
   },
@@ -278,7 +278,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 25
   },
@@ -288,7 +288,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 30
   },
@@ -298,7 +298,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 23
   },
@@ -308,7 +308,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 29
   },
@@ -318,7 +318,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 37
   },
@@ -328,7 +328,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 16
   },
@@ -338,7 +338,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 38
   },
@@ -348,19 +348,19 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 42
   },
   {
    "id": "wefiz-iwb-1-st-2026",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
-   "zajec": 24
+   "zajec": 26
   },
   {
    "id": "wefiz-iwb-2-st-2025",
@@ -368,7 +368,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 30
   },
@@ -378,7 +378,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 17
   },
@@ -388,7 +388,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 96
   },
@@ -398,7 +398,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 86
   },
@@ -408,17 +408,17 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 3,
    "zajec": 75
   },
   {
    "id": "wefiz-kipb-2-st-2025",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 82
   },
@@ -428,9 +428,9 @@
    "szczegoly": "zmiana",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
-   "zajec": 38
+   "zajec": 39
   },
   {
    "id": "wefiz-li-1-st-2023",
@@ -438,7 +438,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 20
   },
@@ -448,7 +448,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 30
   },
@@ -458,7 +458,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 37
   },
@@ -468,7 +468,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 25
   },
@@ -478,7 +478,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 69
   },
@@ -488,7 +488,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 41
   },
@@ -498,7 +498,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 49
   },
@@ -508,7 +508,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 31
   },
@@ -518,7 +518,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 37
   },
@@ -528,7 +528,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 15
   },
@@ -538,7 +538,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 62
   },
@@ -548,7 +548,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 3,
    "zajec": 49
   },
@@ -558,7 +558,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 29
   },
@@ -568,7 +568,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 37
   },
@@ -578,7 +578,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 27
   },
@@ -588,7 +588,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 22
   },
@@ -598,7 +598,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 20
   },
@@ -608,7 +608,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 78
   },
@@ -618,7 +618,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 35
   },
@@ -628,7 +628,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 45
   },
@@ -638,7 +638,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 85
   },
@@ -648,7 +648,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 42
   },
@@ -658,7 +658,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 3,
    "zajec": 83
   },
@@ -668,7 +668,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 35
   },
@@ -678,7 +678,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 2,
    "zajec": 42
   },
@@ -688,7 +688,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 35
   },
@@ -698,7 +698,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 25
   },
@@ -708,7 +708,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 48
   },
@@ -718,7 +718,7 @@
    "szczegoly": "bez zmian",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
-   "wersja": "03.12.2026 12:04",
+   "wersja": "04.12.2026 14:21",
    "grupy": 1,
    "zajec": 28
   },
@@ -726,7 +726,7 @@
    "id": "wefiz-af-2-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 2,
@@ -736,7 +736,7 @@
    "id": "wefiz-af-2-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 2,
@@ -746,7 +746,7 @@
    "id": "wefiz-ds-2-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -756,7 +756,7 @@
    "id": "wefiz-ds-2-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -766,27 +766,27 @@
    "id": "wefiz-ek-1-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "wersja": "planynst-b04f3463a3aa",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
-   "zajec": 92
+   "zajec": 88
   },
   {
    "id": "wefiz-ek-1-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "wersja": "planynst-b04f3463a3aa",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
-   "zajec": 92
+   "zajec": 90
   },
   {
    "id": "wefiz-ek-1-nst-2024",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -796,7 +796,7 @@
    "id": "wefiz-fir-1-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 2,
@@ -806,7 +806,7 @@
    "id": "wefiz-fir-1-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "ok",
    "szczegoly": "zmiana",
    "grupy": 2,
@@ -816,7 +816,7 @@
    "id": "wefiz-fir-1-nst-2024",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -826,7 +826,7 @@
    "id": "wefiz-fir-2-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -836,9 +836,9 @@
    "id": "wefiz-fir-2-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "wersja": "planynst-b04f3463a3aa",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 116
   },
@@ -846,7 +846,7 @@
    "id": "wefiz-iie-1-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -856,9 +856,9 @@
    "id": "wefiz-iie-1-nst-2024",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "wersja": "planynst-b04f3463a3aa",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 132
   },
@@ -866,7 +866,7 @@
    "id": "wefiz-log-1-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -876,7 +876,7 @@
    "id": "wefiz-log-1-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -886,7 +886,7 @@
    "id": "wefiz-log-1-nst-2024",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -896,7 +896,7 @@
    "id": "wefiz-log-2-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -906,7 +906,7 @@
    "id": "wefiz-log-2-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -916,7 +916,7 @@
    "id": "wefiz-li-1-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -926,7 +926,7 @@
    "id": "wefiz-li-1-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -936,7 +936,7 @@
    "id": "wefiz-li-1-nst-2024",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -946,9 +946,9 @@
    "id": "wefiz-li-1-nst-2023",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "wersja": "planynst-b04f3463a3aa",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 90
   },
@@ -956,7 +956,7 @@
    "id": "wefiz-mkt-2-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -966,7 +966,7 @@
    "id": "wefiz-mkt-2-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -976,7 +976,7 @@
    "id": "wefiz-tir-1-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -986,7 +986,7 @@
    "id": "wefiz-zarz-1-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -996,9 +996,9 @@
    "id": "wefiz-zarz-1-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "wersja": "planynst-b04f3463a3aa",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 100
   },
@@ -1006,7 +1006,7 @@
    "id": "wefiz-zarz-1-nst-2024",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -1016,7 +1016,7 @@
    "id": "wefiz-zarz-2-nst-2026",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -1026,7 +1026,7 @@
    "id": "wefiz-zarz-2-nst-2025",
    "wydzial": "wefiz",
    "zrodlo": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
-   "wersja": "planynst-f3be39f7ced0",
+   "wersja": "planynst-b04f3463a3aa",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -1227,8 +1227,8 @@
    "wydzial": "wkfiz",
    "zrodlo": "https://planyzajec-kfz.usz.edu.pl/index.html",
    "wersja": "o2.html 2026-12-03 14:23:01",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 184
   },
@@ -1237,8 +1237,8 @@
    "wydzial": "wkfiz",
    "zrodlo": "https://planyzajec-kfz.usz.edu.pl/index.html",
    "wersja": "o5.html 2026-12-03 14:23:01",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 96
   },
@@ -1257,8 +1257,8 @@
    "wydzial": "wkfiz",
    "zrodlo": "https://planyzajec-kfz.usz.edu.pl/index.html",
    "wersja": "o6.html 2026-12-03 14:23:01",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 86
   },
@@ -1277,8 +1277,8 @@
    "wydzial": "wkfiz",
    "zrodlo": "https://planyzajec-kfz.usz.edu.pl/index.html",
    "wersja": "o1.html 2026-12-03 14:23:01",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 102
   },
@@ -1455,22 +1455,22 @@
   {
    "id": "wh-fg-1-st-2025",
    "wydzial": "wh",
-   "zrodlo": "https://hum.usz.edu.pl/wp-content/uploads/FG-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-02-XII-2026.xlsx",
-   "wersja": "2026-12-02",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://hum.usz.edu.pl/wp-content/uploads/FG-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-04-XII-2026.xlsx",
+   "wersja": "2026-12-04",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 50
   },
   {
    "id": "wh-fg-1-st-2024",
    "wydzial": "wh",
-   "zrodlo": "https://hum.usz.edu.pl/wp-content/uploads/FG-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-02-XII-2026.xlsx",
-   "wersja": "2026-12-02",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://hum.usz.edu.pl/wp-content/uploads/FG-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-04-XII-2026.xlsx",
+   "wersja": "2026-12-04",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
-   "zajec": 34
+   "zajec": 38
   },
   {
    "id": "wh-fg-2-st-2026",
@@ -3482,8 +3482,8 @@
    "wydzial": "wns",
    "zrodlo": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
    "wersja": "63 plików zjazdów (21 dni)",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian",
    "grupy": 1,
    "zajec": 92,
    "kolejka": {
@@ -5113,16 +5113,6 @@
  "log": [
   {
    "at": "2026-11-20T07:43:38.363Z",
-   "id": "wefiz-zarz-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-11-20T07:43:38.363Z",
-   "id": "wefiz-zloz-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-11-20T07:43:38.363Z",
    "id": "wefiz-zoze-1-st-2024",
    "blad": "brak odpowiedzi uczelni: plan"
   },
@@ -6108,6 +6098,16 @@
   },
   {
    "at": "2026-12-04T06:03:52.015Z",
+   "id": "wns-pedsp-0-st-2024",
+   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
+  },
+  {
+   "at": "2026-12-04T14:45:46.250Z",
+   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
+   "blad": "brak kierunku undefined w config/kierunki-us.json"
+  },
+  {
+   "at": "2026-12-04T14:45:46.250Z",
    "id": "wns-pedsp-0-st-2024",
    "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
   }

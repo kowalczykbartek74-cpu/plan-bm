@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-f3be39f7ced0",
+ "wersja": "planynst-b04f3463a3aa",
  "kierunek": "Ekonomia",
  "kierunekEn": "Economics",
  "id": "wefiz-ek-1-nst-2025",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-01T23:47:18.940Z",
- "checkedAt": "2026-12-04T05:58:36.152Z",
+ "changedAt": "2026-12-04T14:40:18.678Z",
+ "checkedAt": "2026-12-04T14:40:18.678Z",
  "groups": {
   "B10": {
    "odd": [
@@ -590,20 +590,6 @@
      "r": "s. S08 Mic.64",
      "dates": [
       "2026-11-15"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "12:35",
-      "14:30"
-     ],
-     "pl": "Ekonomia zrównoważonego rozwoju",
-     "k": "CW",
-     "p": "dr Izabela Szamrej-Baran",
-     "r": "s. S02 Mic.64",
-     "dates": [
-      "2026-12-06"
      ]
     },
     {
@@ -1258,20 +1244,6 @@
      "d": 6,
      "time": [
       "12:35",
-      "14:30"
-     ],
-     "pl": "Ekonomia zrównoważonego rozwoju",
-     "k": "CW",
-     "p": "dr Izabela Szamrej-Baran",
-     "r": "s. S02 Mic.64",
-     "dates": [
-      "2026-12-06"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "12:35",
       "16:15"
      ],
      "pl": "Sprawozdawczość finansowa",
@@ -1484,6 +1456,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-a10-oraz-b10-odwolanie-zajec-z-dr-i-szamrej-baran-w-dniach-5-6-12-2026-r/",
+    "title": "Grupa A10 oraz B10 – odwołanie zajęć z dr I. Szamrej-Baran w dniach 5-6.12.2026 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-04",
+    "text": "Informujemy, że wszystkie zajęcia z dr Izabelą Szamrej-Baran w dniach 5-6.12.2026 r. zostają odwołane. Odrobienie zajęć zostanie ustalone w terminie późniejszym."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/10/m310-odwolanie-zajec-z-dr-ewa-bilewicz-w-dniu-20-10-2026-r/",
     "title": "M310- odwołanie zajęć z dr Ewą Bilewicz w dniu 20.10.2026 r.",
     "ym": "2026-10",
@@ -1494,6 +1473,6 @@
   "zmiany": {
    "B10": []
   },
-  "updatedAt": "2026-11-09T18:05:48.571Z"
+  "updatedAt": "2026-12-04T14:49:56.476Z"
  }
 }

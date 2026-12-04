@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/FG-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-02-XII-2026.xlsx",
- "wersja": "2026-12-02",
- "sha256": "83ec1226da4448089d3622f81ffa76237e9aa47f449855e37b8a276ebe7ac587",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/FG-I-st.-plan-zajec-semestr-zimowy-2026_-2027-zm.-04-XII-2026.xlsx",
+ "wersja": "2026-12-04",
+ "sha256": "b34fdf7108b5cd34526751f41f607227d84f3572566dcdaec30b2b9531d4f27f",
  "kierunek": "Filologia germańska",
  "kierunekEn": "German Philology",
  "id": "wh-fg-1-st-2024",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-03T04:59:17.680Z",
- "checkedAt": "2026-12-04T06:02:37.367Z",
+ "changedAt": "2026-12-04T14:44:18.594Z",
+ "checkedAt": "2026-12-04T14:44:18.594Z",
  "groups": {
   "FG3": {
    "odd": [
@@ -79,18 +79,10 @@
      ],
      "pl": "Konwersatorium dyplomowe – literaturoznawstwo w zastępstwie za",
      "k": "K",
-     "p": "dr Paulina Kaczocha, dr Joanna Sumbo",
+     "p": "dr Paulina Kaczocha, dr Joanna Sumbor",
      "r": "s. 220, bud. 6 WKFiZ",
      "dates": [
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-15",
-      "2026-12-22",
-      "2026-12-29",
-      "2027-01-05",
-      "2027-01-12",
-      "2027-01-19",
-      "2027-01-26"
+      "2026-12-01"
      ]
     },
     {
@@ -125,6 +117,24 @@
       "13:30",
       "15:00"
      ],
+     "pl": "\\ r. r.- r. – dyplomowe – literaturoznawstwo w zastępstwie za",
+     "k": "K",
+     "p": "dr Kaczocha, dr Sumbor Konwersatorium, dr Paulina Kaczocha, dr Joanna Sumbor",
+     "r": "s. 220, bud. 6 WKFiZ",
+     "dates": [
+      "2026-12-08",
+      "2026-12-15",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "13:30",
+      "15:00"
+     ],
      "pl": "Dydaktyka przedmiotu w szkole podstawowej",
      "k": "W",
      "p": "dr Paulina Kaczocha",
@@ -139,6 +149,20 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24"
+     ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "15:15",
+      "16:45"
+     ],
+     "pl": "Konwersatorium dyplomowe – literaturoznawstwo w zastępstwie za",
+     "k": "K",
+     "p": "dr Paulina Kaczocha, dr Joanna Sumbor",
+     "r": "s. 220, bud. 6 WKFiZ",
+     "dates": [
+      "2026-12-08"
      ]
     },
     {
@@ -345,18 +369,10 @@
      ],
      "pl": "Konwersatorium dyplomowe – literaturoznawstwo w zastępstwie za",
      "k": "K",
-     "p": "dr Paulina Kaczocha, dr Joanna Sumbo",
+     "p": "dr Paulina Kaczocha, dr Joanna Sumbor",
      "r": "s. 220, bud. 6 WKFiZ",
      "dates": [
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-15",
-      "2026-12-22",
-      "2026-12-29",
-      "2027-01-05",
-      "2027-01-12",
-      "2027-01-19",
-      "2027-01-26"
+      "2026-12-01"
      ]
     },
     {
@@ -391,6 +407,24 @@
       "13:30",
       "15:00"
      ],
+     "pl": "\\ r. r.- r. – dyplomowe – literaturoznawstwo w zastępstwie za",
+     "k": "K",
+     "p": "dr Kaczocha, dr Sumbor Konwersatorium, dr Paulina Kaczocha, dr Joanna Sumbor",
+     "r": "s. 220, bud. 6 WKFiZ",
+     "dates": [
+      "2026-12-08",
+      "2026-12-15",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26"
+     ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "13:30",
+      "15:00"
+     ],
      "pl": "Dydaktyka przedmiotu w szkole podstawowej",
      "k": "W",
      "p": "dr Paulina Kaczocha",
@@ -405,6 +439,20 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24"
+     ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "15:15",
+      "16:45"
+     ],
+     "pl": "Konwersatorium dyplomowe – literaturoznawstwo w zastępstwie za",
+     "k": "K",
+     "p": "dr Paulina Kaczocha, dr Joanna Sumbor",
+     "r": "s. 220, bud. 6 WKFiZ",
+     "dates": [
+      "2026-12-08"
      ]
     },
     {

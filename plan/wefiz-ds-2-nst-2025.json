@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-f3be39f7ced0",
+ "wersja": "planynst-b04f3463a3aa",
  "kierunek": "Data Science",
  "kierunekEn": "Data Science",
  "id": "wefiz-ds-2-nst-2025",
@@ -12,7 +12,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-27T18:24:21.591Z",
- "checkedAt": "2026-12-04T05:58:36.152Z",
+ "checkedAt": "2026-12-04T14:40:18.678Z",
  "groups": {
   "F40": {
    "odd": [
@@ -2354,6 +2354,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-a10-oraz-b10-odwolanie-zajec-z-dr-i-szamrej-baran-w-dniach-5-6-12-2026-r/",
+    "title": "Grupa A10 oraz B10 – odwołanie zajęć z dr I. Szamrej-Baran w dniach 5-6.12.2026 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-04",
+    "text": "Informujemy, że wszystkie zajęcia z dr Izabelą Szamrej-Baran w dniach 5-6.12.2026 r. zostają odwołane. Odrobienie zajęć zostanie ustalone w terminie późniejszym."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/11/grupa-f40-zmiana-terminu-zajec-seminarium-z-dr-k-lorenzem/",
     "title": "Grupa F40-Zmiana terminu zajęć seminarium z dr K. Lorenzem",
     "ym": "2026-11",
@@ -2380,11 +2387,11 @@
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 0,
+     "post": 1,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:42:54.695Z"
+  "updatedAt": "2026-12-04T14:49:56.412Z"
  }
 }
