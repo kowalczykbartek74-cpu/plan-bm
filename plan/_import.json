@@ -1,6 +1,6 @@
 {
  "opis": "Stan importu planów (update-plan.mjs --wszystkie). status: ok / bez zmian / czeka na zatwierdzenie / błąd (szczegoly: nowy, zmiana, bez zmian uczelni…). wydzial, zrodlo (adres strony/pliku), wersja (Aktualizacja planu albo data z nazwy pliku). Błąd = w plan/<id>.json zostaje poprzednia wersja.",
- "at": "2026-12-05T15:31:06.947Z",
+ "at": "2026-12-05T16:12:00.855Z",
  "roczniki": [
   {
    "id": "wefiz-af-2-st-2025",
@@ -5113,16 +5113,6 @@
  "log": [
   {
    "at": "2026-11-20T07:43:38.363Z",
-   "id": "wns-*",
-   "blad": "brak odpowiedzi: https://nsp.usz.edu.pl/wp-content/uploads/AK-I-93.pdf"
-  },
-  {
-   "at": "2026-11-20T07:43:38.363Z",
-   "id": "wnsip-*",
-   "blad": "brak odpowiedzi: https://spr.usz.edu.pl/wp-content/uploads/biol_1-rok-I-st.-akt.-30.10.pdf"
-  },
-  {
-   "at": "2026-11-20T07:43:38.363Z",
    "id": "wpia-*",
    "blad": "brak odpowiedzi: https://wpia.usz.edu.pl/wp-content/uploads/I-SSP-26.pdf"
   },
@@ -6108,6 +6098,16 @@
   },
   {
    "at": "2026-12-05T15:31:06.947Z",
+   "id": "wns-pedsp-0-st-2024",
+   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
+  },
+  {
+   "at": "2026-12-05T16:12:00.855Z",
+   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
+   "blad": "brak kierunku undefined w config/kierunki-us.json"
+  },
+  {
+   "at": "2026-12-05T16:12:00.855Z",
    "id": "wns-pedsp-0-st-2024",
    "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
   }
