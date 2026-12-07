@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "04.12.2026 14:21",
- "changedAt": "2026-11-20T13:59:57.666Z",
- "checkedAt": "2026-12-06T16:04:51.791Z",
+ "updated": "07.12.2026 09:51",
+ "changedAt": "2026-12-07T16:51:37.216Z",
+ "checkedAt": "2026-12-07T16:51:37.216Z",
  "groups": {
   "C101": {
    "odd": [
@@ -304,7 +304,6 @@
      "k": "K",
      "p": "dr nauk o zdrowiu Elżbieta Dróżdż-Kubicka",
      "r": "sala 042",
-     "tag": "e-learning",
      "dates": [
       "2026-12-07",
       "2027-01-25"
@@ -636,29 +635,10 @@
     "ym": "2026-10",
     "pub": "2026-10-21",
     "text": "Szanowni Studenci od 26.10.2026 nastąpiła zmiana w planie zajęć w poniedziałek parzysty. Zajęcia z mgr Joanną Sauk będą odbywały się o godz. 10:00 w sali 042."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c101-3/",
-    "title": "GRUPA C101",
-    "ym": "2026-10",
-    "pub": "2026-10-15",
-    "text": "Dnia 04.11.2026 zostają odwołane zajęcia z prof. Katarzyną Kozioł-Nadolna. Termin odrabiania zajęć: 22.10.2026 godz. 8:15 sala s. 523"
    }
   ],
   "zmiany": {
    "C101": [
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-22",
-     "start": "8:15",
-     "end": "9:45",
-     "pl": "Podstawy zarządzania w ochronie zdrowia",
-     "k": "CW",
-     "p": "dr hab. prof. US Katarzyna Kozioł-Nadolna",
-     "r": "s",
-     "post": 5
-    },
     {
      "type": "extra",
      "kind": "makeup",
@@ -671,16 +651,6 @@
      "r": "s. 042",
      "post": 4,
      "dup": true
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-04",
-     "start": "8:15",
-     "pl": "Podstawy zarządzania w ochronie zdrowia",
-     "post": 5,
-     "posts": [
-      5
-     ]
     },
     {
      "type": "note",
@@ -927,6 +897,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:42:39.972Z"
+  "updatedAt": "2026-12-07T17:05:28.238Z"
  }
 }

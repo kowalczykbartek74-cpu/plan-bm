@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "04.12.2026 14:21",
+ "updated": "07.12.2026 09:51",
  "changedAt": "2026-11-23T15:52:04.013Z",
- "checkedAt": "2026-12-06T16:04:51.786Z",
+ "checkedAt": "2026-12-07T16:50:42.162Z",
  "groups": {
   "C181": {
    "odd": [
@@ -400,6 +400,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c181-69/",
+    "title": "GRUPA C181",
+    "ym": "2026-12",
+    "pub": "2026-12-07",
+    "text": "Dnia 07.12.2026 zostają odwołane zajęcia z mgr Krzysztofem Kosmala. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c181-68/",
     "title": "GRUPA C181",
     "ym": "2026-11",
@@ -447,16 +454,16 @@
      "k": "CW",
      "p": "mgr Julia Klimek",
      "r": "s. 046",
-     "post": 3
+     "post": 4
     },
     {
      "type": "cancel",
      "date": "2026-10-23",
      "start": "10:00",
      "pl": "Podstawy makroekonomii",
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
@@ -465,9 +472,9 @@
      "start": "12:00",
      "pl": "Podstawy ekonomiki przedsiębiorstw",
      "moved": true,
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
@@ -480,16 +487,16 @@
      "k": "CW",
      "p": "dr Małgorzata Zakrzewska-Grünwald",
      "r": "s. 041",
-     "post": 4
+     "post": 5
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "15:30",
      "pl": "Podstawy prawa dla ekonomistów",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -502,16 +509,26 @@
      "k": "CW",
      "p": "mgr Marcin Podlewski",
      "r": "s. 707",
-     "post": 1
+     "post": 2
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-07",
+     "start": "13:45",
+     "pl": "Marketing w małej firmie",
+     "post": 0,
+     "posts": [
+      0
+     ]
     },
     {
      "type": "cancel",
      "date": "2027-01-11",
      "start": "10:00",
      "pl": "Metody twórczego rozwiązywania problemów",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -519,9 +536,9 @@
      "date": "2027-01-11",
      "start": "12:00",
      "pl": "Metody twórczego rozwiązywania problemów",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -529,9 +546,9 @@
      "date": "2027-01-12",
      "start": "10:00",
      "pl": "Sztuka wystąpień publicznych",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -544,7 +561,7 @@
      "k": "CW",
      "p": "mgr Sebastian Matysik",
      "r": "s. 507",
-     "post": 2,
+     "post": 3,
      "dup": true
     },
     {
@@ -557,7 +574,7 @@
      "k": "CW",
      "p": "mgr Sebastian Matysik",
      "r": "s. 607",
-     "post": 2,
+     "post": 3,
      "dup": true
     },
     {
@@ -570,11 +587,11 @@
      "k": "K",
      "p": "dr Marta Sidorkiewicz",
      "r": "s. 041",
-     "post": 0,
+     "post": 1,
      "dup": true
     }
    ]
   },
-  "updatedAt": "2026-12-04T06:07:01.919Z"
+  "updatedAt": "2026-12-07T17:04:42.756Z"
  }
 }

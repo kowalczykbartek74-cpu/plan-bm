@@ -1,7 +1,7 @@
 {
- "source": "https://spr.usz.edu.pl/wp-content/uploads/oceanografia-I-st.-3-rok-akt.-24.11.pdf",
- "wersja": "2026-11-24",
- "sha256": "dfe69606cd3235f5aa8ed591a2a8fd4884c27f0ffa8e37eff51679e84ebb26c2",
+ "source": "https://spr.usz.edu.pl/wp-content/uploads/oceanografia-I-st.-3-rok-akt.-7.12..pdf",
+ "wersja": "2026-12-07",
+ "sha256": "282378b57a64eb1081d6f77744c76a7cf749c8db7b662da4ce1c8d4f9d3901f4",
  "kierunek": "Oceanografia",
  "kierunekEn": "Oceanography",
  "id": "wnsip-ocean-1-st-2024",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-24T15:53:19.057Z",
- "checkedAt": "2026-12-06T16:13:47.763Z",
+ "changedAt": "2026-12-07T17:00:47.678Z",
+ "checkedAt": "2026-12-07T17:00:47.678Z",
  "groups": {
   "OCEAN3": {
    "odd": [
@@ -120,7 +120,8 @@
       "2026-12-22",
       "2026-12-29",
       "2027-01-05",
-      "2027-01-12"
+      "2027-01-12",
+      "2027-01-19"
      ]
     },
     {
@@ -507,7 +508,8 @@
       "2026-12-22",
       "2026-12-29",
       "2027-01-05",
-      "2027-01-12"
+      "2027-01-12",
+      "2027-01-19"
      ]
     },
     {
@@ -935,6 +937,13 @@
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/oceanografia-i-st-3-rok-odwolanie-zajec-z-dr-inz-b-wawrzyniak-wydrowska/",
+    "title": "Oceanografia I st. 3 rok-odwołanie zajęć z dr inż. B. Wawrzyniak -Wydrowską",
+    "ym": "2026-12",
+    "pub": "2026-12-07",
+    "text": "Zajęcia z e kologii biocenoz osadów morskich w dn. 08.12.2026r. zostają odwołane."
+   },
+   {
     "url": "https://dos.usz.edu.pl/waska/2026/11/odwolane-zajecia-z-jezyka-niemieckiego-z-mgr-m-kisiel-spychala/",
     "title": "Odwołane zajęcia z języka niemieckiego z mgr M. Kisiel-Spychałą",
     "ym": "2026-11",
@@ -963,9 +972,9 @@
      "date": "2026-10-07",
      "start": "08:15",
      "pl": "Podstawy botaniki morskiej",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -973,18 +982,28 @@
      "date": "2026-10-07",
      "start": "10:50",
      "pl": "Podstawy botaniki morskiej",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
      "type": "note",
      "date": "2026-10-26",
-     "post": 1
+     "post": 2
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-08",
+     "start": "09:05",
+     "pl": "Ekologia biocenoz osadów morskich",
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-11-18T14:08:21.292Z"
+  "updatedAt": "2026-12-07T17:15:54.604Z"
  }
 }

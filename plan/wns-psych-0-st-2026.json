@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:36:16.379Z",
- "checkedAt": "2026-12-06T16:13:04.239Z",
+ "checkedAt": "2026-12-07T17:00:00.203Z",
  "groups": {
   "PSYCH1": {
    "odd": [
@@ -1409,6 +1409,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/odwolanie-zajec-z-dr-tomaszem-szubartem-7-xii/",
+    "title": "Odwołanie zajęć z dr. Tomaszem Szubartem (7 XII)",
+    "ym": "2026-12",
+    "pub": "2026-12-07",
+    "text": "Zajęcia z przedmiotu Filozofia z elementami logiki w dniu 7 XII z dr. Tomaszem Szubartem zostają odwołane. Termin odpracowania zajęć zostanie uzgodniony ze studentami. Proponowana treść ogłoszenia dla studentów: Termin odrabiania w miesiącu styczniu – ustalimy na następnych zajęciach. Proszę przeczytać Kartezjusza VI Medytację."
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/zmiana-terminu-realizacji-zajec-z-dr-malgorzata-szczesniak/",
     "title": "Zmiana terminu realizacji zajęć z dr Małgorzatą Szcześniak",
     "ym": "2026-12",
@@ -1456,7 +1463,7 @@
     {
      "type": "note",
      "date": "2026-10-19",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
@@ -1465,9 +1472,9 @@
      "start": "10:00",
      "pl": "Psychologia rozwoju człowieka w cyklu życia",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -1476,10 +1483,16 @@
      "start": "11:45",
      "pl": "Psychologia rozwoju człowieka w cyklu życia",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-07",
+     "post": 0,
+     "niska": true
     },
     {
      "type": "extra",
@@ -1491,7 +1504,7 @@
      "k": "LAB",
      "p": "dr A. Malinowska",
      "r": "s. 12H",
-     "post": 1
+     "post": 2
     },
     {
      "type": "cancel",
@@ -1499,9 +1512,9 @@
      "start": "08:15",
      "pl": "Historia myśli psychologicznej",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -1510,9 +1523,9 @@
      "start": "08:15",
      "pl": "Historia myśli psychologicznej",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -1525,7 +1538,7 @@
      "k": "CW",
      "p": "dr A. Malinowska",
      "r": "s. 12H",
-     "post": 1
+     "post": 2
     },
     {
      "type": "cancel",
@@ -1533,9 +1546,9 @@
      "start": "10:00",
      "pl": "Filozofia z elementami logiki",
      "moved": true,
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -1544,9 +1557,9 @@
      "start": "11:45",
      "pl": "Filozofia z elementami logiki",
      "moved": true,
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -1555,9 +1568,9 @@
      "start": "13:30",
      "pl": "Filozofia z elementami logiki",
      "moved": true,
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -1566,9 +1579,9 @@
      "start": "15:15",
      "pl": "Filozofia z elementami logiki",
      "moved": true,
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -1581,7 +1594,7 @@
      "k": "W",
      "p": "dr M. Szcześniak",
      "r": "s. 117",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -1593,7 +1606,7 @@
      "k": "W",
      "p": "dr M. Szcześniak",
      "r": "s. 117",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -1605,7 +1618,7 @@
      "k": "CW",
      "p": "dr T. Szubart",
      "r": "s. 152",
-     "post": 2
+     "post": 3
     },
     {
      "type": "extra",
@@ -1617,7 +1630,7 @@
      "k": "CW",
      "p": "dr T. Szubart",
      "r": "s. 152",
-     "post": 2
+     "post": 3
     },
     {
      "type": "extra",
@@ -1629,10 +1642,10 @@
      "k": "CW",
      "p": "dr T. Szubart",
      "r": "s. 152",
-     "post": 2
+     "post": 3
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:04:47.093Z"
+  "updatedAt": "2026-12-07T17:14:05.376Z"
  }
 }

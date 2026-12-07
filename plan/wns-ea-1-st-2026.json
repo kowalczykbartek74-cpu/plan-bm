@@ -1,7 +1,7 @@
 {
- "source": "https://nsp.usz.edu.pl/wp-content/uploads/EA-I-132.pdf",
- "wersja": "EA-I-132.pdf",
- "sha256": "1cc927f1efba2139bce30601e7df986c7de83715b61e783e6ef1a00cbbe0f3ba",
+ "source": "https://nsp.usz.edu.pl/wp-content/uploads/EA-I-133.pdf",
+ "wersja": "EA-I-133.pdf",
+ "sha256": "eb7aa64dab51370c04f9d9073b132b9dc5ec1ef141d5e7a28423af12589aafb8",
  "kierunek": "Edukacja artystyczna",
  "kierunekEn": "Art Education",
  "id": "wns-ea-1-st-2026",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-03T04:59:18.563Z",
- "checkedAt": "2026-12-06T16:13:04.239Z",
+ "changedAt": "2026-12-07T17:00:00.203Z",
+ "checkedAt": "2026-12-07T17:00:00.203Z",
  "groups": {
   "EA1": {
    "odd": [
@@ -418,15 +418,15 @@
      ],
      "p": "dr hab. H. Kupiec, prof. US",
      "r": "s. 35 ul. Ogińskiego 16-17",
-     "n": "ost zaj do g. 17:30",
+     "n": "pierwsze zaj do g. 17:30",
      "pg": "lab:1",
      "dates": [
-      "2026-12-09",
-      "2026-12-16",
       "2026-12-23",
       "2026-12-30",
       "2027-01-06",
-      "2027-01-13"
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
      ]
     },
     {
@@ -1061,15 +1061,15 @@
      ],
      "p": "dr hab. H. Kupiec, prof. US",
      "r": "s. 35 ul. Ogińskiego 16-17",
-     "n": "ost zaj do g. 17:30",
+     "n": "pierwsze zaj do g. 17:30",
      "pg": "lab:1",
      "dates": [
-      "2026-12-09",
-      "2026-12-16",
       "2026-12-23",
       "2026-12-30",
       "2027-01-06",
-      "2027-01-13"
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
      ]
     },
     {

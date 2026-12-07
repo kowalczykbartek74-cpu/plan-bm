@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-06T16:14:04.662Z",
+ "checkedAt": "2026-12-07T17:01:07.003Z",
  "groups": {
   "PRAWO5": {
    "odd": [
@@ -877,6 +877,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/termin-egzaminu-z-przedmiotu-teoria-prawa-prof-dr-hab-w-patryas/",
+    "title": "Termin egzaminu z przedmiotu Teoria prawa (prof. dr hab. W. Patryas)",
+    "ym": "2026-12",
+    "pub": "2026-12-07",
+    "text": "Informujemy, że termin egzaminu z przedmiotu Teoria prawa u prof. dra hab. W. Patryasa dla osób, które miały usprawiedliwienia terminów, został wyznaczony na dzień 19.12.2026 r. o godzinie 9.00 (gab. 105)"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-v-zaliczenie-z-przedmiotu-postepowanie-rejestrowe-i-wieczystoksiegowe-dr-m-bialkowski/",
     "title": "SSP V – zaliczenie z przedmiotu Postępowanie rejestrowe i wieczystoksięgowe ( dr M.Białkowski)",
     "ym": "2026-12",
@@ -994,13 +1001,13 @@
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 14,
+     "post": 15,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-13",
-     "post": 12,
+     "post": 13,
      "niska": true
     },
     {
@@ -1008,9 +1015,9 @@
      "date": "2026-11-13",
      "start": "11:45",
      "pl": "Wina w polskim prawie karnym - KDW V",
-     "post": 13,
+     "post": 14,
      "posts": [
-      13
+      14
      ]
     },
     {
@@ -1018,9 +1025,9 @@
      "date": "2026-11-24",
      "start": "08:15",
      "pl": "Zasady techniki normotwórczej",
-     "post": 7,
+     "post": 8,
      "posts": [
-      7
+      8
      ]
     },
     {
@@ -1028,15 +1035,15 @@
      "date": "2026-11-24",
      "start": "10:00",
      "pl": "Filozofia prawa",
-     "post": 7,
+     "post": 8,
      "posts": [
-      7
+      8
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 10,
+     "post": 11,
      "niska": true
     },
     {
@@ -1049,12 +1056,12 @@
      "k": "K",
      "p": "mgr K. Dzwonkowska",
      "r": "s. 112-114 al",
-     "post": 13
+     "post": 14
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 10,
+     "post": 11,
      "niska": true
     },
     {
@@ -1062,9 +1069,9 @@
      "date": "2026-12-03",
      "start": "13:30",
      "pl": "Seminarium dyplomowe",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
@@ -1072,9 +1079,9 @@
      "date": "2026-12-08",
      "start": "14:30",
      "pl": "Prawo wyborcze - KDW IV",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -1087,7 +1094,7 @@
      "k": "W",
      "p": "dr hab. M. Nawrocki, prof. US",
      "r": "s. 219",
-     "post": 4
+     "post": 5
     },
     {
      "type": "extra",
@@ -1098,7 +1105,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "s. 7-9 al",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -1110,12 +1117,7 @@
      "k": "W",
      "p": "prof. dr hab. H. Paluszkiewicz",
      "r": "s. 222",
-     "post": 2
-    },
-    {
-     "type": "note",
-     "date": "2026-12-22",
-     "post": 0
+     "post": 3
     },
     {
      "type": "note",
@@ -1125,7 +1127,12 @@
     {
      "type": "note",
      "date": "2026-12-22",
-     "post": 11
+     "post": 2
+    },
+    {
+     "type": "note",
+     "date": "2026-12-22",
+     "post": 12
     },
     {
      "type": "extra",
@@ -1137,10 +1144,10 @@
      "k": "K",
      "p": "dr A. Pyrzyńska",
      "r": "s. 222",
-     "post": 5
+     "post": 6
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:06:32.072Z"
+  "updatedAt": "2026-12-07T17:15:54.820Z"
  }
 }

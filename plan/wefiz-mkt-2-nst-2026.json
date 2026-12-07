@@ -12,7 +12,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T09:23:11.440Z",
- "checkedAt": "2026-12-06T16:09:03.080Z",
+ "checkedAt": "2026-12-07T16:55:58.513Z",
  "groups": {
   "E91": {
    "odd": [
@@ -1312,10 +1312,18 @@
  },
  "dziekanat": {
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
-  "posts": [],
+  "posts": [
+   {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/konsultacje-z-mgr-krzysztofem-kosmala/",
+    "title": "Konsultacje z mgr Krzysztofem Kosmala",
+    "ym": "2026-12",
+    "pub": "2026-12-07",
+    "text": "Dnia 07.12.2026 zostają odwołane konsultacje z mgr Krzysztofem Kosmala."
+   }
+  ],
   "zmiany": {
    "E91": []
   },
-  "updatedAt": "2026-11-09T18:06:00.814Z"
+  "updatedAt": "2026-12-07T17:09:43.411Z"
  }
 }

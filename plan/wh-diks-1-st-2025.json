@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-18T13:57:56.018Z",
- "checkedAt": "2026-12-06T16:13:03.360Z",
+ "checkedAt": "2026-12-07T16:59:59.271Z",
  "groups": {
   "DIKS2": {
    "odd": [
@@ -1005,6 +1005,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-jaroslaw-borowiec-odwolanie-zajec-2/",
+    "title": "dr Jarosław Borowiec -odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-07",
+    "text": "Dzień dobry, informujemy, że pracownik Jarosław Borowiec zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Literatury i Nowych Mediów Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-09 10:00 – – – DiKS-SIo.25-2-US-DZO-KPK.1 Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo dziennikarstwo i komunikacja społeczna stacjonarne pierwszego stopnia 2 historia polskiej krytyki i publicystyki kulturalnej konwersatorium – Przyczyna nieobecności wyjazd służbowy Proponowana treść ogłoszenia dla studentów: Szanowni Państwo, przepraszam za odwołanie zajęć. Jest to związane z moim wyjazdem służbowym. Zgodnie z naszymi ustaleniami odrobimy te zajęcia w styczniu. Szczegóły ustalimy przy najbliższym spotkaniu. Życzę Państwu dobrego czasu. Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 2 2026-12-09 17:00 – – – SPI-SI.25-21 Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo studia pisarskie stacjonarne pierwszego stopnia 2 powieść i świat konwersatorium – Przyczyna nieobecności wyjazd służbowy Proponowana treść ogłoszenia dla studentów: Szanowni Państwo, przepraszam za odwołanie zajęć. Jest to związane z moim wyjazdem służbowym. Zgodnie z naszymi ustaleniami odrobimy te zajęcia w styczniu. Szczegóły ustalimy przy najbliższym spotkaniu. Życzę Państwu dobrego czasu."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-barbara-popiel-kobielska-odwolanie-i-przelozenie-zajec/",
     "title": "dr Barbara Popiel-Kobielska – odwołanie i przełożenie zajęć",
     "ym": "2026-11",
@@ -1031,7 +1038,7 @@
     {
      "type": "note",
      "date": "2026-10-05",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
@@ -1039,9 +1046,9 @@
      "date": "2026-11-10",
      "start": "10:00",
      "pl": "Retotyka i erystyka dziennikarska",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -1049,6 +1056,16 @@
      "date": "2026-11-10",
      "start": "11:45",
      "pl": "Retotyka i erystyka dziennikarska",
+     "post": 2,
+     "posts": [
+      2
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-24",
+     "start": "10:00",
+     "pl": "Retotyka i erystyka dziennikarska",
      "post": 1,
      "posts": [
       1
@@ -1057,18 +1074,18 @@
     {
      "type": "cancel",
      "date": "2026-11-24",
-     "start": "10:00",
+     "start": "11:45",
      "pl": "Retotyka i erystyka dziennikarska",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
      "type": "cancel",
-     "date": "2026-11-24",
-     "start": "11:45",
-     "pl": "Retotyka i erystyka dziennikarska",
+     "date": "2026-12-09",
+     "start": "10:00",
+     "pl": "Historia polskiej krytyki i publicystyki kulturalnej",
      "post": 0,
      "posts": [
       0
@@ -1076,6 +1093,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:11:46.797Z"
+  "updatedAt": "2026-12-07T17:12:19.645Z"
  }
 }

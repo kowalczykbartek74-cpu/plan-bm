@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "04.12.2026 14:21",
+ "updated": "07.12.2026 09:51",
  "changedAt": "2026-11-08T20:19:50.319Z",
- "checkedAt": "2026-12-06T16:04:51.763Z",
+ "checkedAt": "2026-12-07T16:46:53.268Z",
  "groups": {
   "M540": {
    "odd": [
@@ -385,6 +385,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-m540-3/",
+    "title": "Grupa M540",
+    "ym": "2026-12",
+    "pub": "2026-12-07",
+    "text": "Wykład z przedmiotu Finanse stosowane z dr Martą Musiał zostaje przeniesiony z dnia 9.12.2026 na 21.12.2026 godz. 10.00 s.S0102 Mic.64."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/m540-termin-odrobienia-wykladu-z-dnia-04-11-26-r-z-dr-malgorzata-zakrzewska-grunwald/",
     "title": "M540- termin odrobienia wykładu z dnia 04.11.26 r. z dr Małgorzatą Zakrzewską-Grünwald",
     "ym": "2026-11",
@@ -399,9 +406,9 @@
      "date": "2026-11-04",
      "start": "12:00",
      "pl": "Współczesna makroekonomia",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -409,9 +416,9 @@
      "date": "2026-11-04",
      "start": "13:45",
      "pl": "Współczesna makroekonomia",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -424,10 +431,32 @@
      "k": "X",
      "p": "dr Małgorzata Zakrzewska-Grünwald",
      "r": "S03",
+     "post": 1
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-09",
+     "start": "13:45",
+     "pl": "Finanse stosowane",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-21",
+     "start": "10:00",
+     "end": "11:30",
+     "pl": "Finanse stosowane",
+     "k": "W",
+     "p": "dr Marta Musiał",
+     "r": "S0102 Mic.64",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-09T18:02:32.424Z"
+  "updatedAt": "2026-12-07T17:02:40.750Z"
  }
 }

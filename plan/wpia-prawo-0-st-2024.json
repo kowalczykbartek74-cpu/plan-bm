@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-06T16:14:04.662Z",
- "checkedAt": "2026-12-06T16:14:04.662Z",
+ "changedAt": "2026-12-07T17:01:07.003Z",
+ "checkedAt": "2026-12-07T17:01:07.003Z",
  "groups": {
   "PRAWO3": {
    "odd": [
@@ -2719,6 +2719,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/termin-egzaminu-z-przedmiotu-teoria-prawa-prof-dr-hab-w-patryas/",
+    "title": "Termin egzaminu z przedmiotu Teoria prawa (prof. dr hab. W. Patryas)",
+    "ym": "2026-12",
+    "pub": "2026-12-07",
+    "text": "Informujemy, że termin egzaminu z przedmiotu Teoria prawa u prof. dra hab. W. Patryasa dla osób, które miały usprawiedliwienia terminów, został wyznaczony na dzień 19.12.2026 r. o godzinie 9.00 (gab. 105)"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iii-rok-gr-1-7-przelozenie-zajec-z-przedmiotu-prawo-cywilne-zobowiazania-i-dr-s-slotwinski/",
     "title": "SSP III rok (gr. 1, 7) – przełożenie zajęć z przedmiotu Prawo cywilne – zobowiązania I (dr S.Słotwiński)",
     "ym": "2026-12",
@@ -2794,46 +2801,34 @@
     "ym": "2026-10",
     "pub": "2026-10-30",
     "text": "Informujemy, że konsultacje dydaktyczne dr M. Jasińskiej w dniu 10.11.26 nie odbędą się i zostaną odrobione dnia 12.11.2026 r. w godzinach 10.00 – 10.45"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/ssp-iii-gr-2-6-zmiana-sali-w-dn-3-11-2026-r-cwiczenia-z-przedmiotu-prawo-samorzadu-terytorialnego-dr-d-czesyk/",
-    "title": "SSP III (gr. 2, 6) – zmiana sali w dn. 3.11.2026 r. – ćwiczenia z przedmiotu Prawo samorządu terytorialnego (dr D. Czesyk)",
-    "ym": "2026-10",
-    "pub": "2026-10-28",
-    "text": "Informujemy, że wyjątkowo w dn. 3.11.2026 r. ćwiczenia z przedmiotu Prawo samorządu terytorialnego dla grupy 2 i 6 odbędą się w sali 222 Narutowicza."
    }
   ],
   "zmiany": {
    "PRAWO3": [
     {
      "type": "note",
-     "date": "2026-11-03",
-     "post": 11
+     "date": "2026-11-12",
+     "post": 5
     },
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 4
-    },
-    {
-     "type": "note",
-     "date": "2026-11-12",
-     "post": 9,
+     "post": 10,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-24",
-     "post": 6
+     "post": 7
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "14:30",
      "pl": "Prawo gospodarcze publiczne",
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
@@ -2841,20 +2836,20 @@
      "date": "2026-11-24",
      "start": "16:15",
      "pl": "Postępowanie administracyjne i sądowoadministracyjne",
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 2
+     "post": 3
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 8,
+     "post": 9,
      "niska": true
     },
     {
@@ -2867,12 +2862,12 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 220",
-     "post": 3
+     "post": 4
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 8,
+     "post": 9,
      "niska": true
     },
     {
@@ -2880,9 +2875,9 @@
      "date": "2026-12-07",
      "start": "13:30",
      "pl": "Prawo cywilne - zobowiązania I",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -2890,9 +2885,9 @@
      "date": "2026-12-07",
      "start": "15:15",
      "pl": "Prawo cywilne - zobowiązania I",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -2904,7 +2899,7 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr I. Mycko-Katner, dr S. Słotwiński",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -2915,7 +2910,7 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr I. Mycko-Katner, dr S. Słotwiński",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -2927,7 +2922,7 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 201",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -2938,10 +2933,10 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr A. Tomczyk",
-     "post": 7
+     "post": 8
     }
    ]
   },
-  "updatedAt": "2026-12-03T05:14:33.150Z"
+  "updatedAt": "2026-12-07T17:15:54.900Z"
  }
 }
