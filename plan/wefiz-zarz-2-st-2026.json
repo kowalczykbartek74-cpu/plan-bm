@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "07.12.2026 09:51",
+ "updated": "08.12.2026 13:16",
  "changedAt": "2026-11-27T14:55:46.956Z",
- "checkedAt": "2026-12-07T20:25:56.714Z",
+ "checkedAt": "2026-12-08T16:31:44.433Z",
  "groups": {
   "C551": {
    "odd": [
@@ -584,27 +584,10 @@
     "ym": "2026-11",
     "pub": "2026-11-16",
     "text": "Dnia 17.11.2026 zostają odwołane zajęcia z dr hab. prof. US Jarosławem Korpysa . Termin odrobienia zajęć: 30.11.2026 godz. 15:30 sala 104"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c551-c552-18/",
-    "title": "GRUPA C551, C552",
-    "ym": "2026-10",
-    "pub": "2026-10-16",
-    "text": "Dnia 19.10.2026 zostają odwołane zajęcia z dr Marcinem Janowskim. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
    }
   ],
   "zmiany": {
    "C551": [
-    {
-     "type": "cancel",
-     "date": "2026-10-19",
-     "start": "10:00",
-     "pl": "Konsument w globalnej gospodarce",
-     "post": 6,
-     "posts": [
-      6
-     ]
-    },
     {
      "type": "cancel",
      "date": "2026-11-17",
@@ -701,16 +684,6 @@
    "C552": [
     {
      "type": "cancel",
-     "date": "2026-10-19",
-     "start": "10:00",
-     "pl": "Konsument w globalnej gospodarce",
-     "post": 6,
-     "posts": [
-      6
-     ]
-    },
-    {
-     "type": "cancel",
      "date": "2026-11-17",
      "start": "10:00",
      "pl": "Ekonomia menadżerska",
@@ -803,6 +776,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-27T15:09:26.320Z"
+  "updatedAt": "2026-12-08T16:45:28.643Z"
  }
 }

@@ -3,9 +3,9 @@
  "kierunek": "Business Management",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "07.12.2026 09:51",
- "changedAt": "2026-11-18T13:44:22.111Z",
- "checkedAt": "2026-12-07T20:25:56.183Z",
+ "updated": "08.12.2026 13:16",
+ "changedAt": "2026-12-08T16:26:12.830Z",
+ "checkedAt": "2026-12-08T16:26:12.830Z",
  "groups": {
   "C111": {
    "odd": [
@@ -360,6 +360,15 @@
    ],
    "even": [
     {
+     "d": 0,
+     "s": 0,
+     "pl": "Ekonomia biznesu",
+     "en": "Business Economics",
+     "k": "CW",
+     "p": "dr Aleksandra Gąsior",
+     "r": "s. 112"
+    },
+    {
      "d": 1,
      "s": 0,
      "pl": "Prawo",
@@ -414,15 +423,6 @@
      "g": "B",
      "p": "dr inż. Piotr Niemcewicz",
      "r": "s. SIL 124/125 (lab)"
-    },
-    {
-     "d": 0,
-     "s": 2,
-     "pl": "Ekonomia biznesu",
-     "en": "Business Economics",
-     "k": "CW",
-     "p": "dr Aleksandra Gąsior",
-     "r": "s. 003"
     },
     {
      "d": 2,
@@ -1035,11 +1035,22 @@
     {
      "type": "cancel",
      "date": "2026-10-26",
-     "start": "12:00",
+     "start": "8:15",
      "pl": "Ekonomia biznesu",
      "post": 2,
      "posts": [
       2
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-10-26",
+     "start": "12:00",
+     "pl": "Ekonomia biznesu",
+     "src": "teams",
+     "post": 7,
+     "posts": [
+      7
      ]
     },
     {
@@ -1220,6 +1231,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-03T05:00:48.740Z"
+  "updatedAt": "2026-12-08T16:41:52.419Z"
  }
 }

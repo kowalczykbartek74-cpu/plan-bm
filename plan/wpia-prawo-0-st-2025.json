@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-13T13:10:38.170Z",
- "checkedAt": "2026-12-07T20:35:02.357Z",
+ "checkedAt": "2026-12-08T16:41:17.266Z",
  "groups": {
   "PRAWO2": {
    "odd": [
@@ -2235,6 +2235,20 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-ii-rok-odwolanie-zajec-dydaktycznych-miedzynarodowe-prawo-publiczne-dr-k-slotwinska/",
+    "title": "SSP II rok – odwołanie zajęć dydaktycznych Międzynarodowe prawo publiczne (dr K.Słotwińska)",
+    "ym": "2026-12",
+    "pub": "2026-12-08",
+    "text": "Informujemy, że zajęcia z przedmiotu Międzynarodowe prawo publiczne dnia 09.12.2026 r. zostają odwołane. Termin odrobienia zajęć zostanie ustalony wkrótce."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-ii-gr-4-5-6-odwolanie-lektoratu-z-jezyka-angielskiego-mgr-grzesik/",
+    "title": "SSP II (gr 4, 5, 6) – odwołanie lektoratu z języka angielskiego (mgr Grzesik)",
+    "ym": "2026-12",
+    "pub": "2026-12-08",
+    "text": "Informujemy, że lektorat z języka angielskiego w dn. 08.12.2026 dla grupy 4, 5 i 6 z mgr Grzesik zostają odwołane. Termin odrobienia zajęć zostanie podany do wiadomości wkrótce."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/termin-egzaminu-z-przedmiotu-teoria-prawa-prof-dr-hab-w-patryas/",
     "title": "Termin egzaminu z przedmiotu Teoria prawa (prof. dr hab. W. Patryas)",
     "ym": "2026-12",
@@ -2431,9 +2445,9 @@
      "date": "2026-11-09",
      "start": "17:00",
      "pl": "Prawo administracyjne I",
-     "post": 25,
+     "post": 27,
      "posts": [
-      25
+      27
      ]
     },
     {
@@ -2441,15 +2455,15 @@
      "date": "2026-11-09",
      "start": "15:15",
      "pl": "Prawo administracyjne I",
-     "post": 25,
+     "post": 27,
      "posts": [
-      25
+      27
      ]
     },
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 24,
+     "post": 26,
      "niska": true
     },
     {
@@ -2457,9 +2471,9 @@
      "date": "2026-11-20",
      "start": "13:30",
      "pl": "Prawo karne I",
-     "post": 15,
+     "post": 17,
      "posts": [
-      15
+      17
      ]
     },
     {
@@ -2467,26 +2481,26 @@
      "date": "2026-11-20",
      "start": "15:15",
      "pl": "Prawo karne I",
-     "post": 15,
+     "post": 17,
      "posts": [
-      15
+      17
      ]
     },
     {
      "type": "note",
      "date": "2026-11-25",
-     "post": 18
+     "post": 20
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 8,
+     "post": 10,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 21,
+     "post": 23,
      "niska": true
     },
     {
@@ -2494,8 +2508,19 @@
      "date": "2026-11-26",
      "start": "10:00",
      "pl": "Prawo karne I",
-     "post": 9,
+     "post": 11,
      "posts": [
+      11
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-27",
+     "start": "10:00",
+     "pl": "Prawo administracyjne I",
+     "post": 5,
+     "posts": [
+      5,
       9
      ]
     },
@@ -2503,21 +2528,10 @@
      "type": "cancel",
      "date": "2026-11-27",
      "start": "10:00",
-     "pl": "Prawo administracyjne I",
-     "post": 3,
-     "posts": [
-      3,
-      7
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-27",
-     "start": "10:00",
      "pl": "Prawo cywilne część ogólna",
-     "post": 16,
+     "post": 18,
      "posts": [
-      16
+      18
      ]
     },
     {
@@ -2525,10 +2539,10 @@
      "date": "2026-11-27",
      "start": "11:45",
      "pl": "Prawo administracyjne I",
-     "post": 3,
+     "post": 5,
      "posts": [
-      3,
-      7
+      5,
+      9
      ]
     },
     {
@@ -2536,9 +2550,9 @@
      "date": "2026-11-27",
      "start": "11:45",
      "pl": "Prawo cywilne część ogólna",
-     "post": 16,
+     "post": 18,
      "posts": [
-      16
+      18
      ]
     },
     {
@@ -2546,10 +2560,10 @@
      "date": "2026-11-27",
      "start": "13:30",
      "pl": "Prawo administracyjne I",
-     "post": 3,
+     "post": 5,
      "posts": [
-      3,
-      7
+      5,
+      9
      ]
     },
     {
@@ -2557,16 +2571,16 @@
      "date": "2026-11-27",
      "start": "15:15",
      "pl": "Prawo administracyjne I",
-     "post": 3,
+     "post": 5,
      "posts": [
-      3,
-      7
+      5,
+      9
      ]
     },
     {
      "type": "note",
      "date": "2026-12-01",
-     "post": 4,
+     "post": 6,
      "niska": true
     },
     {
@@ -2579,34 +2593,44 @@
      "k": "CW",
      "p": "mgr W. Brewka",
      "r": "s. 220",
-     "post": 10
+     "post": 12
     },
     {
      "type": "cancel",
      "date": "2026-12-01",
      "start": "16:00",
      "pl": "Prawo administracyjne I",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5
+      7
      ]
     },
     {
      "type": "note",
      "date": "2026-12-02",
-     "post": 1,
+     "post": 3,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 21,
+     "post": 23,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 6
+     "post": 8
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-08",
+     "start": "10:00",
+     "pl": "Język angielski",
+     "post": 1,
+     "posts": [
+      1
+     ]
     },
     {
      "type": "extra",
@@ -2618,16 +2642,46 @@
      "k": "CW",
      "p": "mgr W. Brewka",
      "r": "s. 218",
-     "post": 10
+     "post": 12
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-08",
+     "start": "11:45",
+     "pl": "Język angielski",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-08",
+     "start": "13:30",
+     "pl": "Język angielski",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-09",
+     "start": "11:45",
+     "pl": "Międzynarodowe prawo publiczne",
+     "post": 0,
+     "posts": [
+      0
+     ]
     },
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 2,
+     "post": 4,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:15:54.948Z"
+  "updatedAt": "2026-12-08T16:46:28.957Z"
  }
 }

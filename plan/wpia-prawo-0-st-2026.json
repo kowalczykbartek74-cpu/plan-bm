@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-07T20:35:02.357Z",
+ "checkedAt": "2026-12-08T16:41:17.266Z",
  "groups": {
   "PRAWO1": {
    "odd": [
@@ -3829,13 +3829,6 @@
     "ym": "2026-11",
     "pub": "2026-11-04",
     "text": "Informujemy, że ćwiczenia z przedmiotu Wstęp do prawoznawstwa dla grupy 10 w dniu 5.11.2026 r. nie odbędą się. Termin odrobienia zajęć zostanie ustalony wkrótce."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/ssp-i-odwolane-cwiczenia-z-przedmiotu-prawo-konstytucyjne-zasady-i-zrodla-prawa-grupy-3-5-9-mgr-b-boryca/",
-    "title": "SSP I – odwołane ćwiczenia z przedmiotu Prawo konstytucyjne – zasady i źródła prawa (grupy 3, 5, 9) – mgr B. Boryca",
-    "ym": "2026-10",
-    "pub": "2026-10-29",
-    "text": "Informujemy, że ćwiczenia z przedmiotu Prawo konstytucyjne – zasady i źródła prawa (grupy 3, 5, 9) w dniu 29.10.2026 nie odbędą się. Termin odrobienia zajęć zostanie podany do wiadomości wkrótce."
    }
   ],
   "zmiany": {
@@ -3848,36 +3841,6 @@
      "post": 2,
      "posts": [
       2
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-29",
-     "start": "10:00",
-     "pl": "Prawo konstytucyjne - zasady i źródła prawa",
-     "post": 12,
-     "posts": [
-      12
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-29",
-     "start": "13:30",
-     "pl": "Prawo konstytucyjne - zasady i źródła prawa",
-     "post": 12,
-     "posts": [
-      12
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-29",
-     "start": "15:15",
-     "pl": "Prawo konstytucyjne - zasady i źródła prawa",
-     "post": 12,
-     "posts": [
-      12
      ]
     },
     {
@@ -4007,6 +3970,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:15:54.983Z"
+  "updatedAt": "2026-12-08T16:46:28.990Z"
  }
 }

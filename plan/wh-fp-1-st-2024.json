@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-07T20:34:03.997Z",
+ "checkedAt": "2026-12-08T16:40:08.122Z",
  "groups": {
   "FP3": {
    "odd": [
@@ -675,6 +675,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/prof-dr-hab-kolodziejek-ewa-odwolanie-zajec/",
+    "title": "prof. dr hab. Kołodziejek Ewa – odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-08",
+    "text": "Dzień dobry, informujemy, że pracownik Ewa Kołodziejek zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Językoznawstwa Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Nieprzewidziana nieobecność Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-08 13:30 – – – FPOL-SI.24-31 Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia polska stacjonarne pierwszego stopnia 3 kultura języka konwersatorium – Przyczyna nieobecności inne Uzasadnienie ważne względy osobiste Proponowana treść ogłoszenia dla studentów: Termin odrobienia zajęć zostanie ustalony na najbliższym spotkaniu"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-prof-us-tatiana-czerska-odrobienie-zajec-2/",
     "title": "dr hab., prof. US Tatiana Czerska-odrobienie zajęć",
     "ym": "2026-12",
@@ -732,9 +739,9 @@
      "start": "11:45",
      "pl": "Kultura języka",
      "moved": true,
-     "post": 6,
+     "post": 7,
      "posts": [
-      6
+      7
      ]
     },
     {
@@ -743,9 +750,9 @@
      "start": "13:30",
      "pl": "Kultura języka",
      "moved": true,
-     "post": 6,
+     "post": 7,
      "posts": [
-      6
+      7
      ]
     },
     {
@@ -758,7 +765,7 @@
      "k": "W",
      "p": "prof. dr hab. Ewa Kołodziejek",
      "r": "s. 206",
-     "post": 6
+     "post": 7
     },
     {
      "type": "extra",
@@ -770,16 +777,16 @@
      "k": "K",
      "p": "prof. dr hab. Ewa Kołodziejek",
      "r": "s. 206",
-     "post": 6
+     "post": 7
     },
     {
      "type": "cancel",
      "date": "2026-11-04",
      "start": "13:30",
      "pl": "Literatura środkowoeuropejska",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -787,24 +794,24 @@
      "date": "2026-11-10",
      "start": "15:15",
      "pl": "Seminarium dyplomowe s",
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
      "type": "note",
      "date": "2026-11-24",
-     "post": 2
+     "post": 3
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "15:15",
      "pl": "Seminarium dyplomowe s",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -817,7 +824,17 @@
      "k": "W",
      "p": "dr hab. Tatiana Czerska, prof. US",
      "r": "s. 207",
-     "post": 0
+     "post": 1
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-08",
+     "start": "13:30",
+     "pl": "Kultura języka",
+     "post": 0,
+     "posts": [
+      0
+     ]
     },
     {
      "type": "cancel",
@@ -825,13 +842,13 @@
      "start": "13:30",
      "pl": "Literatura środkowoeuropejska",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:03:12.174Z"
+  "updatedAt": "2026-12-08T16:46:09.243Z"
  }
 }

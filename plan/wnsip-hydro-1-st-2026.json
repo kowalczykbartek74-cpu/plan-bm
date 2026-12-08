@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:37:44.669Z",
- "checkedAt": "2026-12-07T20:34:46.700Z",
+ "checkedAt": "2026-12-08T16:40:58.772Z",
  "groups": {
   "HYDRO1": {
    "odd": [
@@ -799,6 +799,20 @@
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/hydrobiology-1st-degree-1st-year-animal-systematics-lecture-on-dec-22-has-been-cancelled/",
+    "title": "Hydrobiology 1st degree 1st year – Animal Systematics [lecture] on Dec 22 has been cancelled",
+    "ym": "2026-12",
+    "pub": "2026-12-08",
+    "text": "As you requested, we will move the class from 22 December to 14 December (room: 323W, time: 13:30)"
+   },
+   {
+    "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/hydrobiology-1st-degree-3rd-year-vertebrate-zoology-lecture-on-dec18-has-been-cancelled/",
+    "title": "Hydrobiology 1st degree 1st year – Vertebrate Zoology [lecture] on Dec18 has been cancelled",
+    "ym": "2026-12",
+    "pub": "2026-12-08",
+    "text": "As you requested, we will move the class from the 18th of December to 14th of December (Time: 11:45, Room: 323W)."
+   },
+   {
     "url": "https://dos.usz.edu.pl/waska/2026/11/hydrobiology-1st-degree-1st-year-water-chemistry-lecture-cancelled-on-27th-november/",
     "title": "Hydrobiology 1st degree 1st year – water chemistry lecture cancelled on 27th November",
     "ym": "2026-11",
@@ -839,13 +853,13 @@
     {
      "type": "note",
      "date": "2026-10-13",
-     "post": 4,
+     "post": 6,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-14",
-     "post": 4,
+     "post": 6,
      "niska": true
     },
     {
@@ -853,9 +867,9 @@
      "date": "2026-10-20",
      "start": "08:15",
      "pl": "Marine Invertebrates",
-     "post": 2,
+     "post": 4,
      "posts": [
-      2
+      4
      ]
     },
     {
@@ -863,15 +877,15 @@
      "date": "2026-10-20",
      "start": "10:00",
      "pl": "Marine Invertebrates",
-     "post": 2,
+     "post": 4,
      "posts": [
-      2
+      4
      ]
     },
     {
      "type": "note",
      "date": "2026-10-21",
-     "post": 1,
+     "post": 3,
      "niska": true
     },
     {
@@ -879,6 +893,27 @@
      "date": "2026-11-27",
      "start": "09:00",
      "pl": "Water chemistry",
+     "post": 2,
+     "posts": [
+      2
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-14",
+     "start": "11:45",
+     "end": "13:15",
+     "pl": "Vertebrate Zoology",
+     "k": "W",
+     "p": "dr Michał Szkudlarek",
+     "post": 1
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
+     "start": "11:45",
+     "pl": "Animal systematics",
      "post": 0,
      "posts": [
       0
@@ -887,10 +922,10 @@
     {
      "type": "note",
      "date": "2026-12-23",
-     "post": 0
+     "post": 2
     }
    ]
   },
-  "updatedAt": "2026-11-27T15:10:42.775Z"
+  "updatedAt": "2026-12-08T16:46:28.500Z"
  }
 }

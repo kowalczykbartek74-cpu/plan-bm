@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-07T20:35:02.357Z",
+ "checkedAt": "2026-12-08T16:41:17.266Z",
  "groups": {
   "ADM1": {
    "odd": [
@@ -710,22 +710,10 @@
     "ym": "2026-11",
     "pub": "2026-11-18",
     "text": "Informujemy, że dyżur dydaktyczny dra hab. W. Staszewskiego, prof. US w dniu 19.11.2026 r. nie odbędzie się."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/ssa-ii-st-i-r-zmiana-sali-w-dniach-4-xi-oraz-26-xi/",
-    "title": "SSA II st. I r. – zmiana sali w dniach 4.XI oraz 26.XI",
-    "ym": "2026-10",
-    "pub": "2026-10-29",
-    "text": "Informujemy, że w rozkładzie zajęć nastąpiła zmiana w salach – dotyczy zajęć w terminie 4.XI i 26.XI (System prawa międzynarodowego publicznego) oraz 26.XI (Zasady ustroju konstytucyjnego państwa). Aktualny rozkład zajęć znajduje się na stronie: Rozkłady zajęć – Wydział Prawa i Administracji Uniwersytetu Szczecińskiego"
    }
   ],
   "zmiany": {
    "ADM1": [
-    {
-     "type": "note",
-     "date": "2026-11-04",
-     "post": 5
-    },
     {
      "type": "cancel",
      "date": "2026-11-24",
@@ -760,6 +748,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:15:54.767Z"
+  "updatedAt": "2026-12-08T16:46:28.788Z"
  }
 }

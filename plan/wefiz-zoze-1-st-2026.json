@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "07.12.2026 09:51",
+ "updated": "08.12.2026 13:16",
  "changedAt": "2026-11-25T15:29:11.065Z",
- "checkedAt": "2026-12-07T20:25:56.716Z",
+ "checkedAt": "2026-12-08T16:32:02.028Z",
  "groups": {
   "C141": {
    "odd": [
@@ -402,6 +402,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c141-74/",
+    "title": "GRUPA C141",
+    "ym": "2026-12",
+    "pub": "2026-12-08",
+    "text": "W dniu 11.12.2026., nie będzie ćwiczeń prowadzonych przez Panią dr Magdalenę Ławicką z grupą C141 z przedmiotu Podstawy Zarządzania . Inne zajęcia w tym dniu z Panią doktor, odbywają się zgodnie z planem."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c141-73/",
     "title": "GRUPA C141",
     "ym": "2026-11",
@@ -430,9 +437,9 @@
      "date": "2026-10-23",
      "start": "8:15",
      "pl": "Matematyka w zarządzaniu",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -440,9 +447,9 @@
      "date": "2026-10-30",
      "start": "8:15",
      "pl": "Podstawy zarządzania",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -450,9 +457,9 @@
      "date": "2026-10-30",
      "start": "10:00",
      "pl": "Podstawy zarządzania",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -465,7 +472,7 @@
      "k": "W",
      "p": "dr Barbara Batóg",
      "r": "s. 104",
-     "post": 1,
+     "post": 2,
      "dup": true
     },
     {
@@ -473,9 +480,9 @@
      "date": "2026-11-27",
      "start": "8:15",
      "pl": "Podstawy zarządzania",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -483,13 +490,18 @@
      "date": "2026-11-27",
      "start": "10:00",
      "pl": "Podstawy zarządzania",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-11",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:42:48.925Z"
+  "updatedAt": "2026-12-08T16:45:45.150Z"
  }
 }

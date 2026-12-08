@@ -1,6 +1,6 @@
 {
  "source": "https://planyzajec-kfz.usz.edu.pl/index.html",
- "wersja": "o3.html 2026-12-03 14:23:01",
+ "wersja": "o3.html 2026-12-08 13:51:52",
  "kierunek": "Wychowanie fizyczne",
  "kierunekEn": "Physical Education",
  "id": "wkfiz-wf-1-nst-2025",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-03T04:59:10.157Z",
- "checkedAt": "2026-12-07T20:33:56.507Z",
+ "changedAt": "2026-12-08T16:40:00.610Z",
+ "checkedAt": "2026-12-08T16:40:00.610Z",
  "groups": {
   "WF2": {
    "odd": [
@@ -24,11 +24,50 @@
      ],
      "pl": "Wykład ogólnouczelniany",
      "k": "W",
+     "r": "s. 127 komputerowa godz. 12:00-13:30",
      "n": "kod do zajęć zgodnie z wybranym wykładem",
      "dates": [
-      "2026-10-23",
-      "2026-11-06",
+      "2026-10-23"
+     ]
+    },
+    {
+     "d": 4,
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "pl": "Wykład ogólnouczelniany",
+     "k": "W",
+     "r": "s. 127 komputerowa godz. 12:00-13:30",
+     "n": "kod do zajęć zgodnie z wybranym wykładem",
+     "dates": [
+      "2026-11-06"
+     ]
+    },
+    {
+     "d": 4,
+     "time": [
+      "17:00",
+      "20:15"
+     ],
+     "pl": "Wykład ogólnouczelniany",
+     "k": "W",
+     "n": "kod do zajęć zgodnie z wybranym wykładem",
+     "dates": [
       "2026-12-11"
+     ]
+    },
+    {
+     "d": 4,
+     "time": [
+      "18:45",
+      "20:15"
+     ],
+     "pl": "Wykład ogólnouczelniany",
+     "k": "W",
+     "n": "kod do zajęć zgodnie z wybranym wykładem",
+     "dates": [
+      "2026-11-06"
      ]
     },
     {
@@ -1336,11 +1375,50 @@
      ],
      "pl": "Wykład ogólnouczelniany",
      "k": "W",
+     "r": "s. 127 komputerowa godz. 12:00-13:30",
      "n": "kod do zajęć zgodnie z wybranym wykładem",
      "dates": [
-      "2026-10-23",
-      "2026-11-06",
+      "2026-10-23"
+     ]
+    },
+    {
+     "d": 4,
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "pl": "Wykład ogólnouczelniany",
+     "k": "W",
+     "r": "s. 127 komputerowa godz. 12:00-13:30",
+     "n": "kod do zajęć zgodnie z wybranym wykładem",
+     "dates": [
+      "2026-11-06"
+     ]
+    },
+    {
+     "d": 4,
+     "time": [
+      "17:00",
+      "20:15"
+     ],
+     "pl": "Wykład ogólnouczelniany",
+     "k": "W",
+     "n": "kod do zajęć zgodnie z wybranym wykładem",
+     "dates": [
       "2026-12-11"
+     ]
+    },
+    {
+     "d": 4,
+     "time": [
+      "18:45",
+      "20:15"
+     ],
+     "pl": "Wykład ogólnouczelniany",
+     "k": "W",
+     "n": "kod do zajęć zgodnie z wybranym wykładem",
+     "dates": [
+      "2026-11-06"
      ]
     },
     {
