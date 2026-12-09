@@ -1,6 +1,6 @@
 {
  "opis": "Stan importu planów (update-plan.mjs --wszystkie). status: ok / bez zmian / czeka na zatwierdzenie / błąd (szczegoly: nowy, zmiana, bez zmian uczelni…). wydzial, zrodlo (adres strony/pliku), wersja (Aktualizacja planu albo data z nazwy pliku). Błąd = w plan/<id>.json zostaje poprzednia wersja.",
- "at": "2026-12-08T19:24:21.496Z",
+ "at": "2026-12-09T18:54:45.440Z",
  "roczniki": [
   {
    "id": "wefiz-af-2-st-2025",
@@ -2561,8 +2561,8 @@
   {
    "id": "wns-pedo-1-st-2026",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PedO-I-130.pdf",
-   "wersja": "PedO-I-130.pdf",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PedO-I-131.pdf",
+   "wersja": "PedO-I-131.pdf",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -2578,10 +2578,10 @@
   {
    "id": "wns-pedo-1-st-2025",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PedO-I-130.pdf",
-   "wersja": "PedO-I-130.pdf",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PedO-I-131.pdf",
+   "wersja": "PedO-I-131.pdf",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 40,
    "kolejka": {
@@ -2595,8 +2595,8 @@
   {
    "id": "wns-pedo-1-st-2024",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PedO-I-130.pdf",
-   "wersja": "PedO-I-130.pdf",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PedO-I-131.pdf",
+   "wersja": "PedO-I-131.pdf",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -2663,8 +2663,8 @@
   {
    "id": "wns-ppiw-0-st-2026",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-19.pdf",
-   "wersja": "PPIW-19.pdf",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-20.pdf",
+   "wersja": "PPIW-20.pdf",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -2680,8 +2680,8 @@
   {
    "id": "wns-ppiw-0-st-2025",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-19.pdf",
-   "wersja": "PPIW-19.pdf",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-20.pdf",
+   "wersja": "PPIW-20.pdf",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -2697,10 +2697,10 @@
   {
    "id": "wns-ppiw-0-st-2024",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-19.pdf",
-   "wersja": "PPIW-19.pdf",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-20.pdf",
+   "wersja": "PPIW-20.pdf",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 32,
    "kolejka": {
@@ -2714,10 +2714,10 @@
   {
    "id": "wns-ppiw-0-st-2023",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-19.pdf",
-   "wersja": "PPIW-19.pdf",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-20.pdf",
+   "wersja": "PPIW-20.pdf",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 28,
    "kolejka": {
@@ -2731,8 +2731,8 @@
   {
    "id": "wns-ppiw-0-st-2022",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-19.pdf",
-   "wersja": "PPIW-19.pdf",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/PPIW-20.pdf",
+   "wersja": "PPIW-20.pdf",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -3191,15 +3191,15 @@
   {
    "id": "wns-ss-1-st-2024",
    "wydzial": "wns",
-   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/SS-3-37.pdf",
-   "wersja": "SS-3-37.pdf",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://nsp.usz.edu.pl/wp-content/uploads/SS-3-38.pdf",
+   "wersja": "SS-3-38.pdf",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
-   "zajec": 60,
+   "zajec": 58,
    "kolejka": {
-    "pozycji": 30,
-    "doDecyzji": 30,
+    "pozycji": 29,
+    "doDecyzji": 29,
     "wyslany": true,
     "blad": null,
     "odRazu": true
@@ -3888,15 +3888,15 @@
   {
    "id": "wnsip-geog-1-st-2026",
    "wydzial": "wnsip",
-   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/geografia-I-st.-1-rok-akt.-28.10.pdf",
-   "wersja": "2026-10-28",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/geografia-I-st.-1-rok-akt.-09.12..pdf",
+   "wersja": "2026-12-09",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
-   "zajec": 40,
+   "zajec": 42,
    "kolejka": {
-    "pozycji": 20,
-    "doDecyzji": 20,
+    "pozycji": 21,
+    "doDecyzji": 21,
     "wyslany": true,
     "blad": null,
     "odRazu": true
@@ -4245,8 +4245,8 @@
   {
    "id": "wnsip-ocean-1-st-2024",
    "wydzial": "wnsip",
-   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/oceanografia-I-st.-3-rok-akt.-7.12..pdf",
-   "wersja": "2026-12-07",
+   "zrodlo": "https://spr.usz.edu.pl/wp-content/uploads/oceanografia-I-st.-3-rok-akt.-09.12..pdf",
+   "wersja": "2026-12-09",
    "status": "bez zmian",
    "szczegoly": "bez zmian",
    "grupy": 1,
@@ -5060,16 +5060,6 @@
   }
  ],
  "log": [
-  {
-   "at": "2026-11-24T15:54:02.172Z",
-   "id": "wt-nor-2-st-2026",
-   "blad": "skan bez odczytu: odczyt dotyczy innej wersji pliku (26491ec1 ≠ 3de6e2d9); wgraj Plan-NOR-2026-27a.pdf w zdawalni.pl → Importy (profil WT) albo dodaj odczyty/wt/Plan-NOR-2026-27a.json"
-  },
-  {
-   "at": "2026-11-24T15:54:02.172Z",
-   "id": "wt-nor-2-st-2025",
-   "blad": "skan bez odczytu: odczyt dotyczy innej wersji pliku (26491ec1 ≠ 3de6e2d9); wgraj Plan-NOR-2026-27a.pdf w zdawalni.pl → Importy (profil WT) albo dodaj odczyty/wt/Plan-NOR-2026-27a.json"
-  },
   {
    "at": "2026-11-24T17:22:14.202Z",
    "id": "wns-pedsp-0-st-2024",
@@ -6057,6 +6047,16 @@
   },
   {
    "at": "2026-12-08T19:24:21.496Z",
+   "id": "wns-pedsp-0-st-2024",
+   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
+  },
+  {
+   "at": "2026-12-09T18:54:45.440Z",
+   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
+   "blad": "brak kierunku undefined w config/kierunki-us.json"
+  },
+  {
+   "at": "2026-12-09T18:54:45.440Z",
    "id": "wns-pedsp-0-st-2024",
    "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
   }

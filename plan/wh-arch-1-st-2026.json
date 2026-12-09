@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-17T14:26:25.356Z",
- "checkedAt": "2026-12-08T19:22:52.216Z",
+ "checkedAt": "2026-12-09T18:53:27.420Z",
  "groups": {
   "ARCH1": {
    "odd": [
@@ -553,6 +553,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-marcin-szydlowski-odwolanie-zajec-7/",
+    "title": "dr hab. Marcin Szydłowski- odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-09",
+    "text": "Dzień dobry, informujemy, że pracownik Marcin Szydłowski zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Historyczny Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2027-01-07 15:15 2026-12-10 17:00 976 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo archeologia stacjonarne pierwszego stopnia 1 zarys archeologii ziem polskich wykład – Przyczyna nieobecności wyjazd służbowy Proponowana treść ogłoszenia dla studentów: Z powodu planowanego wyjazdu służbowego, wykład odbędzie się zamiast 7 stycznia, 10 grudnia 2026r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-karolina-joka/",
     "title": "mgr Karolina Joka",
     "ym": "2026-12",
@@ -572,11 +579,34 @@
     {
      "type": "note",
      "date": "2026-10-05",
-     "post": 1,
+     "post": 2,
      "niska": true
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-10",
+     "start": "17:00",
+     "end": "18:30",
+     "pl": "Zarys archeologii ziem polskich",
+     "k": "W",
+     "p": "dr hab. M. Szydłowski",
+     "r": "s. 976",
+     "post": 0
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-07",
+     "start": "15:15",
+     "pl": "Zarys archeologii ziem polskich",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-12-03T05:11:07.680Z"
+  "updatedAt": "2026-12-09T19:05:38.610Z"
  }
 }

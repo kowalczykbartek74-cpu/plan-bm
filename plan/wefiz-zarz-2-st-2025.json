@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "08.12.2026 13:16",
  "changedAt": "2026-11-18T13:49:48.570Z",
- "checkedAt": "2026-12-08T19:14:45.036Z",
+ "checkedAt": "2026-12-09T18:45:17.890Z",
  "groups": {
   "C651": {
    "odd": [
@@ -491,22 +491,10 @@
     "ym": "2026-10",
     "pub": "2026-10-20",
     "text": "Dnia 04.11.2026 o godz. 13:45 w Sali 046 odbędzie się odrabianie zajęć dr hab. prof. US Krzysztofem Janaszem"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c651-44/",
-    "title": "GRUPA C651",
-    "ym": "2026-10",
-    "pub": "2026-10-16",
-    "text": "Dnia 19.10.2026 zostają odwołane zajęcia z dr Marcinem Janowskim. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
    }
   ],
   "zmiany": {
    "C651": [
-    {
-     "type": "note",
-     "date": "2026-10-19",
-     "post": 3
-    },
     {
      "type": "extra",
      "kind": "makeup",
@@ -534,6 +522,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-23T16:05:56.816Z"
+  "updatedAt": "2026-12-09T18:58:29.539Z"
  }
 }

@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-12T13:45:02.656Z",
- "checkedAt": "2026-12-08T19:22:52.216Z",
+ "checkedAt": "2026-12-09T18:53:27.420Z",
  "groups": {
   "GC1": {
    "odd": [
@@ -391,6 +391,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-monika-skorasinska-odwolanie-zajec-3/",
+    "title": "dr Monika Skorasińska- odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-09",
+    "text": "Dzień dobry, informujemy, że pracownik Monika Skorasińska zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Językoznawstwa Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Nieprzewidziana nieobecność Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-11-12 10:00 2026-12-10 11:45 218 GCO-SII.26-11 Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo Global Communication stacjonarne drugiego stopnia 1 History of Communication (historia komunikacji) konwersatorium – Przyczyna nieobecności inne Uzasadnienie Pilne sprawy rodzinne. Proponowana treść ogłoszenia dla studentów: The History of Communication classes cancelled on 12 November will be made up on 10 December at 11:45 a.m."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-skorasinska-monika-odwolanie-zajec/",
     "title": "dr Skorasińska Monika – odwołanie zajęć",
     "ym": "2026-11",
@@ -405,13 +412,27 @@
      "date": "2026-11-12",
      "start": "10:00",
      "pl": "From October 15th MA (k 30) History of Communication",
+     "moved": true,
      "post": 0,
      "posts": [
-      0
+      0,
+      1
      ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-10",
+     "start": "11:45",
+     "end": "13:15",
+     "pl": "From October 15th MA (k 30) History of Communication",
+     "k": "X",
+     "p": "dr Monika Skorasińska",
+     "r": "s. 218",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-12T13:53:18.629Z"
+  "updatedAt": "2026-12-09T19:05:39.345Z"
  }
 }
