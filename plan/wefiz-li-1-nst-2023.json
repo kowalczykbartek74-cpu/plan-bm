@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-173fa6bdfc3b",
+ "wersja": "planynst-b04f3463a3aa",
  "kierunek": "Logistyka inż.",
  "kierunekEn": "Logistics (Eng.)",
  "id": "wefiz-li-1-nst-2023",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-10T20:51:22.544Z",
- "checkedAt": "2026-12-10T20:51:22.544Z",
+ "changedAt": "2026-12-10T22:14:29.369Z",
+ "checkedAt": "2026-12-10T22:14:29.369Z",
  "groups": {
   "D61": {
    "odd": [
@@ -56,6 +56,20 @@
      "r": "s. SIL 116 lab. Cuk.8",
      "dates": [
       "2026-10-24"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "08:15",
+      "10:45"
+     ],
+     "pl": "Rachunek kosztów dla inżynierów",
+     "k": "CW",
+     "p": "mgr Damian Łazarczyk",
+     "r": "s. 033 Cuk.8",
+     "dates": [
+      "2027-01-16"
      ]
     },
     {
@@ -146,6 +160,20 @@
      "dates": [
       "2026-10-03",
       "2026-10-24"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "10:50",
+      "13:20"
+     ],
+     "pl": "Rachunek kosztów dla inżynierów",
+     "k": "CW",
+     "p": "mgr Damian Łazarczyk",
+     "r": "s. 034 Cuk.8",
+     "dates": [
+      "2027-01-09"
      ]
     },
     {
@@ -416,6 +444,21 @@
      "r": "s. 033 Cuk.8",
      "dates": [
       "2026-10-18"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
+      "10:50",
+      "13:20"
+     ],
+     "pl": "Rachunek kosztów dla inżynierów",
+     "k": "CW",
+     "p": "mgr Damian Łazarczyk",
+     "r": "s. 033 Cuk.8",
+     "dates": [
+      "2026-11-15",
+      "2026-12-13"
      ]
     },
     {
@@ -666,6 +709,20 @@
       "08:15",
       "10:45"
      ],
+     "pl": "Rachunek kosztów dla inżynierów",
+     "k": "CW",
+     "p": "mgr Damian Łazarczyk",
+     "r": "s. 033 Cuk.8",
+     "dates": [
+      "2027-01-16"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "08:15",
+      "10:45"
+     ],
      "pl": "Seminarium dyplomowe",
      "k": "S",
      "p": "dr inż. Arkadiusz Drewnowski",
@@ -748,6 +805,20 @@
      "dates": [
       "2026-10-03",
       "2026-10-24"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "10:50",
+      "13:20"
+     ],
+     "pl": "Rachunek kosztów dla inżynierów",
+     "k": "CW",
+     "p": "mgr Damian Łazarczyk",
+     "r": "s. 034 Cuk.8",
+     "dates": [
+      "2027-01-09"
      ]
     },
     {
@@ -1018,6 +1089,21 @@
      "r": "s. 033 Cuk.8",
      "dates": [
       "2026-10-18"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
+      "10:50",
+      "13:20"
+     ],
+     "pl": "Rachunek kosztów dla inżynierów",
+     "k": "CW",
+     "p": "mgr Damian Łazarczyk",
+     "r": "s. 033 Cuk.8",
+     "dates": [
+      "2026-11-15",
+      "2026-12-13"
      ]
     },
     {
