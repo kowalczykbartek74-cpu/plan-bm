@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-25T15:29:11.065Z",
- "checkedAt": "2026-12-09T21:57:05.443Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:47:17.281Z",
+ "checkedAt": "2026-12-10T20:47:17.281Z",
  "groups": {
   "C141": {
    "odd": [
@@ -114,17 +114,6 @@
      "r": "s. 523"
     },
     {
-     "d": 3,
-     "s": 3,
-     "pl": "Odrabianie zajeć",
-     "k": "X",
-     "r": "sala SIL 124/125 lab dr Magdalena Kotnis",
-     "dates": [
-      "2026-10-22"
-     ],
-     "n": "Jednorazowo: 22.10.2026"
-    },
-    {
      "d": 2,
      "s": 4,
      "pl": "Infrastruktura energetyczna",
@@ -196,17 +185,6 @@
      "k": "CW",
      "p": "mgr inż. Krystian Redżeb",
      "r": "s. 507"
-    },
-    {
-     "d": 3,
-     "s": 1,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 104 dr Barbara Batóg",
-     "dates": [
-      "2026-11-26"
-     ],
-     "n": "Jednorazowo: 26.11.2026"
     },
     {
      "d": 4,
@@ -421,13 +399,6 @@
     "ym": "2026-10",
     "pub": "2026-10-20",
     "text": "Dnia 23.10.2026 zostają odwołane zajęcia z dr Barbarą Batóg. Termin odrobienia zajęć: 26.11.2026 godz. 10:00 sala 104"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c141-71/",
-    "title": "GRUPA C141",
-    "ym": "2026-10",
-    "pub": "2026-10-16",
-    "text": "Dnia 30.10.2026 zostają odwołane zajęcia z dr Magdaleną Ławicką. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
    }
   ],
   "zmiany": {
@@ -443,26 +414,6 @@
      ]
     },
     {
-     "type": "cancel",
-     "date": "2026-10-30",
-     "start": "8:15",
-     "pl": "Podstawy zarządzania",
-     "post": 3,
-     "posts": [
-      3
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-30",
-     "start": "10:00",
-     "pl": "Podstawy zarządzania",
-     "post": 3,
-     "posts": [
-      3
-     ]
-    },
-    {
      "type": "extra",
      "kind": "makeup",
      "date": "2026-11-26",
@@ -472,8 +423,7 @@
      "k": "W",
      "p": "dr Barbara Batóg",
      "r": "s. 104",
-     "post": 2,
-     "dup": true
+     "post": 2
     },
     {
      "type": "cancel",
@@ -502,6 +452,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-08T16:45:45.150Z"
+  "updatedAt": "2026-12-10T21:02:47.604Z"
  }
 }

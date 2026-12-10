@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-09T22:06:19.987Z",
+ "checkedAt": "2026-12-10T20:57:28.461Z",
  "groups": {
   "PRAWO1": {
    "odd": [
@@ -3747,6 +3747,20 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/iii-ssp-gr-5-3-8-9-zmiana-sali-w-dniu-14-12-2026-cwiczenia-z-przedmiotu-prawo-samorzadu-terytorialnego/",
+    "title": "III SSP (gr. 5, 3, 8, 9) – zmiana sali w dniu 14.12.2026 (ćwiczenia z przedmiotu Prawo samorządu terytorialnego)",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Informujemy, że ćwiczenia z przedmiotu Prawo samorządu terytorialnego dla grupy 5, 3, 8, 9 w dniu 14.12.2026 wyjątkowo odbędą się w sali 201 Narutowicza."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-dydaktyczne-prof-a-bien-kacala-w-dniu-10-12-2026/",
+    "title": "Odwołane konsultacje dydaktyczne prof. A. Bień-Kacała w dniu 10.12.2026",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Informujemy, że konsultacje dydaktyczne prof. A. Bień-Kacała w dniu 10.12.2026 nie odbędą się."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/termin-egzaminu-z-przedmiotu-teoria-prawa-prof-dr-hab-w-patryas/",
     "title": "Termin egzaminu z przedmiotu Teoria prawa (prof. dr hab. W. Patryas)",
     "ym": "2026-12",
@@ -3838,9 +3852,9 @@
      "date": "2026-10-14",
      "start": "15:15",
      "pl": "Wstęp do prawoznawstwa",
-     "post": 2,
+     "post": 4,
      "posts": [
-      2
+      4
      ]
     },
     {
@@ -3848,9 +3862,9 @@
      "date": "2026-11-05",
      "start": "10:00",
      "pl": "Wstęp do prawoznawstwa",
-     "post": 11,
+     "post": 13,
      "posts": [
-      11
+      13
      ]
     },
     {
@@ -3863,16 +3877,16 @@
      "k": "X",
      "p": "dr B. Kanarek, prof. US",
      "r": "s. 121",
-     "post": 7
+     "post": 9
     },
     {
      "type": "cancel",
      "date": "2026-11-16",
      "start": "08:15",
      "pl": "Organizacja czasu i efektywna nauka",
-     "post": 6,
+     "post": 8,
      "posts": [
-      6
+      8
      ]
     },
     {
@@ -3885,7 +3899,7 @@
      "k": "CW",
      "p": "mgr B. Boryca",
      "r": "s. 118 al",
-     "post": 8
+     "post": 10
     },
     {
      "type": "extra",
@@ -3897,7 +3911,7 @@
      "k": "CW",
      "p": "mgr B. Boryca",
      "r": "s. 118 al",
-     "post": 8
+     "post": 10
     },
     {
      "type": "extra",
@@ -3909,7 +3923,7 @@
      "k": "CW",
      "p": "mgr B. Boryca",
      "r": "s. 118 al",
-     "post": 8
+     "post": 10
     },
     {
      "type": "cancel",
@@ -3917,9 +3931,9 @@
      "start": "08:15",
      "pl": "Legal Tech start",
      "moved": true,
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
@@ -3928,9 +3942,9 @@
      "start": "11:00",
      "pl": "Legal Tech start",
      "moved": true,
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
@@ -3943,7 +3957,7 @@
      "k": "CW",
      "p": "mgr J. Cieślicki",
      "r": "s. 7-9 al",
-     "post": 3
+     "post": 5
     },
     {
      "type": "cancel",
@@ -3951,25 +3965,31 @@
      "start": "13:45",
      "pl": "Legal Tech start",
      "moved": true,
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 5,
+     "post": 7,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 5,
+     "post": 7,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-14",
+     "post": 0,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-08T16:46:28.990Z"
+  "updatedAt": "2026-12-10T21:13:13.133Z"
  }
 }

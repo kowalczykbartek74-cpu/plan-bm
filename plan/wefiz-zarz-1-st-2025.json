@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-12-03T04:50:28.369Z",
- "checkedAt": "2026-12-09T21:57:05.440Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:46:43.358Z",
+ "checkedAt": "2026-12-10T20:46:43.358Z",
  "groups": {
   "C251": {
    "odd": [
@@ -336,17 +336,6 @@
      "r": "Sala Sportowa"
     },
     {
-     "d": 2,
-     "s": 4,
-     "pl": "Odrabianie zjęć grupa c251b",
-     "k": "X",
-     "r": "sala 423 LAB mgr Maciej Lewandowski",
-     "dates": [
-      "2026-12-09"
-     ],
-     "n": "Jednorazowo: 9.12.2026"
-    },
-    {
      "d": 0,
      "s": 5,
      "pl": "Wychowanie fizyczne",
@@ -531,13 +520,6 @@
     "ym": "2026-10",
     "pub": "2026-10-20",
     "text": "Dnia 20.10.2026 zostaną odwołane zajęcia o godz. 10:00 i 12:00 z mgr Maciejem Lewandowskim. Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c251-40/",
-    "title": "GRUPA C251",
-    "ym": "2026-10",
-    "pub": "2026-10-19",
-    "text": "Dnia 28.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 28.10.2026 godz. 8:15 s. SIL 323"
    }
   ],
   "zmiany": {
@@ -554,23 +536,6 @@
      ]
     },
     {
-     "type": "note",
-     "date": "2026-10-28",
-     "post": 2
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-28",
-     "start": "8:15",
-     "end": "9:45",
-     "pl": "Zachowania organizacyjne",
-     "k": "X",
-     "p": "dr hab. prof. US Katarzyna Gadomska-Lila",
-     "r": "s. SIL 323",
-     "post": 2
-    },
-    {
      "type": "extra",
      "kind": "makeup",
      "date": "2026-12-09",
@@ -581,11 +546,10 @@
      "p": "mgr Maciej Lewandowski",
      "r": "s. 423lab",
      "g": "B",
-     "post": 0,
-     "dup": true
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-04T06:07:24.997Z"
+  "updatedAt": "2026-12-10T21:02:16.947Z"
  }
 }

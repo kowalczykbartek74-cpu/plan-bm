@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-18T13:49:48.570Z",
- "checkedAt": "2026-12-09T21:57:05.441Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:46:54.176Z",
+ "checkedAt": "2026-12-10T20:46:54.176Z",
  "groups": {
   "C651": {
    "odd": [
@@ -35,17 +35,6 @@
      "k": "X",
      "p": "dr hab. prof. US Krzysztof Janasz",
      "r": "s. 033"
-    },
-    {
-     "d": 3,
-     "s": 0,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 104 dr Marcin Janowski",
-     "dates": [
-      "2026-12-03"
-     ],
-     "n": "Jednorazowo: 3.12.2026"
     },
     {
      "d": 4,
@@ -102,17 +91,6 @@
      "r": "s. 033"
     },
     {
-     "d": 3,
-     "s": 1,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 104 dr Marcin Janowski",
-     "dates": [
-      "2026-12-03"
-     ],
-     "n": "Jednorazowo: 3.12.2026"
-    },
-    {
      "d": 0,
      "s": 2,
      "pl": "Współczesne teorie firmy (ćw) moduł bhrbpz",
@@ -138,18 +116,6 @@
      "k": "X",
      "p": "dr Marcin Janowski",
      "r": "s. 046"
-    },
-    {
-     "d": 2,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr hab. prof. US K. Janasz",
-     "r": "sala 046",
-     "dates": [
-      "2026-11-04"
-     ],
-     "n": "Jednorazowo: 4.11.2026"
     },
     {
      "d": 0,
@@ -503,9 +469,9 @@
      "end": "15:15",
      "pl": "Odrabianie zajęć",
      "k": "X",
+     "p": "dr hab. prof. US Krzysztof Janasz",
      "r": "s. 046",
-     "post": 2,
-     "dup": true
+     "post": 2
     },
     {
      "type": "extra",
@@ -517,11 +483,10 @@
      "k": "X",
      "p": "dr Marcin Janowski",
      "r": "s. 104",
-     "post": 1,
-     "dup": true
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-12-09T18:58:29.539Z"
+  "updatedAt": "2026-12-10T21:02:25.716Z"
  }
 }

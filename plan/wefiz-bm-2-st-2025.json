@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-12-03T04:45:49.425Z",
- "checkedAt": "2026-12-09T21:57:05.422Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:42:04.747Z",
+ "checkedAt": "2026-12-10T20:42:04.747Z",
  "groups": {
   "C611": {
    "odd": [
@@ -135,17 +135,6 @@
      ],
      "n": "Jednorazowo: 17.12.2026",
      "x": "SZKOLENIE Z OBRONY CYWILNEJ"
-    },
-    {
-     "d": 1,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "dates": [
-      "2026-11-17"
-     ],
-     "n": "Jednorazowo: 17.11.2026",
-     "x": "dr Małgorzata Wiścicka-Fernando MS Teams"
     },
     {
      "d": 3,
@@ -273,17 +262,6 @@
      "s": 2,
      "pl": "Język angielski gr. 1 zajęcia on-line mgr natalia ongoiba",
      "k": "X"
-    },
-    {
-     "d": 0,
-     "s": 3,
-     "pl": "Odrabiaie zajęć:",
-     "k": "X",
-     "r": "sala 003 mgr Maciej Lewandowski",
-     "dates": [
-      "2026-12-07"
-     ],
-     "n": "Jednorazowo: 7.12.2026"
     },
     {
      "d": 1,
@@ -524,8 +502,7 @@
      "k": "W",
      "p": "dr Małgorzata Wiścicka-Fernando",
      "r": "MS Teams",
-     "post": 3,
-     "dup": true
+     "post": 3
     },
     {
      "type": "note",
@@ -556,6 +533,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-03T05:01:36.737Z"
+  "updatedAt": "2026-12-10T20:59:42.954Z"
  }
 }

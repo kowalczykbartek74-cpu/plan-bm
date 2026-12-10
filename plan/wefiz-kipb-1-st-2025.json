@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-08T20:22:21.414Z",
- "checkedAt": "2026-12-09T21:57:05.433Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:44:38.906Z",
+ "checkedAt": "2026-12-10T20:44:38.906Z",
  "groups": {
   "C221": {
    "odd": [
@@ -124,17 +124,6 @@
      "r": "s. SIL 203 (lab)"
     },
     {
-     "d": 2,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 044 Aula dr Agnieszka Smalec",
-     "dates": [
-      "2026-11-18"
-     ],
-     "n": "Jednorazowo: 18.11.2026"
-    },
-    {
      "d": 3,
      "s": 3,
      "pl": "Język angielski gr. 3 ul. wawrzyniaka 15, s. 108 mgr i.grzesik",
@@ -158,15 +147,15 @@
      "r": "Sala Sportowa"
     },
     {
-     "d": 2,
+     "d": 1,
      "s": 4,
      "pl": "Odrabianie zajęć",
      "k": "X",
-     "r": "sala 044 Aula dr Agnieszka Smalec",
+     "r": "sala 707 dr Marta Młokosiewicz",
      "dates": [
-      "2026-11-18"
+      "2026-12-15"
      ],
-     "n": "Jednorazowo: 18.11.2026"
+     "n": "Jednorazowo: 15.12.2026"
     },
     {
      "d": 0,
@@ -505,15 +494,15 @@
      "r": "Sala Sportowa"
     },
     {
-     "d": 2,
+     "d": 1,
      "s": 3,
      "pl": "Odrabianie zajęć",
      "k": "X",
-     "r": "sala 044 Aula dr Agnieszka Smalec",
+     "r": "sala 707 dr Marta Młokosiewicz",
      "dates": [
-      "2026-11-18"
+      "2026-12-15"
      ],
-     "n": "Jednorazowo: 18.11.2026"
+     "n": "Jednorazowo: 15.12.2026"
     },
     {
      "d": 3,
@@ -528,17 +517,6 @@
      "k": "CW",
      "p": "SWFiS",
      "r": "Sala Sportowa"
-    },
-    {
-     "d": 2,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 044 Aula dr Agnieszka Smalec",
-     "dates": [
-      "2026-11-18"
-     ],
-     "n": "Jednorazowo: 18.11.2026"
     },
     {
      "d": 0,
@@ -884,6 +862,27 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c221-16/",
+    "title": "GRUPA C221",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Dnia 15.12.2026 o godz.15:30 w sali 707 odbędzie się odrabianie zajęć z dr Martą Młokosiewicz z dnia 24.11.2026 r."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c222-21/",
+    "title": "GRUPA C222",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Dnia 15.12.2026 o godz.13:45 w sali 707 odbędzie się odrabianie zajęć z dr Martą Młokosiewicz z dnia 24.11.2026 r."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c221-c222-9/",
+    "title": "GRUPA C221, C222",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Dnia 10.12.2026 zostają odwołane zajęcia z języka angielskiego mgr Izabelą Grzesik Termin odrobienia zajęć zostanie ustalony w późniejszym czasie."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c221-c222-8/",
     "title": "GRUPA C221, C222",
     "ym": "2026-12",
@@ -919,9 +918,9 @@
      "date": "2026-10-20",
      "start": "8:15",
      "pl": "Public relations",
-     "post": 2,
+     "post": 5,
      "posts": [
-      2
+      5
      ]
     },
     {
@@ -929,9 +928,9 @@
      "date": "2026-10-20",
      "start": "12:00",
      "pl": "Podstawy badań marketingowych",
-     "post": 2,
+     "post": 5,
      "posts": [
-      2
+      5
      ]
     },
     {
@@ -944,8 +943,7 @@
      "k": "X",
      "p": "dr Agnieszka Smalec",
      "r": "s. 044",
-     "post": 2,
-     "dup": true
+     "post": 5
     },
     {
      "type": "extra",
@@ -957,22 +955,50 @@
      "k": "X",
      "p": "dr Agnieszka Smalec",
      "r": "s. 044",
-     "post": 2
+     "post": 5
     },
     {
      "type": "note",
      "date": "2026-11-24",
-     "post": 1
+     "post": 4
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-24",
+     "start": "12:00",
+     "pl": "Etyka zawodowa psychologa",
+     "post": 0,
+     "posts": [
+      0
+     ]
     },
     {
      "type": "cancel",
      "date": "2026-12-09",
      "start": "12:00",
      "pl": "Podstawy badań marketingowych",
-     "post": 0,
+     "post": 3,
      "posts": [
-      0
+      3
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-10",
+     "post": 2
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-15",
+     "start": "15:30",
+     "end": "17:00",
+     "pl": "Etyka zawodowa psychologa",
+     "k": "K",
+     "p": "dr Marta Młokosiewicz",
+     "r": "s. 707",
+     "post": 0,
+     "dup": true
     }
    ],
    "C222": [
@@ -981,9 +1007,9 @@
      "date": "2026-10-20",
      "start": "8:15",
      "pl": "Public relations",
-     "post": 2,
+     "post": 5,
      "posts": [
-      2
+      5
      ]
     },
     {
@@ -991,9 +1017,9 @@
      "date": "2026-10-20",
      "start": "12:00",
      "pl": "Podstawy badań marketingowych",
-     "post": 2,
+     "post": 5,
      "posts": [
-      2
+      5
      ]
     },
     {
@@ -1006,8 +1032,7 @@
      "k": "X",
      "p": "dr Agnieszka Smalec",
      "r": "s. 044",
-     "post": 2,
-     "dup": true
+     "post": 5
     },
     {
      "type": "extra",
@@ -1019,25 +1044,53 @@
      "k": "X",
      "p": "dr Agnieszka Smalec",
      "r": "s. 044",
-     "post": 2
+     "post": 5
     },
     {
      "type": "note",
      "date": "2026-11-24",
-     "post": 1
+     "post": 4
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-24",
+     "start": "10:00",
+     "pl": "Etyka zawodowa psychologa",
+     "post": 1,
+     "posts": [
+      1
+     ]
     },
     {
      "type": "cancel",
      "date": "2026-12-09",
      "start": "10:00",
      "pl": "Podstawy badań marketingowych",
-     "post": 0,
+     "post": 3,
      "posts": [
-      0
+      3
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-10",
+     "post": 2
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-15",
+     "start": "13:45",
+     "end": "15:15",
+     "pl": "Etyka zawodowa psychologa",
+     "k": "K",
+     "p": "dr Marta Młokosiewicz",
+     "r": "s. 707",
+     "post": 1,
+     "dup": true
     }
    ]
   },
-  "updatedAt": "2026-12-09T18:56:49.432Z"
+  "updatedAt": "2026-12-10T21:00:47.714Z"
  }
 }

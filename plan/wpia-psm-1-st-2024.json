@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-09T22:06:19.987Z",
+ "checkedAt": "2026-12-10T20:57:28.461Z",
  "groups": {
   "PSM3": {
    "odd": [
@@ -713,6 +713,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iii-ssa-i-st-iii-r-psm-i-st-iii-r-informacja-dotyczaca-lektoratu-z-jezyka-niemieckiego-dotyczy-zajec-od-16-12-2026-do-29-01-2027-r/",
+    "title": "SSP III / SSA I st. III r. / PSM I st. III r. Informacja dotycząca lektoratu z języka niemieckiego (dotyczy zajęć od 16.12.2026 do 29.01.2027 r.)",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Szanowni Państwo, chcielibyśmy poinformować, że od 16 grudnia 2026 będzie kontynuowane zastępstwo za mgr Joannę Piaśnicką-Stopę oraz nastąpi zmiana sali od dnia 16.12.2026 do dnia 29.01.2027 r. (29.01.2027 – zajęcia zamienne, środowe, zgodnie z organizacją roku akademickiego). Lektorat z języka niemieckiego będzie prowadzony przez Panią mgr M. Kisiel-Spychałę sala 103, budynek ACKJ, ul. Wawrzyniaka 15"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolany-dyzur-dydaktyczny-dra-s-kowalskiego-w-dniu-03-12-2026-r/",
     "title": "Odwołany dyżur dydaktyczny dra S. Kowalskiego w dniu 03.12.2026 r.",
     "ym": "2026-12",
@@ -739,29 +746,10 @@
     "ym": "2026-11",
     "pub": "2026-11-24",
     "text": "Informujemy, ze zajęcia z przedmiotu Typologia broni w dn. 25.11.2026 r. odbędą się w sali 117 Narutowicza o godz. 14:45."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/psm-i-st-iii-r-zmiana-sali-w-dn-30-x-uslugi-detektywistyczne-mgr-n-michalska/",
-    "title": "PSM I st. III r. – zmiana sali w dn. 30.X (usługi detektywistyczne, mgr N. Michalska)",
-    "ym": "2026-10",
-    "pub": "2026-10-30",
-    "text": "Informujemy, że wyjątkowo w dn. 30.X zajęcia z przedmiotu Usługi detektywistyczne z mgr N. Michalską odbędą się w sali 121 Narutowicza"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolanie-konsultacji-dydaktycznych-dr-m-jasinskiej-w-dniu-10-11-2026/",
-    "title": "Odwołanie konsultacji dydaktycznych dr M. Jasińskiej w dniu 10.11.2026",
-    "ym": "2026-10",
-    "pub": "2026-10-30",
-    "text": "Informujemy, że konsultacje dydaktyczne dr M. Jasińskiej w dniu 10.11.26 nie odbędą się i zostaną odrobione dnia 12.11.2026 r. w godzinach 10.00 – 10.45"
    }
   ],
   "zmiany": {
    "PSM3": [
-    {
-     "type": "note",
-     "date": "2026-10-30",
-     "post": 4
-    },
     {
      "type": "extra",
      "kind": "change",
@@ -772,7 +760,7 @@
      "k": "K",
      "p": "mgr W. Szelestowicz",
      "r": "s. 117",
-     "post": 3
+     "post": 4
     },
     {
      "type": "cancel",
@@ -780,15 +768,15 @@
      "start": "15:15",
      "pl": "Typologia broni",
      "moved": true,
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
@@ -796,9 +784,9 @@
      "date": "2026-12-03",
      "start": "13:30",
      "pl": "Seminarium dyplomowe",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -807,9 +795,9 @@
      "start": "11:45",
      "pl": "Przestępczość gospodarcza",
      "moved": true,
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -822,7 +810,12 @@
      "k": "K",
      "p": "dr S. Kowalski",
      "r": "s. 219",
-     "post": 2
+     "post": 3
+    },
+    {
+     "type": "note",
+     "date": "2026-12-16",
+     "post": 0
     },
     {
      "type": "extra",
@@ -834,10 +827,10 @@
      "k": "S",
      "p": "dr hab. M. Tkaczuk, prof. US, dr K. Dąbrowski, dr E. Koniuszewska, dr S. Kowalski",
      "r": "s. 302",
-     "post": 1
+     "post": 2
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:06:32.241Z"
+  "updatedAt": "2026-12-10T21:13:13.141Z"
  }
 }

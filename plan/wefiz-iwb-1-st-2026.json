@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-12-04T14:33:10.198Z",
- "checkedAt": "2026-12-09T21:57:05.432Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:44:18.966Z",
+ "checkedAt": "2026-12-10T20:44:18.966Z",
  "groups": {
   "C171": {
    "odd": [
@@ -183,22 +183,6 @@
      "r": "s. 104"
     },
     {
-     "d": 3,
-     "s": 1,
-     "time": [
-      "10:00",
-      "13:30"
-     ],
-     "pl": "Zajęcia z dr natalią sypion",
-     "k": "X",
-     "p": ",",
-     "r": "sala S0205/0206 na",
-     "dates": [
-      "2026-11-26"
-     ],
-     "n": "Jednorazowo: 26.11.2026"
-    },
-    {
      "d": 4,
      "s": 1,
      "pl": "Przedsiębiorczość",
@@ -215,28 +199,23 @@
      "r": "s. SIL 145/146 (lab)"
     },
     {
+     "d": 1,
+     "s": 2,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "sala sem. 109 mgr Krzysztof Heberlein",
+     "dates": [
+      "2026-12-22"
+     ],
+     "n": "Jednorazowo: 22.12.2026"
+    },
+    {
      "d": 2,
      "s": 2,
      "pl": "Podstawy mikroekonomii",
      "k": "CW",
      "p": "dr Agnieszka Łopatka",
      "r": "s. 112"
-    },
-    {
-     "d": 3,
-     "s": 2,
-     "time": [
-      "10:00",
-      "13:30"
-     ],
-     "pl": "Zajęcia z dr natalią sypion",
-     "k": "X",
-     "p": ",",
-     "r": "sala S0205/0206 na",
-     "dates": [
-      "2026-11-26"
-     ],
-     "n": "Jednorazowo: 26.11.2026"
     },
     {
      "d": 4,
@@ -404,6 +383,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c171-29/",
+    "title": "GRUPA C171",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Dnia 22.12.2026 o godz.12:00 w sali sem. 109 odbędzie się odrabianie zajęć z mgr Krzysztofem Heberlein z dnia 02.10.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c171-28/",
     "title": "GRUPA C171",
     "ym": "2026-12",
@@ -436,9 +422,9 @@
    "C171": [
     {
      "type": "cancel",
-     "date": "2026-10-07",
-     "start": "8:15",
-     "pl": "Podstawy zarządzania",
+     "date": "2026-10-02",
+     "start": "12:00",
+     "pl": "Logika",
      "post": 0,
      "posts": [
       0
@@ -446,12 +432,22 @@
     },
     {
      "type": "cancel",
+     "date": "2026-10-07",
+     "start": "8:15",
+     "pl": "Podstawy zarządzania",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
      "date": "2026-10-21",
      "start": "8:15",
      "pl": "Podstawy zarządzania",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -464,7 +460,7 @@
      "k": "X",
      "p": "dr Zbigniew Stempnakowski",
      "r": "s. SIL 145/146 LAB",
-     "post": 2,
+     "post": 3,
      "dup": true
     },
     {
@@ -476,7 +472,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -487,8 +483,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1,
-     "dup": true
+     "post": 2
     },
     {
      "type": "extra",
@@ -499,7 +494,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0100",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -510,7 +505,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -521,7 +516,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -532,7 +527,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1,
+     "post": 2,
      "dup": true
     },
     {
@@ -545,6 +540,19 @@
      "k": "CW",
      "p": "dr Anna Ścibior-Butrym",
      "r": "s. 003",
+     "post": 1,
+     "dup": true
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-22",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Logika",
+     "k": "CW",
+     "p": "mgr Krzysztof Heberlein",
+     "r": "sem",
      "post": 0,
      "dup": true
     },
@@ -558,11 +566,11 @@
      "k": "CW",
      "p": "dr Anna Ścibior-Butrym",
      "r": "s. 003",
-     "post": 0,
+     "post": 1,
      "dup": true
     }
    ]
   },
-  "updatedAt": "2026-12-04T14:47:38.745Z"
+  "updatedAt": "2026-12-10T21:00:34.534Z"
  }
 }

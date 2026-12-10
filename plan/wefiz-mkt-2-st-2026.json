@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-30T16:46:42.260Z",
- "checkedAt": "2026-12-09T21:57:05.438Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:45:55.718Z",
+ "checkedAt": "2026-12-10T20:45:55.718Z",
  "groups": {
   "C591": {
    "odd": [
@@ -155,18 +155,6 @@
      "k": "W",
      "p": "dr Marcin Janowski",
      "r": "s. 044 (aula)"
-    },
-    {
-     "d": 0,
-     "s": 5,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr Marcin Janowski",
-     "r": "sala 002",
-     "dates": [
-      "2026-12-07"
-     ],
-     "n": "Jednorazowo: 7.12.2026"
     }
    ]
   },
@@ -313,18 +301,6 @@
      "k": "CW",
      "p": "mgr Karolina Białas",
      "r": "s. 720"
-    },
-    {
-     "d": 0,
-     "s": 5,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr Marcin Janowski",
-     "r": "sala 002",
-     "dates": [
-      "2026-12-07"
-     ],
-     "n": "Jednorazowo: 7.12.2026"
     }
    ]
   },
@@ -451,18 +427,6 @@
      "k": "CW",
      "p": "dr hab. prof. US Anna Pluta",
      "r": "s. SIL 324"
-    },
-    {
-     "d": 0,
-     "s": 5,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr Marcin Janowski",
-     "r": "sala 002",
-     "dates": [
-      "2026-12-07"
-     ],
-     "n": "Jednorazowo: 7.12.2026"
     }
    ]
   }
@@ -622,27 +586,10 @@
     "ym": "2026-10",
     "pub": "2026-10-30",
     "text": "Szanowni Studenci od listopada nastąpi zmiana w planie: wtorek nieparzysty zajęcia z mgr Karoliną Białas CONTENT MARKETING I STORYTELLING W SOCIAL MEDIACH (K) zmiana sali na 707 ."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c591-c592-c593-2/",
-    "title": "GRUPA C591, C592, C593",
-    "ym": "2026-10",
-    "pub": "2026-10-16",
-    "text": "Dnia 21.10.2026 zostają odwołane zajęcia z dr Marcinem Janowskim. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
    }
   ],
   "zmiany": {
    "C591": [
-    {
-     "type": "cancel",
-     "date": "2026-10-21",
-     "start": "8:15",
-     "pl": "Współczesne trendy konsumenckie",
-     "post": 2,
-     "posts": [
-      2
-     ]
-    },
     {
      "type": "extra",
      "kind": "makeup",
@@ -659,16 +606,6 @@
    ],
    "C592": [
     {
-     "type": "cancel",
-     "date": "2026-10-21",
-     "start": "8:15",
-     "pl": "Współczesne trendy konsumenckie",
-     "post": 2,
-     "posts": [
-      2
-     ]
-    },
-    {
      "type": "extra",
      "kind": "makeup",
      "date": "2026-12-03",
@@ -684,16 +621,6 @@
    ],
    "C593": [
     {
-     "type": "cancel",
-     "date": "2026-10-21",
-     "start": "8:15",
-     "pl": "Współczesne trendy konsumenckie",
-     "post": 2,
-     "posts": [
-      2
-     ]
-    },
-    {
      "type": "extra",
      "kind": "makeup",
      "date": "2026-12-03",
@@ -708,6 +635,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-18T14:02:07.664Z"
+  "updatedAt": "2026-12-10T21:01:42.835Z"
  }
 }

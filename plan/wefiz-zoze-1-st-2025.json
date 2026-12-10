@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-12-03T04:50:58.051Z",
- "checkedAt": "2026-12-09T21:57:05.442Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:47:12.924Z",
+ "checkedAt": "2026-12-10T20:47:12.924Z",
  "groups": {
   "C241": {
    "odd": [
@@ -29,17 +29,6 @@
      "k": "W",
      "p": "dr Bartosz Pilecki",
      "r": "s. 407"
-    },
-    {
-     "d": 2,
-     "s": 0,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala SIL 134/136 dr Katarzyna Łobacz",
-     "dates": [
-      "2026-12-02"
-     ],
-     "n": "Jednorazowo: 2.12.2026"
     },
     {
      "d": 3,
@@ -397,17 +386,6 @@
      "r": "Sala Sportowa"
     },
     {
-     "d": 1,
-     "s": 5,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 033 mrg Stanisław Kaup",
-     "dates": [
-      "2026-12-08"
-     ],
-     "n": "Jednorazowo: 8.12.2026"
-    },
-    {
      "d": 3,
      "s": 5,
      "time": [
@@ -718,8 +696,7 @@
      "k": "CW",
      "p": "mgr Stanisław Kaup",
      "r": "s. 033",
-     "post": 1,
-     "dup": true
+     "post": 1
     },
     {
      "type": "cancel",
@@ -743,6 +720,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-30T17:02:07.026Z"
+  "updatedAt": "2026-12-10T21:02:44.430Z"
  }
 }

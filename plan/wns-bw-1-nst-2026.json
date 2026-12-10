@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
  "wersja": "63 plików zjazdów (23 dni)",
- "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
+ "sha256": "c9634ddadabd588f983e6637b1fea5ad0770fe05f4e4e4a1f88c84467dddcace",
  "kierunek": "Bezpieczeństwo wewnętrzne",
  "kierunekEn": "Internal Security",
  "id": "wns-bw-1-nst-2026",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-25T15:37:16.282Z",
- "checkedAt": "2026-12-09T22:05:15.682Z",
+ "changedAt": "2026-12-10T20:56:35.485Z",
+ "checkedAt": "2026-12-10T20:56:35.485Z",
  "groups": {
   "BW1": {
    "odd": [
@@ -44,8 +44,7 @@
      "r": "online (MS Teams)",
      "n": "kod MS Teams: v8dlkra",
      "dates": [
-      "2026-11-27",
-      "2026-12-11"
+      "2026-11-27"
      ]
     },
     {
@@ -78,6 +77,21 @@
      "dates": [
       "2026-10-23",
       "2026-11-06"
+     ]
+    },
+    {
+     "d": 4,
+     "pl": "Podstawy projektowania uniwersalnego",
+     "k": "K",
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "p": "dr M. Potkańska",
+     "r": "online (MS Teams)",
+     "n": "kod MS Teams: n0no8rz",
+     "dates": [
+      "2027-01-29"
      ]
     },
     {
@@ -143,6 +157,20 @@
     },
     {
      "d": 5,
+     "pl": "Polityka zagraniczna i bezpieczeństwa Polski",
+     "k": "CW",
+     "time": [
+      "08:15",
+      "09:45"
+     ],
+     "p": "prof. F. Jomma",
+     "r": "s. 248",
+     "dates": [
+      "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Psychologia",
      "k": "CW",
      "time": [
@@ -157,20 +185,6 @@
     },
     {
      "d": 5,
-     "pl": "Psychologia",
-     "k": "CW",
-     "time": [
-      "08:15",
-      "09:45"
-     ],
-     "p": "dr A. Raba-Schulze",
-     "r": "s. 228",
-     "dates": [
-      "2027-01-09"
-     ]
-    },
-    {
-     "d": 5,
      "pl": "Teoria bezpieczeństwa",
      "k": "W",
      "time": [
@@ -181,21 +195,6 @@
      "r": "s. 114",
      "dates": [
       "2026-10-24"
-     ]
-    },
-    {
-     "d": 5,
-     "pl": "Podstawy projektowania uniwersalnego",
-     "k": "K",
-     "time": [
-      "09:00",
-      "10:45"
-     ],
-     "p": "dr M. Potkańska",
-     "r": "online (MS Teams)",
-     "n": "kod MS Teams: n0no8rz",
-     "dates": [
-      "2027-01-30"
      ]
     },
     {
@@ -272,14 +271,14 @@
     },
     {
      "d": 5,
-     "pl": "Polityka zagraniczna i bezpieczeństwa Polski",
+     "pl": "Psychologia",
      "k": "CW",
      "time": [
       "10:00",
       "11:30"
      ],
-     "p": "prof. F. Jomma",
-     "r": "s. 248",
+     "p": "dr A. Raba-Schulze",
+     "r": "s. 228",
      "dates": [
       "2027-01-09"
      ]
@@ -424,20 +423,6 @@
      "r": "s. 114",
      "dates": [
       "2027-01-23"
-     ]
-    },
-    {
-     "d": 5,
-     "pl": "Podstawy prawa",
-     "k": "CW",
-     "time": [
-      "14:15",
-      "16:00"
-     ],
-     "p": "prof. B. Toszek",
-     "r": "s. 114",
-     "dates": [
-      "2027-01-09"
      ]
     },
     {
@@ -725,6 +710,21 @@
      "r": "s. 114",
      "dates": [
       "2026-11-22"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Nauka o państwie i prawie",
+     "k": "W",
+     "time": [
+      "14:15",
+      "16:45"
+     ],
+     "p": "prof. M. Kamola-Cieślik",
+     "r": "online (MS Teams)",
+     "n": "kod MS Teams: v8dlkra",
+     "dates": [
+      "2027-01-10"
      ]
     },
     {
@@ -785,8 +785,7 @@
      "r": "online (MS Teams)",
      "n": "kod MS Teams: v8dlkra",
      "dates": [
-      "2026-11-27",
-      "2026-12-11"
+      "2026-11-27"
      ]
     },
     {
@@ -819,6 +818,21 @@
      "dates": [
       "2026-10-23",
       "2026-11-06"
+     ]
+    },
+    {
+     "d": 4,
+     "pl": "Podstawy projektowania uniwersalnego",
+     "k": "K",
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "p": "dr M. Potkańska",
+     "r": "online (MS Teams)",
+     "n": "kod MS Teams: n0no8rz",
+     "dates": [
+      "2027-01-29"
      ]
     },
     {
@@ -884,6 +898,20 @@
     },
     {
      "d": 5,
+     "pl": "Polityka zagraniczna i bezpieczeństwa Polski",
+     "k": "CW",
+     "time": [
+      "08:15",
+      "09:45"
+     ],
+     "p": "prof. F. Jomma",
+     "r": "s. 248",
+     "dates": [
+      "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Psychologia",
      "k": "CW",
      "time": [
@@ -898,20 +926,6 @@
     },
     {
      "d": 5,
-     "pl": "Psychologia",
-     "k": "CW",
-     "time": [
-      "08:15",
-      "09:45"
-     ],
-     "p": "dr A. Raba-Schulze",
-     "r": "s. 228",
-     "dates": [
-      "2027-01-09"
-     ]
-    },
-    {
-     "d": 5,
      "pl": "Teoria bezpieczeństwa",
      "k": "W",
      "time": [
@@ -922,21 +936,6 @@
      "r": "s. 114",
      "dates": [
       "2026-10-24"
-     ]
-    },
-    {
-     "d": 5,
-     "pl": "Podstawy projektowania uniwersalnego",
-     "k": "K",
-     "time": [
-      "09:00",
-      "10:45"
-     ],
-     "p": "dr M. Potkańska",
-     "r": "online (MS Teams)",
-     "n": "kod MS Teams: n0no8rz",
-     "dates": [
-      "2027-01-30"
      ]
     },
     {
@@ -1013,14 +1012,14 @@
     },
     {
      "d": 5,
-     "pl": "Polityka zagraniczna i bezpieczeństwa Polski",
+     "pl": "Psychologia",
      "k": "CW",
      "time": [
       "10:00",
       "11:30"
      ],
-     "p": "prof. F. Jomma",
-     "r": "s. 248",
+     "p": "dr A. Raba-Schulze",
+     "r": "s. 228",
      "dates": [
       "2027-01-09"
      ]
@@ -1165,20 +1164,6 @@
      "r": "s. 114",
      "dates": [
       "2027-01-23"
-     ]
-    },
-    {
-     "d": 5,
-     "pl": "Podstawy prawa",
-     "k": "CW",
-     "time": [
-      "14:15",
-      "16:00"
-     ],
-     "p": "prof. B. Toszek",
-     "r": "s. 114",
-     "dates": [
-      "2027-01-09"
      ]
     },
     {
@@ -1466,6 +1451,21 @@
      "r": "s. 114",
      "dates": [
       "2026-11-22"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Nauka o państwie i prawie",
+     "k": "W",
+     "time": [
+      "14:15",
+      "16:45"
+     ],
+     "p": "prof. M. Kamola-Cieślik",
+     "r": "online (MS Teams)",
+     "n": "kod MS Teams: v8dlkra",
+     "dates": [
+      "2027-01-10"
      ]
     },
     {

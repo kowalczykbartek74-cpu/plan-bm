@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-12-04T14:33:47.682Z",
- "checkedAt": "2026-12-09T21:57:05.434Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:44:56.233Z",
+ "checkedAt": "2026-12-10T20:44:56.233Z",
  "groups": {
   "C521": {
    "odd": [
@@ -180,18 +180,6 @@
      "r": "s. 707"
     },
     {
-     "d": 3,
-     "s": 2,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr hab. prof. US Jakub Swacha",
-     "r": "sala 104",
-     "dates": [
-      "2026-10-29"
-     ],
-     "n": "Jednorazowo: 29.10.2026"
-    },
-    {
      "d": 1,
      "s": 3,
      "pl": "Zachowania organizacyjne",
@@ -272,35 +260,12 @@
      "n": "Jednorazowo: 17.12.2026"
     },
     {
-     "d": 0,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala SIL 137/138 dr Karolina Muszyńska",
-     "dates": [
-      "2026-11-30"
-     ],
-     "n": "Jednorazowo: 30.11.2026"
-    },
-    {
      "d": 1,
      "s": 3,
      "pl": "Psychologia poznawcza",
      "k": "W",
      "p": "dr Magdalena Kerestey",
      "r": "s. 002"
-    },
-    {
-     "d": 1,
-     "s": 4,
-     "pl": "Odrabianie zajęć:",
-     "k": "X",
-     "p": "dr Anna Ścibior-Butrym",
-     "r": "sala 607",
-     "dates": [
-      "2026-11-17"
-     ],
-     "n": "Jednorazowo: 17.11.2026"
     }
    ],
    "even": [
@@ -355,18 +320,6 @@
      "k": "CW",
      "p": "dr hab. prof. US Ewa Mazur-Wierzbicka",
      "r": "s. 720"
-    },
-    {
-     "d": 3,
-     "s": 2,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr hab. prof. US Jakub Swacha",
-     "r": "sala 104",
-     "dates": [
-      "2026-10-29"
-     ],
-     "n": "Jednorazowo: 29.10.2026"
     },
     {
      "d": 1,
@@ -607,8 +560,7 @@
      "k": "W",
      "p": "dr hab. prof. US Jakub Swacha",
      "r": "s. 104",
-     "post": 8,
-     "dup": true
+     "post": 8
     },
     {
      "type": "cancel",
@@ -744,8 +696,7 @@
      "k": "W",
      "p": "dr hab. prof. US Jakub Swacha",
      "r": "s. 104",
-     "post": 8,
-     "dup": true
+     "post": 8
     },
     {
      "type": "cancel",
@@ -767,8 +718,7 @@
      "k": "CW",
      "p": "dr Anna Ścibior-Butrym",
      "r": "s. 607",
-     "post": 6,
-     "dup": true
+     "post": 6
     },
     {
      "type": "extra",
@@ -780,8 +730,7 @@
      "k": "LAB",
      "p": "dr Karolina Muszyńska",
      "r": "s. SIL 137/138 lab",
-     "post": 3,
-     "dup": true
+     "post": 3
     },
     {
      "type": "cancel",
@@ -795,6 +744,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-04T14:48:16.047Z"
+  "updatedAt": "2026-12-10T21:01:12.363Z"
  }
 }

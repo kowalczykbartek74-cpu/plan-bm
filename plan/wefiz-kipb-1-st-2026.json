@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-13T12:59:03.433Z",
- "checkedAt": "2026-12-09T21:57:05.433Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:44:45.244Z",
+ "checkedAt": "2026-12-10T20:44:45.244Z",
  "groups": {
   "C121": {
    "odd": [
@@ -139,19 +139,6 @@
      "k": "CW",
      "p": "mgr Piotr Walkowiak",
      "r": "s. SIL 315"
-    },
-    {
-     "d": 3,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "-",
-     "r": "sala 044 Aula - sala 002 dr. J. Furmańska",
-     "dates": [
-      "2026-11-05",
-      "2026-11-19"
-     ],
-     "n": "Tylko: 5.11, 19.11"
     }
    ],
    "even": [
@@ -206,18 +193,6 @@
      "r": "s. SIL 316"
     },
     {
-     "d": 3,
-     "s": 2,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "grupa 121a dr hab. prof. US Ewa Krok",
-     "r": "sala SIL 145/146",
-     "dates": [
-      "2026-10-29"
-     ],
-     "n": "Jednorazowo: 29.10.2026"
-    },
-    {
      "d": 0,
      "s": 3,
      "pl": "Podstawy zarządzania",
@@ -232,18 +207,6 @@
      "k": "CW",
      "p": "dr Katarzyna Brzychcy",
      "r": "s. SIL 316"
-    },
-    {
-     "d": 3,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr. J. Furmańska",
-     "r": "sala 048",
-     "dates": [
-      "2026-10-29"
-     ],
-     "n": "Jednorazowo: 29.10.2026"
     }
    ]
   },
@@ -361,14 +324,13 @@
     {
      "d": 3,
      "s": 2,
-     "pl": "Odrabianie zajeć",
+     "pl": "Szkolenie z obrony cywilnej",
      "k": "X",
      "r": "Aula WNS ul. Krakowska 71-79, Szczecin",
      "dates": [
-      "2026-10-22",
       "2026-12-17"
      ],
-     "n": "Tylko: 22.10, 17.12"
+     "n": "Jednorazowo: 17.12.2026"
     },
     {
      "d": 4,
@@ -393,19 +355,6 @@
      "k": "CW",
      "p": "dr Katarzyna Brzychcy",
      "r": "s. SIL 314"
-    },
-    {
-     "d": 3,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "-",
-     "r": "sala 044 Aula - sala 002 dr. J. Furmańska",
-     "dates": [
-      "2026-11-05",
-      "2026-11-19"
-     ],
-     "n": "Tylko: 5.11, 19.11"
     }
    ],
    "even": [
@@ -466,18 +415,6 @@
      "k": "W",
      "p": "dr Katarzyna Brzychcy",
      "r": "s. SIL 316"
-    },
-    {
-     "d": 3,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr. J. Furmańska",
-     "r": "sala 048",
-     "dates": [
-      "2026-10-29"
-     ],
-     "n": "Jednorazowo: 29.10.2026"
     }
    ]
   },
@@ -593,16 +530,14 @@
     {
      "d": 3,
      "s": 3,
-     "pl": "Odrabianie zajęć",
+     "pl": "Odrabianie zajęć:",
      "k": "X",
-     "p": "-",
-     "r": "sala 044 Aula - sala 002 dr. J. Furmańska Odrabianie zajęć: Grupa A mgr inż. Michał Gracel sala SIL 126/127",
+     "p": "Grupa A mgr inż. Michał Gracel",
+     "r": "sala SIL 126/127",
      "dates": [
-      "2026-11-05",
-      "2026-11-19",
       "2026-12-17"
      ],
-     "n": "Tylko: 5.11, 19.11, 17.12"
+     "n": "Jednorazowo: 17.12.2026"
     },
     {
      "d": 4,
@@ -620,18 +555,6 @@
      "k": "CW",
      "p": "mgr Piotr Walkowiak",
      "r": "s. SIL 324"
-    },
-    {
-     "d": 4,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "grupa B dr M. Kotnis",
-     "r": "sala SIL 137/138",
-     "dates": [
-      "2026-11-06"
-     ],
-     "n": "Jednorazowo: 6.11.2026"
     }
    ],
    "even": [
@@ -691,18 +614,6 @@
      "g": "A",
      "p": "mgr inż. Michał Gracel",
      "r": "s. SIL 126/127 (lab)"
-    },
-    {
-     "d": 3,
-     "s": 3,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr. J. Furmańska",
-     "r": "sala 048",
-     "dates": [
-      "2026-10-29"
-     ],
-     "n": "Jednorazowo: 29.10.2026"
     },
     {
      "d": 4,
@@ -971,11 +882,11 @@
      "date": "2026-11-19",
      "start": "13:45",
      "end": "15:15",
-     "pl": "Odrabianie zajęć",
-     "k": "X",
+     "pl": "Podstawy psychologii",
+     "k": "W",
+     "p": "dr Joanna Furmańska",
      "r": "s. 002",
-     "post": 5,
-     "dup": true
+     "post": 5
     }
    ],
    "C122": [
@@ -1014,11 +925,11 @@
      "date": "2026-11-19",
      "start": "13:45",
      "end": "15:15",
-     "pl": "Odrabianie zajęć",
-     "k": "X",
+     "pl": "Podstawy psychologii",
+     "k": "W",
+     "p": "dr Joanna Furmańska",
      "r": "s. 002",
-     "post": 5,
-     "dup": true
+     "post": 5
     },
     {
      "type": "extra",
@@ -1071,11 +982,11 @@
      "date": "2026-11-19",
      "start": "13:45",
      "end": "15:15",
-     "pl": "Odrabianie zajęć",
-     "k": "X",
+     "pl": "Podstawy psychologii",
+     "k": "W",
+     "p": "dr Joanna Furmańska",
      "r": "s. 002",
-     "post": 5,
-     "dup": true
+     "post": 5
     },
     {
      "type": "extra",
@@ -1093,6 +1004,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-03T05:02:42.640Z"
+  "updatedAt": "2026-12-10T21:00:56.535Z"
  }
 }

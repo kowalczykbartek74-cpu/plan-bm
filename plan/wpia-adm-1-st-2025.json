@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:54:22.756Z",
- "checkedAt": "2026-12-09T22:06:19.987Z",
+ "checkedAt": "2026-12-10T20:57:28.461Z",
  "groups": {
   "ADM2": {
    "odd": [
@@ -673,6 +673,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-ii-ssa-i-st-ii-r-informacja-dotyczaca-lektoratu-z-jezyka-niemieckiego-dotyczy-zajec-w-dniach-15-12-2026-22-12-2026-12-01-19-01-26-01-2027/",
+    "title": "SSP II / SSA I st. II r. Informacja dotycząca lektoratu z języka niemieckiego (dotyczy zajęć w dniach 15.12/2026, 22.12.2026/ 12.01/ 19.01/ 26.01.2027)",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Szanowni Państwo, chcielibyśmy poinformować, że od 15 grudnia 2026 będzie kontynuowane zastępstwo za mgr Joannę Piaśnicką-Stopę oraz nastąpi zmiana sali w terminach 15.12/2026, 22.12.2026/ 12.01/ 19.01/ 26.01.2027 Lektorat z języka niemieckiego będzie prowadzony przez Panią dr K. Sztandarską, sala 117 budynek nr 4, WH al. Piastów 40b"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/i-ssa-i-st-zaliczenie-z-przedmiotu-historia-administracji-dr-hab-m-tkaczuk-prof-us/",
     "title": "I SSA I st. – zaliczenie z przedmiotu Historia administracji (dr hab. M.Tkaczuk, prof. US)",
     "ym": "2026-12",
@@ -699,13 +706,6 @@
     "ym": "2026-11",
     "pub": "2026-11-09",
     "text": "Informujemy, że odrabianie zajęć z przedmiotu Instytucje i źródła prawa UE z dnia 08.10.26 odbędzie się dnia 19.01.27 w godzinach 10.45-12.30 sala 119 ul. Narutowicza."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/ssa-i-st-ii-r-przelozenie-zajec-z-przedmiotow-organizacja-ochrony-srodowiska-oraz-doktryny-polityczne-i-prawne-z-dn-3-12-2026/",
-    "title": "SSA I st. II r. – przełożenie zajęć z przedmiotów Organizacja ochrony środowiska oraz Doktryny polityczne i prawne z dn. 3.12.2026",
-    "ym": "2026-10",
-    "pub": "2026-10-30",
-    "text": "Informujemy, że zajęcia z przedmiotów Organizacja ochrony środowiska oraz Doktryny polityczne i prawne w dn. 3.12.2026 nie odbędą się i zostają przełożone na dzień 10.11.2026 r. w godzinach: Doktryny polityczne i prawne godz. 12.15 – 13.45, s. 121 Narutowicza Organizacja ochrony środowiska godz. 14.00 – 15.30, s. 121 Narutowicza"
    }
   ],
   "zmiany": {
@@ -713,37 +713,22 @@
     {
      "type": "note",
      "date": "2026-10-08",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-25",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
-     "type": "cancel",
-     "date": "2026-12-03",
-     "start": "08:15",
-     "pl": "Organizacja ochrony środowiska",
-     "post": 4,
-     "posts": [
-      4
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-12-03",
-     "start": "10:00",
-     "pl": "Doktryny polityczne i prawne",
-     "post": 4,
-     "posts": [
-      4
-     ]
+     "type": "note",
+     "date": "2026-12-15",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:06:31.967Z"
+  "updatedAt": "2026-12-10T21:13:12.980Z"
  }
 }

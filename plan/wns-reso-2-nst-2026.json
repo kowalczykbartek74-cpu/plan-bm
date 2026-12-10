@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
  "wersja": "63 plików zjazdów (12 dni)",
- "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
+ "sha256": "c9634ddadabd588f983e6637b1fea5ad0770fe05f4e4e4a1f88c84467dddcace",
  "kierunek": "Pedagogika resocjalizacyjna",
  "kierunekEn": "Rehabilitation Pedagogy",
  "id": "wns-reso-2-nst-2026",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-01T23:51:21.461Z",
- "checkedAt": "2026-12-09T22:05:15.682Z",
+ "changedAt": "2026-12-10T20:56:35.485Z",
+ "checkedAt": "2026-12-10T20:56:35.485Z",
  "groups": {
   "RESO1": {
    "odd": [
@@ -92,20 +92,6 @@
      "pl": "Resocjalizacja penitencjarna",
      "k": "W",
      "time": [
-      "09:00",
-      "13:15"
-     ],
-     "p": "dr A. Jarzębińska",
-     "r": "s. 44 ul. Ogińskiego 16-17",
-     "dates": [
-      "2027-01-30"
-     ]
-    },
-    {
-     "d": 5,
-     "pl": "Resocjalizacja penitencjarna",
-     "k": "W",
-     "time": [
       "10:45",
       "15:00"
      ],
@@ -155,20 +141,6 @@
      "r": "s. 100 ul. Ogińskiego 16-17",
      "dates": [
       "2026-12-12"
-     ]
-    },
-    {
-     "d": 5,
-     "pl": "Resocjalizacja penitencjarna",
-     "k": "CW",
-     "time": [
-      "13:30",
-      "17:45"
-     ],
-     "p": "dr A. Jarzębińska",
-     "r": "s. 44 ul. Ogińskiego 16-17",
-     "dates": [
-      "2027-01-30"
      ]
     },
     {
@@ -299,6 +271,20 @@
     },
     {
      "d": 6,
+     "pl": "Resocjalizacja penitencjarna",
+     "k": "W",
+     "time": [
+      "09:00",
+      "13:15"
+     ],
+     "p": "dr A. Jarzębińska",
+     "r": "s. 44 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Metody badań społecznych",
      "k": "CW",
      "time": [
@@ -407,6 +393,20 @@
      "r": "s. 117 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-22"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Resocjalizacja penitencjarna",
+     "k": "CW",
+     "time": [
+      "13:30",
+      "17:45"
+     ],
+     "p": "dr A. Jarzębińska",
+     "r": "s. 44 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
      ]
     },
     {
@@ -500,20 +500,6 @@
      "pl": "Resocjalizacja penitencjarna",
      "k": "W",
      "time": [
-      "09:00",
-      "13:15"
-     ],
-     "p": "dr A. Jarzębińska",
-     "r": "s. 44 ul. Ogińskiego 16-17",
-     "dates": [
-      "2027-01-30"
-     ]
-    },
-    {
-     "d": 5,
-     "pl": "Resocjalizacja penitencjarna",
-     "k": "W",
-     "time": [
       "10:45",
       "15:00"
      ],
@@ -563,20 +549,6 @@
      "r": "s. 100 ul. Ogińskiego 16-17",
      "dates": [
       "2026-12-12"
-     ]
-    },
-    {
-     "d": 5,
-     "pl": "Resocjalizacja penitencjarna",
-     "k": "CW",
-     "time": [
-      "13:30",
-      "17:45"
-     ],
-     "p": "dr A. Jarzębińska",
-     "r": "s. 44 ul. Ogińskiego 16-17",
-     "dates": [
-      "2027-01-30"
      ]
     },
     {
@@ -707,6 +679,20 @@
     },
     {
      "d": 6,
+     "pl": "Resocjalizacja penitencjarna",
+     "k": "W",
+     "time": [
+      "09:00",
+      "13:15"
+     ],
+     "p": "dr A. Jarzębińska",
+     "r": "s. 44 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
+     ]
+    },
+    {
+     "d": 6,
      "pl": "Metody badań społecznych",
      "k": "CW",
      "time": [
@@ -815,6 +801,20 @@
      "r": "s. 117 ul. Ogińskiego 16-17",
      "dates": [
       "2026-11-22"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Resocjalizacja penitencjarna",
+     "k": "CW",
+     "time": [
+      "13:30",
+      "17:45"
+     ],
+     "p": "dr A. Jarzębińska",
+     "r": "s. 44 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-31"
      ]
     },
     {

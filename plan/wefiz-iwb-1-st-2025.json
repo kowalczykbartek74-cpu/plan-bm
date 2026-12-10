@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-13T12:58:32.768Z",
- "checkedAt": "2026-12-09T21:57:05.431Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:44:14.380Z",
+ "checkedAt": "2026-12-10T20:44:14.380Z",
  "groups": {
   "C271": {
    "odd": [
@@ -29,18 +29,6 @@
      "k": "W",
      "p": "dr hab. prof. US Iwona Markowicz",
      "r": "s. 112"
-    },
-    {
-     "d": 2,
-     "s": 0,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "dr Małgorzata Wiścicka-Fernando",
-     "r": "sala 042",
-     "dates": [
-      "2026-11-04"
-     ],
-     "n": "Jednorazowo: 4.11.2026"
     },
     {
      "d": 0,
@@ -583,8 +571,7 @@
      "k": "W",
      "p": "dr Małgorzata Wiścicka-Fernando",
      "r": "s. 042",
-     "post": 1,
-     "dup": true
+     "post": 1
     },
     {
      "type": "extra",
@@ -600,6 +587,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-13T13:12:23.333Z"
+  "updatedAt": "2026-12-10T21:00:29.230Z"
  }
 }

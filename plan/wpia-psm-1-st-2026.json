@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-09T22:06:19.987Z",
+ "checkedAt": "2026-12-10T20:57:28.461Z",
  "groups": {
   "PSM1": {
    "odd": [
@@ -923,43 +923,14 @@
     "ym": "2026-11",
     "pub": "2026-11-16",
     "text": "Informujemy, że wykład z przedmiotu Podstawy prawoznawstwa w dniu 20.11.2026 r. nie odbędzie się. Termin odrobienia zajęć zostanie ustalony wkrótce."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/psm-i-st-i-r-grupa-1-odwolanie-cwiczen-z-przedmiotu-podstawy-prawoznawstwa-mgr-m-sowa-w-dn-3-11-2026-r/",
-    "title": "PSM I st. I r. (grupa 1) – odwołanie ćwiczeń z przedmiotu Podstawy prawoznawstwa (mgr M. Sowa) w dn. 3.11.2026 r.",
-    "ym": "2026-11",
-    "pub": "2026-11-02",
-    "text": "Informujemy, że ćwiczenia z przedmiotu Podstawy prawoznawstwa (grupa 1) z mgr M. Sową w dniu 3.11.2026 r. nie odbędą się. Termin odrobienia zajęć zostanie ustalony wkrótce."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/psm-i-st-i-r-zmiana-sali-w-dn-30-x-podstawy-prawoznawstwa-dr-m-peno/",
-    "title": "PSM I st. I r. – zmiana sali w dn. 30.X (Podstawy prawoznawstwa, dr M. Peno)",
-    "ym": "2026-10",
-    "pub": "2026-10-30",
-    "text": "Informujemy, że wyjątkowo w dn. 30.X zajęcia z przedmiotu Podstawy prawoznawstwa odbędą się w sali 219 Narutowicza"
    }
   ],
   "zmiany": {
    "PSM1": [
     {
      "type": "note",
-     "date": "2026-10-30",
-     "post": 9
-    },
-    {
-     "type": "note",
      "date": "2026-11-03",
      "post": 0
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-03",
-     "start": "08:15",
-     "pl": "Podstawy prawoznawstwa",
-     "post": 8,
-     "posts": [
-      8
-     ]
     },
     {
      "type": "note",
@@ -1050,6 +1021,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:15:55.029Z"
+  "updatedAt": "2026-12-10T21:13:13.159Z"
  }
 }

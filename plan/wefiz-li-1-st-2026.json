@@ -8,23 +8,12 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-18T13:48:08.165Z",
- "checkedAt": "2026-12-09T21:57:05.435Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:45:13.988Z",
+ "checkedAt": "2026-12-10T20:45:13.988Z",
  "groups": {
   "C161": {
    "odd": [
-    {
-     "d": 0,
-     "s": 0,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 109 dr inż. Tomasz Wiśniewski",
-     "dates": [
-      "2026-11-16"
-     ],
-     "n": "Jednorazowo: 16.11.2026"
-    },
     {
      "d": 1,
      "s": 0,
@@ -32,17 +21,6 @@
      "k": "CW",
      "p": "dr Agnieszka Pokorska",
      "r": "s. 047"
-    },
-    {
-     "d": 0,
-     "s": 1,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 109 dr inż. Tomasz Wiśniewski",
-     "dates": [
-      "2026-11-16"
-     ],
-     "n": "Jednorazowo: 16.11.2026"
     },
     {
      "d": 1,
@@ -161,18 +139,6 @@
      "r": "s. 523"
     },
     {
-     "d": 3,
-     "s": 1,
-     "pl": "Zajęcia z dr natalią sypion",
-     "k": "X",
-     "p": "26, godz. .30,",
-     "r": "sala S0205/0206 na",
-     "dates": [
-      "2026-12-10"
-     ],
-     "n": "Jednorazowo: 10.12.2026"
-    },
-    {
      "d": 0,
      "s": 2,
      "pl": "Inżynieria systemów i analiza systemowa",
@@ -195,18 +161,6 @@
      "k": "W",
      "p": "dr inż. Tomasz Wiśniewski",
      "r": "s. 607"
-    },
-    {
-     "d": 3,
-     "s": 2,
-     "pl": "Zajęcia z dr natalią sypion",
-     "k": "X",
-     "p": "26, godz. .30,",
-     "r": "sala S0205/0206 na",
-     "dates": [
-      "2026-12-10"
-     ],
-     "n": "Jednorazowo: 10.12.2026"
     },
     {
      "d": 0,
@@ -426,8 +380,7 @@
      "k": "X",
      "p": "dr inż. Tomasz Wiśniewski",
      "r": "s. 109",
-     "post": 2,
-     "dup": true
+     "post": 2
     },
     {
      "type": "cancel",
@@ -522,8 +475,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1,
-     "dup": true
+     "post": 1
     },
     {
      "type": "extra",
@@ -539,6 +491,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-19T14:10:13.325Z"
+  "updatedAt": "2026-12-10T21:01:23.026Z"
  }
 }

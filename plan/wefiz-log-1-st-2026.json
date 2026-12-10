@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-18T13:48:23.574Z",
- "checkedAt": "2026-12-09T21:57:05.436Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:45:29.461Z",
+ "checkedAt": "2026-12-10T20:45:29.461Z",
  "groups": {
   "C131": {
    "odd": [
@@ -80,6 +80,17 @@
      "r": "s. 044 (aula)"
     },
     {
+     "d": 1,
+     "s": 2,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "sala 044 Aula dr Marta Młokosiewicz",
+     "dates": [
+      "2026-12-15"
+     ],
+     "n": "Jednorazowo: 15.12.2026"
+    },
+    {
      "d": 3,
      "s": 2,
      "pl": "Szkolenie z obrony cywilnej",
@@ -125,22 +136,6 @@
      "n": "Tylko: 12.10, 26.10, 9.11, 23.11"
     },
     {
-     "d": 2,
-     "s": 0,
-     "time": [
-      "8:15",
-      "11:30"
-     ],
-     "pl": "Zajęcia z dr natalią sypion",
-     "k": "X",
-     "p": "26, ,",
-     "r": "sala S0205/0206 na",
-     "dates": [
-      "2026-11-25"
-     ],
-     "n": "Jednorazowo: 25.11.2026"
-    },
-    {
      "d": 3,
      "s": 0,
      "pl": "Podstawy logistyki",
@@ -156,22 +151,6 @@
      "g": "A",
      "p": "dr Magdalena Kotnis",
      "r": "s. SIL 134/136 (lab)"
-    },
-    {
-     "d": 2,
-     "s": 1,
-     "time": [
-      "8:15",
-      "11:30"
-     ],
-     "pl": "Zajęcia z dr natalią sypion",
-     "k": "X",
-     "p": "26, ,",
-     "r": "sala S0205/0206 na",
-     "dates": [
-      "2026-11-25"
-     ],
-     "n": "Jednorazowo: 25.11.2026"
     },
     {
      "d": 3,
@@ -238,18 +217,6 @@
      "k": "W",
      "p": "dr inż. Konrad Bachanek",
      "r": "s. SIL 314"
-    },
-    {
-     "d": 2,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "Dr Agnieszka Smalec",
-     "r": "sala 003",
-     "dates": [
-      "2026-11-25"
-     ],
-     "n": "Jednorazowo: 25.11.2026"
     }
    ]
   },
@@ -304,32 +271,15 @@
      "r": "s. 607"
     },
     {
-     "d": 2,
-     "s": 2,
-     "time": [
-      "12:00",
-      "15:15"
-     ],
-     "pl": "Dr natalia sypion",
-     "k": "X",
-     "p": ",",
-     "r": "sala S0100 na",
-     "dates": [
-      "2026-12-02"
-     ],
-     "n": "Jednorazowo: 2.12.2026"
-    },
-    {
      "d": 3,
      "s": 2,
-     "pl": "Odrabianie zajęć",
+     "pl": "Szkolenie z obrony cywilnej",
      "k": "X",
      "r": "Aula WNS ul. Krakowska 71-79, Szczecin",
      "dates": [
-      "2026-12-03",
       "2026-12-17"
      ],
-     "n": "Tylko: 3.12, 17.12"
+     "n": "Jednorazowo: 17.12.2026"
     },
     {
      "d": 4,
@@ -354,22 +304,6 @@
      "k": "CW",
      "p": "mgr inż. Loran Nermend",
      "r": "s. 507"
-    },
-    {
-     "d": 2,
-     "s": 3,
-     "time": [
-      "12:00",
-      "15:15"
-     ],
-     "pl": "Dr natalia sypion",
-     "k": "X",
-     "p": ",",
-     "r": "sala S0100 na",
-     "dates": [
-      "2026-12-02"
-     ],
-     "n": "Jednorazowo: 2.12.2026"
     },
     {
      "d": 4,
@@ -411,18 +345,6 @@
      "k": "CW",
      "p": "mgr Anna Marszałek",
      "r": "s. 307"
-    },
-    {
-     "d": 4,
-     "s": 1,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala SIL 126/127 dr Magdalena Kotnis",
-     "dates": [
-      "2026-10-30",
-      "2026-11-13"
-     ],
-     "n": "Tylko: 30.10, 13.11"
     },
     {
      "d": 2,
@@ -472,18 +394,6 @@
      "k": "W",
      "p": "dr inż. Konrad Bachanek",
      "r": "s. SIL 314"
-    },
-    {
-     "d": 2,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "Dr Agnieszka Smalec",
-     "r": "sala 003",
-     "dates": [
-      "2026-11-25"
-     ],
-     "n": "Jednorazowo: 25.11.2026"
     }
    ]
   }
@@ -631,6 +541,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c131-36/",
+    "title": "GRUPA C131",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Dnia 15.12.2026 o godz.12:00 w sali 044 odbędzie się odrabianie zajęć z dr Martą Młokosiewicz z dnia 24.11.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c131-35/",
     "title": "GRUPA C131",
     "ym": "2026-11",
@@ -657,7 +574,17 @@
     {
      "type": "note",
      "date": "2026-11-22",
-     "post": 0
+     "post": 1
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-24",
+     "start": "13:45",
+     "pl": "Etyka zawodowa",
+     "post": 0,
+     "posts": [
+      0
+     ]
     },
     {
      "type": "extra",
@@ -668,8 +595,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1,
-     "dup": true
+     "post": 2
     },
     {
      "type": "extra",
@@ -680,7 +606,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -691,7 +617,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0100",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -702,7 +628,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -713,7 +639,20 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-15",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Etyka zawodowa",
+     "k": "K",
+     "p": "dr Marta Młokosiewicz",
+     "r": "s. 044",
+     "post": 0,
+     "dup": true
     },
     {
      "type": "extra",
@@ -724,7 +663,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1,
+     "post": 2,
      "dup": true
     }
    ],
@@ -738,7 +677,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -749,7 +688,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -760,8 +699,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0100",
-     "post": 1,
-     "dup": true
+     "post": 2
     },
     {
      "type": "extra",
@@ -772,7 +710,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -783,7 +721,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1
+     "post": 2
     },
     {
      "type": "extra",
@@ -794,11 +732,11 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 1,
+     "post": 2,
      "dup": true
     }
    ]
   },
-  "updatedAt": "2026-11-30T17:00:48.614Z"
+  "updatedAt": "2026-12-10T21:01:32.942Z"
  }
 }

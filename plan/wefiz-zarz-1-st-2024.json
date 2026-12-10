@@ -8,9 +8,9 @@
  "rok": 3,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-12-03T04:50:23.949Z",
- "checkedAt": "2026-12-09T21:57:05.440Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:46:38.776Z",
+ "checkedAt": "2026-12-10T20:46:38.776Z",
  "groups": {
   "C351": {
    "odd": [
@@ -73,14 +73,9 @@
     {
      "d": 3,
      "s": 0,
-     "pl": "Odrabianie zajęć:",
+     "pl": "17.12.2026",
      "k": "X",
-     "r": "sala SIL 316 dr H. Soroka-Potrzebna sala 046 mgr Maciej Lewandowski",
-     "dates": [
-      "2026-11-19",
-      "2026-12-17"
-     ],
-     "n": "Tylko: 19.11, 17.12"
+     "r": "sala 046 mgr Maciej Lewandowski"
     },
     {
      "d": 4,
@@ -117,13 +112,11 @@
      "s": 1,
      "pl": "Odrabianie zajęć:",
      "k": "X",
-     "p": "dr. K. Beyer",
-     "r": "sala 104 Odrabianie zajęć: sala 046 mgr Maciej Lewandowski",
+     "r": "sala 046 mgr Maciej Lewandowski",
      "dates": [
-      "2026-11-19",
       "2026-12-17"
      ],
-     "n": "Tylko: 19.11, 17.12"
+     "n": "Jednorazowo: 17.12.2026"
     },
     {
      "d": 4,
@@ -198,18 +191,6 @@
       "2026-12-14"
      ],
      "n": "Jednorazowo: 14.12.2026"
-    },
-    {
-     "d": 1,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "Dr Agnieszka Smalec",
-     "r": "sala SIL 315",
-     "dates": [
-      "2026-11-17"
-     ],
-     "n": "Jednorazowo: 17.11.2026"
     },
     {
      "d": 3,
@@ -461,18 +442,6 @@
      "r": "s. 044 (aula)"
     },
     {
-     "d": 3,
-     "s": 1,
-     "pl": "Odrabianie zajęć:",
-     "k": "X",
-     "p": "dr. K. Beyer",
-     "r": "sala 104",
-     "dates": [
-      "2026-11-19"
-     ],
-     "n": "Jednorazowo: 19.11.2026"
-    },
-    {
      "d": 4,
      "s": 1,
      "pl": "Język angielski gr. 1 ul. cukrowa 8, s. 047 mgr m.wiśniewska  przymusińska",
@@ -505,14 +474,13 @@
     {
      "d": 3,
      "s": 2,
-     "pl": "Odrabianie zajęć:",
+     "pl": "Szkolenie z obrony cywilnej",
      "k": "X",
      "r": "Aula WNS ul. Krakowska 71-79, Szczecin",
      "dates": [
-      "2026-11-19",
       "2026-12-17"
      ],
-     "n": "Tylko: 19.11, 17.12"
+     "n": "Jednorazowo: 17.12.2026"
     },
     {
      "d": 4,
@@ -549,24 +517,11 @@
      "s": 4,
      "pl": "Odrabianie zajęć",
      "k": "X",
-     "r": "sala s. 044 Aula godz. odrabiania:13:45 i 15:15 mgr Maciej Lewandowski Odrabianie zajęć sala SIL 324 dr Aleksandra Rudawska",
+     "r": "sala SIL 324 dr Aleksandra Rudawska",
      "dates": [
-      "2026-11-30",
       "2026-12-14"
      ],
-     "n": "Tylko: 30.11, 14.12"
-    },
-    {
-     "d": 1,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "p": "Dr Agnieszka Smalec",
-     "r": "sala SIL 315",
-     "dates": [
-      "2026-11-17"
-     ],
-     "n": "Jednorazowo: 17.11.2026"
+     "n": "Jednorazowo: 14.12.2026"
     },
     {
      "d": 3,
@@ -949,27 +904,10 @@
     "ym": "2026-10",
     "pub": "2026-10-20",
     "text": "Dnia 03.11.2026 zostają odwołane zajęcia z dr Karoliną Beyer. Termin odrobienia: 19.11.2026 godz. 10:00 sala 104"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c351-c352-21/",
-    "title": "GRUPA C351, C352",
-    "ym": "2026-10",
-    "pub": "2026-10-19",
-    "text": "Dnia 19.10.2026 zostaną odwołane zajęcia o godz. 10:00 i 12:00 z mgr Maciejem Lewandowskim. Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami."
    }
   ],
   "zmiany": {
    "C351": [
-    {
-     "type": "cancel",
-     "date": "2026-10-19",
-     "start": "12:00",
-     "pl": "Zarządzanie relacjami z klientem",
-     "post": 10,
-     "posts": [
-      10
-     ]
-    },
     {
      "type": "note",
      "date": "2026-10-27",
@@ -1008,8 +946,7 @@
      "k": "CW",
      "p": "dr Karolina Beyer",
      "r": "s. 104",
-     "post": 9,
-     "dup": true
+     "post": 9
     },
     {
      "type": "note",
@@ -1060,16 +997,6 @@
    ],
    "C352": [
     {
-     "type": "cancel",
-     "date": "2026-10-19",
-     "start": "10:00",
-     "pl": "Zarządzanie relacjami z klientem",
-     "post": 10,
-     "posts": [
-      10
-     ]
-    },
-    {
      "type": "note",
      "date": "2026-10-27",
      "post": 8
@@ -1094,8 +1021,7 @@
      "k": "CW",
      "p": "dr Karolina Beyer",
      "r": "s. 104",
-     "post": 9,
-     "dup": true
+     "post": 9
     },
     {
      "type": "extra",
@@ -1107,8 +1033,7 @@
      "k": "CW",
      "p": "dr Hanna Soroka-Potrzebna",
      "r": "s. SIL 316",
-     "post": 4,
-     "dup": true
+     "post": 4
     },
     {
      "type": "note",
@@ -1170,6 +1095,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:42:12.633Z"
+  "updatedAt": "2026-12-10T21:02:14.734Z"
  }
 }

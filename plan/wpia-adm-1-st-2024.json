@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-09T22:06:19.987Z",
+ "checkedAt": "2026-12-10T20:57:28.461Z",
  "groups": {
   "ADM3": {
    "odd": [
@@ -715,6 +715,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iii-ssa-i-st-iii-r-psm-i-st-iii-r-informacja-dotyczaca-lektoratu-z-jezyka-niemieckiego-dotyczy-zajec-od-16-12-2026-do-29-01-2027-r/",
+    "title": "SSP III / SSA I st. III r. / PSM I st. III r. Informacja dotycząca lektoratu z języka niemieckiego (dotyczy zajęć od 16.12.2026 do 29.01.2027 r.)",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Szanowni Państwo, chcielibyśmy poinformować, że od 16 grudnia 2026 będzie kontynuowane zastępstwo za mgr Joannę Piaśnicką-Stopę oraz nastąpi zmiana sali od dnia 16.12.2026 do dnia 29.01.2027 r. (29.01.2027 – zajęcia zamienne, środowe, zgodnie z organizacją roku akademickiego). Lektorat z języka niemieckiego będzie prowadzony przez Panią mgr M. Kisiel-Spychałę sala 103, budynek ACKJ, ul. Wawrzyniaka 15"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/i-ssa-i-st-zaliczenie-z-przedmiotu-historia-administracji-dr-hab-m-tkaczuk-prof-us/",
     "title": "I SSA I st. – zaliczenie z przedmiotu Historia administracji (dr hab. M.Tkaczuk, prof. US)",
     "ym": "2026-12",
@@ -762,13 +769,6 @@
     "ym": "2026-11",
     "pub": "2026-11-09",
     "text": "Informujemy, że odrabianie zajęć z przedmiotu Instytucje i źródła prawa UE z dnia 08.10.26 odbędzie się dnia 19.01.27 w godzinach 10.45-12.30 sala 119 ul. Narutowicza."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolanie-konsultacji-dydaktycznych-dr-m-jasinskiej-w-dniu-10-11-2026/",
-    "title": "Odwołanie konsultacji dydaktycznych dr M. Jasińskiej w dniu 10.11.2026",
-    "ym": "2026-10",
-    "pub": "2026-10-30",
-    "text": "Informujemy, że konsultacje dydaktyczne dr M. Jasińskiej w dniu 10.11.26 nie odbędą się i zostaną odrobione dnia 12.11.2026 r. w godzinach 10.00 – 10.45"
    }
   ],
   "zmiany": {
@@ -776,12 +776,6 @@
     {
      "type": "note",
      "date": "2026-10-08",
-     "post": 6,
-     "niska": true
-    },
-    {
-     "type": "note",
-     "date": "2026-11-10",
      "post": 7,
      "niska": true
     },
@@ -790,9 +784,9 @@
      "date": "2026-11-24",
      "start": "08:15",
      "pl": "Postępowanie administracyjne",
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
@@ -800,33 +794,33 @@
      "date": "2026-11-24",
      "start": "11:00",
      "pl": "Postępowanie administracyjne",
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
      "type": "note",
      "date": "2026-11-25",
-     "post": 5,
+     "post": 6,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-27",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-08",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-11",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
@@ -834,10 +828,15 @@
      "date": "2026-12-15",
      "start": "14:30",
      "pl": "Europejskie prawo administracyjne",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-16",
+     "post": 0
     },
     {
      "type": "extra",
@@ -849,16 +848,16 @@
      "k": "W",
      "p": "dr A. Pyrzyńska",
      "r": "s. 115",
-     "post": 1
+     "post": 2
     },
     {
      "type": "note",
      "date": "2027-01-19",
-     "post": 6,
+     "post": 7,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-09T19:09:15.551Z"
+  "updatedAt": "2026-12-10T21:13:12.971Z"
  }
 }

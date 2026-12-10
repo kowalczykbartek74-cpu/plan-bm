@@ -739,6 +739,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/zastepstwa-za-mgr-joanne-pasnicka-stope/",
+    "title": "Zastępstwa za mgr Joannę Paśnicką-Stopę",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Informujemy, że od 15 grudnia 2026 będzie kontynuowane zastępstwo za mgr Joannę Piaśnicką – Stopę – język niemiecki przez poniżej wskazanych Prowadzących. Poniedziałek WNS , sala 144 ul. Krakowska – prof. A. Sulikowska 8.15-9.45 – 2r. II stopnia PED/BW/BN 10.00-11.30 – 3r. I st / jsm : AK+EA+PED+PED.SPEC+PPIW+ BW ZASTĘPSTWO DATY: 21.12.2026/ 11.01/ 18.01/ 25.01/ 01.02.2027 Studia zaoczne sala 15, budynek 4, WH Al. Piastów 40b ZASTĘPSTWO DATY: 10.01.2027 i 31.01.2027: 8.15-10.45 (3x 45 min) 2r. I st. / jsm PRAWO/ ADMINISTRACJA / PPIW / – dr M. Kasjanowicz-Szczepańska ZASTĘPSTWO DATY: 10.01.2027 i 31.01.2027: 11.45-14.15 (3x 45 min) 3r. I st. / jsm PRAWO/ ADMINISTRACJA / PPIW / WF – dr M. Kasjanowicz-Szczepańska"
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/11/zmiana-terminu-zajec-z-dr-a-prus/",
     "title": "Zmiana terminu zajęć z dr A. Prus",
     "ym": "2026-11",
@@ -772,7 +779,7 @@
     {
      "type": "note",
      "date": "2026-11-16",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
@@ -785,7 +792,7 @@
      "k": "W",
      "p": "dr A. Prus",
      "r": "s. 208/Ogińskiego",
-     "post": 1
+     "post": 2
     },
     {
      "type": "cancel",
@@ -793,9 +800,9 @@
      "start": "08:15",
      "pl": "Wsparcie w pracy i doradztwo zawodowe dla osób z niepełnosprawnością",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -804,9 +811,9 @@
      "start": "10:00",
      "pl": "Koncepcje i organizacja edukacji włączającej",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -819,10 +826,40 @@
      "k": "CW",
      "p": "dr A. Prus",
      "r": "s. 208/Ogińskiego",
-     "post": 0
+     "post": 1
+    },
+    {
+     "type": "note",
+     "date": "2026-12-21",
+     "post": 0,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2027-01-11",
+     "post": 0,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2027-01-18",
+     "post": 0,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2027-01-25",
+     "post": 0,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2027-02-01",
+     "post": 0,
+     "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:43:38.873Z"
+  "updatedAt": "2026-12-10T21:11:20.498Z"
  }
 }

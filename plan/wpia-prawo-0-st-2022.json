@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-09T22:06:19.987Z",
+ "checkedAt": "2026-12-10T20:57:28.461Z",
  "groups": {
   "PRAWO5": {
    "odd": [
@@ -877,6 +877,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/iii-ssp-gr-5-3-8-9-zmiana-sali-w-dniu-14-12-2026-cwiczenia-z-przedmiotu-prawo-samorzadu-terytorialnego/",
+    "title": "III SSP (gr. 5, 3, 8, 9) – zmiana sali w dniu 14.12.2026 (ćwiczenia z przedmiotu Prawo samorządu terytorialnego)",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Informujemy, że ćwiczenia z przedmiotu Prawo samorządu terytorialnego dla grupy 5, 3, 8, 9 w dniu 14.12.2026 wyjątkowo odbędą się w sali 201 Narutowicza."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/termin-egzaminu-z-przedmiotu-teoria-prawa-prof-dr-hab-w-patryas/",
     "title": "Termin egzaminu z przedmiotu Teoria prawa (prof. dr hab. W. Patryas)",
     "ym": "2026-12",
@@ -987,13 +994,6 @@
     "ym": "2026-11",
     "pub": "2026-11-04",
     "text": "Informujemy, że repetytorium z przedmiotu Logika prawnicza (dr B. Kanarek, prof. US) w dniu 12.11.2026 r. odbędzie się o godzinie 10.30, sala 112-114 al. Piastów 40b"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolanie-konsultacji-dydaktycznych-dr-m-jasinskiej-w-dniu-10-11-2026/",
-    "title": "Odwołanie konsultacji dydaktycznych dr M. Jasińskiej w dniu 10.11.2026",
-    "ym": "2026-10",
-    "pub": "2026-10-30",
-    "text": "Informujemy, że konsultacje dydaktyczne dr M. Jasińskiej w dniu 10.11.26 nie odbędą się i zostaną odrobione dnia 12.11.2026 r. w godzinach 10.00 – 10.45"
    }
   ],
   "zmiany": {
@@ -1001,13 +1001,13 @@
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 15,
+     "post": 16,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-13",
-     "post": 13,
+     "post": 14,
      "niska": true
     },
     {
@@ -1015,9 +1015,9 @@
      "date": "2026-11-13",
      "start": "11:45",
      "pl": "Wina w polskim prawie karnym - KDW V",
-     "post": 14,
+     "post": 15,
      "posts": [
-      14
+      15
      ]
     },
     {
@@ -1025,9 +1025,9 @@
      "date": "2026-11-24",
      "start": "08:15",
      "pl": "Zasady techniki normotwórczej",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
@@ -1035,15 +1035,15 @@
      "date": "2026-11-24",
      "start": "10:00",
      "pl": "Filozofia prawa",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 11,
+     "post": 12,
      "niska": true
     },
     {
@@ -1056,12 +1056,12 @@
      "k": "K",
      "p": "mgr K. Dzwonkowska",
      "r": "s. 112-114 al",
-     "post": 14
+     "post": 15
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 11,
+     "post": 12,
      "niska": true
     },
     {
@@ -1069,9 +1069,9 @@
      "date": "2026-12-03",
      "start": "13:30",
      "pl": "Seminarium dyplomowe",
-     "post": 9,
+     "post": 10,
      "posts": [
-      9
+      10
      ]
     },
     {
@@ -1079,9 +1079,9 @@
      "date": "2026-12-08",
      "start": "14:30",
      "pl": "Prawo wyborcze - KDW IV",
-     "post": 6,
+     "post": 7,
      "posts": [
-      6
+      7
      ]
     },
     {
@@ -1094,7 +1094,7 @@
      "k": "W",
      "p": "dr hab. M. Nawrocki, prof. US",
      "r": "s. 219",
-     "post": 5
+     "post": 6
     },
     {
      "type": "extra",
@@ -1105,7 +1105,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "s. 7-9 al",
-     "post": 4
+     "post": 5
     },
     {
      "type": "extra",
@@ -1117,12 +1117,7 @@
      "k": "W",
      "p": "prof. dr hab. H. Paluszkiewicz",
      "r": "s. 222",
-     "post": 3
-    },
-    {
-     "type": "note",
-     "date": "2026-12-22",
-     "post": 1
+     "post": 4
     },
     {
      "type": "note",
@@ -1132,7 +1127,12 @@
     {
      "type": "note",
      "date": "2026-12-22",
-     "post": 12
+     "post": 3
+    },
+    {
+     "type": "note",
+     "date": "2026-12-22",
+     "post": 13
     },
     {
      "type": "extra",
@@ -1144,10 +1144,10 @@
      "k": "K",
      "p": "dr A. Pyrzyńska",
      "r": "s. 222",
-     "post": 6
+     "post": 7
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:15:54.820Z"
+  "updatedAt": "2026-12-10T21:13:13.039Z"
  }
 }

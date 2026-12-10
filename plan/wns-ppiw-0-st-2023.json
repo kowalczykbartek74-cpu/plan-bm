@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-12-09T18:53:27.993Z",
- "checkedAt": "2026-12-09T22:05:15.682Z",
+ "checkedAt": "2026-12-10T20:56:35.485Z",
  "groups": {
   "PPIW4": {
    "odd": [
@@ -759,6 +759,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/zmiana-terminu-realizacji-zajec-z-dr-hab-prof-us-lucyna-dziaczkowska/",
+    "title": "Zmiana terminu realizacji zajęć z dr hab., prof. US Lucyną Dziaczkowską",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-21 11:45 2026-12-07 13:30 118 O. PPW-SJM.23-41 Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo pedagogika przedszkolna i wczesnoszkolna stacjonarne jednolite magisterskie 4 metodologia badań naukowych ćwiczenia –"
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/10/zajecia-z-dr-hab-m-nowak-prof-us-odwolane-ppiw/",
     "title": "Zajęcia z dr hab. M. Nowak, prof. US odwołane (PPiW)",
     "ym": "2026-10",
@@ -778,11 +785,34 @@
     {
      "type": "note",
      "date": "2026-10-22",
-     "post": 0,
+     "post": 1,
      "niska": true
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-07",
+     "start": "13:30",
+     "end": "16:45",
+     "pl": "Metodologia badań naukowych",
+     "k": "CW",
+     "p": "dr hab. L. Dziaczkowska, prof. US",
+     "r": "s. 118 O.",
+     "post": 0
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-21",
+     "start": "11:45",
+     "pl": "Metodologia badań naukowych",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:31:06.751Z"
+  "updatedAt": "2026-12-10T21:11:20.607Z"
  }
 }

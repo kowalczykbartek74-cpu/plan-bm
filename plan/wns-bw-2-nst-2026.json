@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
  "wersja": "63 plików zjazdów (24 dni)",
- "sha256": "9730cae0fa7a6524a13c17c1eecd9d43cbd7939881443901539ede3f34f61601",
+ "sha256": "c9634ddadabd588f983e6637b1fea5ad0770fe05f4e4e4a1f88c84467dddcace",
  "kierunek": "Bezpieczeństwo wewnętrzne",
  "kierunekEn": "Internal Security",
  "id": "wns-bw-2-nst-2026",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-25T15:37:16.282Z",
- "checkedAt": "2026-12-09T22:05:15.682Z",
+ "changedAt": "2026-12-10T20:56:35.485Z",
+ "checkedAt": "2026-12-10T20:56:35.485Z",
  "groups": {
   "BW1": {
    "odd": [
@@ -249,20 +249,6 @@
     },
     {
      "d": 5,
-     "pl": "Metodologia badań nad bezpieczeństwem",
-     "k": "W",
-     "time": [
-      "10:45",
-      "13:15"
-     ],
-     "p": "dr M. Mieczkowska",
-     "r": "s. 141",
-     "dates": [
-      "2026-12-12"
-     ]
-    },
-    {
-     "d": 5,
      "pl": "Strategia bezpieczeństwa wewnętrznego",
      "k": "CW",
      "time": [
@@ -275,6 +261,20 @@
       "2026-10-24",
       "2026-11-07",
       "2026-11-21"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Strategia bezpieczeństwa wewnętrznego",
+     "k": "W",
+     "time": [
+      "10:45",
+      "13:15"
+     ],
+     "p": "prof. A. Staszczyk",
+     "r": "s. 177",
+     "dates": [
+      "2026-12-12"
      ]
     },
     {
@@ -317,6 +317,20 @@
      "r": "s. 143",
      "dates": [
       "2026-11-28"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Metodologia badań nad bezpieczeństwem",
+     "k": "W",
+     "time": [
+      "13:30",
+      "16:00"
+     ],
+     "p": "dr M. Mieczkowska",
+     "r": "s. 141",
+     "dates": [
+      "2027-01-09"
      ]
     },
     {
@@ -884,20 +898,6 @@
     },
     {
      "d": 5,
-     "pl": "Metodologia badań nad bezpieczeństwem",
-     "k": "W",
-     "time": [
-      "10:45",
-      "13:15"
-     ],
-     "p": "dr M. Mieczkowska",
-     "r": "s. 141",
-     "dates": [
-      "2026-12-12"
-     ]
-    },
-    {
-     "d": 5,
      "pl": "Strategia bezpieczeństwa wewnętrznego",
      "k": "CW",
      "time": [
@@ -910,6 +910,20 @@
       "2026-10-24",
       "2026-11-07",
       "2026-11-21"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Strategia bezpieczeństwa wewnętrznego",
+     "k": "W",
+     "time": [
+      "10:45",
+      "13:15"
+     ],
+     "p": "prof. A. Staszczyk",
+     "r": "s. 177",
+     "dates": [
+      "2026-12-12"
      ]
     },
     {
@@ -952,6 +966,20 @@
      "r": "s. 143",
      "dates": [
       "2026-11-28"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "Metodologia badań nad bezpieczeństwem",
+     "k": "W",
+     "time": [
+      "13:30",
+      "16:00"
+     ],
+     "p": "dr M. Mieczkowska",
+     "r": "s. 141",
+     "dates": [
+      "2027-01-09"
      ]
     },
     {

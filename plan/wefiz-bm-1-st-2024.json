@@ -8,9 +8,9 @@
  "rok": 3,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-30T16:42:41.384Z",
- "checkedAt": "2026-12-09T21:57:05.420Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:41:54.830Z",
+ "checkedAt": "2026-12-10T20:41:54.830Z",
  "groups": {
   "C311": {
    "odd": [
@@ -204,17 +204,6 @@
      "n": "Jednorazowo: 16.12.2026"
     },
     {
-     "d": 0,
-     "s": 5,
-     "pl": "Odrabianie seminarium dyplomowgo",
-     "k": "X",
-     "r": "gab. 405 prof. Jarosław Korpysa",
-     "dates": [
-      "2026-11-30"
-     ],
-     "n": "Jednorazowo: 30.11.2026"
-    },
-    {
      "d": 3,
      "s": 5,
      "time": [
@@ -382,29 +371,6 @@
      "s": 2,
      "pl": "Język angielski gr. 1 ul. cukrowa 8, s. sil 316 mgr natalia ongoiba",
      "k": "X"
-    },
-    {
-     "d": 1,
-     "s": 3,
-     "pl": "Odrabianie zajęć:",
-     "k": "X",
-     "p": "dr Monika Spychalska-Wojtkiewicz",
-     "r": "sala 407",
-     "dates": [
-      "2026-12-08"
-     ],
-     "n": "Jednorazowo: 8.12.2026"
-    },
-    {
-     "d": 2,
-     "s": 5,
-     "pl": "Odrabianie seminarium dyplomowgo",
-     "k": "X",
-     "r": "gab. 405 prof. Jarosław Korpysa",
-     "dates": [
-      "2026-12-08"
-     ],
-     "n": "Jednorazowo: 8.12.2026"
     },
     {
      "d": 3,
@@ -724,8 +690,7 @@
      "k": "X",
      "p": "dr Monika Spychalska-Wojtkiewicz",
      "r": "s. 407",
-     "post": 1,
-     "dup": true
+     "post": 1
     },
     {
      "type": "extra",
@@ -771,6 +736,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-04T14:46:34.936Z"
+  "updatedAt": "2026-12-10T20:59:27.643Z"
  }
 }

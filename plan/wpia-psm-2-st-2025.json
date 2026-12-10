@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-09T22:06:19.987Z",
+ "checkedAt": "2026-12-10T20:57:28.461Z",
  "groups": {
   "PSM2": {
    "odd": [
@@ -543,6 +543,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-dydaktyczne-prof-a-bien-kacala-w-dniu-10-12-2026/",
+    "title": "Odwołane konsultacje dydaktyczne prof. A. Bień-Kacała w dniu 10.12.2026",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Informujemy, że konsultacje dydaktyczne prof. A. Bień-Kacała w dniu 10.12.2026 nie odbędą się."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/zmiana-terminu-konsultacji-dr-hab-a-kosinskiej-prof-us-z-dnia-4-12-2026/",
     "title": "Zmiana terminu konsultacji dr hab. A. Kosińskiej, prof. US z dnia 4.12.2026",
     "ym": "2026-12",
@@ -625,31 +632,18 @@
     "ym": "2026-11",
     "pub": "2026-11-10",
     "text": "Informujemy, że konsultacje mgr K. Dzwonkowskiej w dniu 13.11.2026 r. nie odbędą się i zostają przełożone na dzień 27.11.2026 r. (godz. 15.15-16.45)."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolanie-konsultacji-dydaktycznych-dr-m-jasinskiej-w-dniu-10-11-2026/",
-    "title": "Odwołanie konsultacji dydaktycznych dr M. Jasińskiej w dniu 10.11.2026",
-    "ym": "2026-10",
-    "pub": "2026-10-30",
-    "text": "Informujemy, że konsultacje dydaktyczne dr M. Jasińskiej w dniu 10.11.26 nie odbędą się i zostaną odrobione dnia 12.11.2026 r. w godzinach 10.00 – 10.45"
    }
   ],
   "zmiany": {
    "PSM2": [
     {
-     "type": "note",
-     "date": "2026-11-12",
-     "post": 12,
-     "niska": true
-    },
-    {
      "type": "cancel",
      "date": "2026-11-18",
      "start": "10:00",
      "pl": "Cyberbezpieczeństwo w sektorze ochrony i bezpieczeństwa państwa - PDW",
-     "post": 9,
+     "post": 10,
      "posts": [
-      9
+      10
      ]
     },
     {
@@ -662,13 +656,7 @@
      "k": "K",
      "p": "dr D. Skoczylas",
      "r": "s. 218",
-     "post": 9
-    },
-    {
-     "type": "note",
-     "date": "2026-11-26",
-     "post": 6,
-     "niska": true
+     "post": 10
     },
     {
      "type": "note",
@@ -684,24 +672,36 @@
     },
     {
      "type": "note",
-     "date": "2026-12-10",
-     "post": 2,
+     "date": "2026-11-26",
+     "post": 9,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 10,
+     "post": 0,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-10",
+     "post": 3,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-10",
+     "post": 11,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-07",
-     "post": 4,
+     "post": 5,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-04T14:50:40.431Z"
+  "updatedAt": "2026-12-10T21:13:13.170Z"
  }
 }

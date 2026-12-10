@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-b04f3463a3aa",
+ "wersja": "planynst-173fa6bdfc3b",
  "kierunek": "Data Science",
  "kierunekEn": "Data Science",
  "id": "wefiz-ds-2-nst-2025",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-27T18:24:21.591Z",
- "checkedAt": "2026-12-09T22:01:13.975Z",
+ "changedAt": "2026-12-10T20:51:22.544Z",
+ "checkedAt": "2026-12-10T20:51:22.544Z",
  "groups": {
   "F40": {
    "odd": [
@@ -215,35 +215,6 @@
     {
      "d": 5,
      "time": [
-      "09:05",
-      "11:35"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "W",
-     "p": "dr Piotr Ładny",
-     "r": "s. S04/05 Mic.64",
-     "dates": [
-      "2026-10-24"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "09:05",
-      "11:35"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N08c lab Mic.64",
-     "pg": "lab:B",
-     "dates": [
-      "2027-01-09"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
       "10:00",
       "11:35"
      ],
@@ -284,35 +255,6 @@
      "pg": "lab:A",
      "dates": [
       "2026-11-14"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "10:00",
-      "11:35"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "W",
-     "p": "dr Piotr Ładny",
-     "r": "s. S04/05 Mic.64",
-     "dates": [
-      "2026-12-12"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "10:00",
-      "11:35"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N08c lab Mic.64",
-     "pg": "lab:A",
-     "dates": [
-      "2027-01-23"
      ]
     },
     {
@@ -407,21 +349,6 @@
       "2026-12-12",
       "2027-01-09",
       "2027-01-30"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "11:45",
-      "13:20"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N08c lab Mic.64",
-     "pg": "lab:B",
-     "dates": [
-      "2027-01-23"
      ]
     },
     {
@@ -526,36 +453,6 @@
      "pg": "lab:B",
      "dates": [
       "2026-12-05"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "14:35",
-      "17:05"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N08c lab Mic.64",
-     "pg": "lab:B",
-     "dates": [
-      "2026-12-12"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "14:35",
-      "17:05"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N101/102 lab Mic.64",
-     "pg": "lab:A",
-     "dates": [
-      "2027-01-09"
      ]
     },
     {
@@ -908,20 +805,6 @@
       "12:35",
       "15:20"
      ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "W",
-     "p": "dr Piotr Ładny",
-     "r": "s. S04/05 Mic.64",
-     "dates": [
-      "2026-12-13"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "12:35",
-      "15:20"
-     ],
      "pl": "Wybrane metody uczenia nienadzorowanego",
      "k": "W",
      "p": "dr hab. prof. US Mariusz Doszyń",
@@ -1079,21 +962,6 @@
      "n": "e-zajęcia",
      "dates": [
       "2026-11-08"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "15:30",
-      "18:00"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N105 lab Mic.64",
-     "pg": "lab:A",
-     "dates": [
-      "2026-12-13"
      ]
     },
     {
@@ -1312,35 +1180,6 @@
     {
      "d": 5,
      "time": [
-      "09:05",
-      "11:35"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "W",
-     "p": "dr Piotr Ładny",
-     "r": "s. S04/05 Mic.64",
-     "dates": [
-      "2026-10-24"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "09:05",
-      "11:35"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N08c lab Mic.64",
-     "pg": "lab:B",
-     "dates": [
-      "2027-01-09"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
       "10:00",
       "11:35"
      ],
@@ -1381,35 +1220,6 @@
      "pg": "lab:A",
      "dates": [
       "2026-11-14"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "10:00",
-      "11:35"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "W",
-     "p": "dr Piotr Ładny",
-     "r": "s. S04/05 Mic.64",
-     "dates": [
-      "2026-12-12"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "10:00",
-      "11:35"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N08c lab Mic.64",
-     "pg": "lab:A",
-     "dates": [
-      "2027-01-23"
      ]
     },
     {
@@ -1504,21 +1314,6 @@
       "2026-12-12",
       "2027-01-09",
       "2027-01-30"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "11:45",
-      "13:20"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N08c lab Mic.64",
-     "pg": "lab:B",
-     "dates": [
-      "2027-01-23"
      ]
     },
     {
@@ -1623,36 +1418,6 @@
      "pg": "lab:B",
      "dates": [
       "2026-12-05"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "14:35",
-      "17:05"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N08c lab Mic.64",
-     "pg": "lab:B",
-     "dates": [
-      "2026-12-12"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "14:35",
-      "17:05"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N101/102 lab Mic.64",
-     "pg": "lab:A",
-     "dates": [
-      "2027-01-09"
      ]
     },
     {
@@ -2005,20 +1770,6 @@
       "12:35",
       "15:20"
      ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "W",
-     "p": "dr Piotr Ładny",
-     "r": "s. S04/05 Mic.64",
-     "dates": [
-      "2026-12-13"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "12:35",
-      "15:20"
-     ],
      "pl": "Wybrane metody uczenia nienadzorowanego",
      "k": "W",
      "p": "dr hab. prof. US Mariusz Doszyń",
@@ -2176,21 +1927,6 @@
      "n": "e-zajęcia",
      "dates": [
       "2026-11-08"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "15:30",
-      "18:00"
-     ],
-     "pl": "Sztuczna inteligencja w analizie danych",
-     "k": "LAB",
-     "p": "dr Piotr Ładny",
-     "r": "s. N105 lab Mic.64",
-     "pg": "lab:A",
-     "dates": [
-      "2026-12-13"
      ]
     },
     {

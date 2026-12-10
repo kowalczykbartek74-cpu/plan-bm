@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "08.12.2026 13:16",
- "changedAt": "2026-11-27T14:55:46.956Z",
- "checkedAt": "2026-12-09T21:57:05.441Z",
+ "updated": "10.12.2026 13:35",
+ "changedAt": "2026-12-10T20:46:59.774Z",
+ "checkedAt": "2026-12-10T20:46:59.774Z",
  "groups": {
   "C551": {
    "odd": [
@@ -106,17 +106,6 @@
      "r": "s. SIL 325"
     },
     {
-     "d": 0,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 104 prof. Jarosław Korpysa",
-     "dates": [
-      "2026-11-30"
-     ],
-     "n": "Jednorazowo: 30.11.2026"
-    },
-    {
      "d": 2,
      "s": 4,
      "pl": "Odrabianie zajęć",
@@ -131,34 +120,12 @@
    ],
    "even": [
     {
-     "d": 0,
-     "s": 0,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 003 dr Marcin Janowski",
-     "dates": [
-      "2026-11-23"
-     ],
-     "n": "Jednorazowo: 23.11.2026"
-    },
-    {
      "d": 4,
      "s": 0,
      "pl": "Planowanie marketingowe",
      "k": "LAB",
      "p": "dr Monika Spychalska-Wojtkiewicz",
      "r": "s. SIL 137/138 (lab)"
-    },
-    {
-     "d": 0,
-     "s": 1,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 407 dr Marcin Janowski",
-     "dates": [
-      "2026-11-23"
-     ],
-     "n": "Jednorazowo: 23.11.2026"
     },
     {
      "d": 3,
@@ -192,17 +159,6 @@
      "k": "CW",
      "p": "dr hab. prof. US Marek Kunasz",
      "r": "s. 523"
-    },
-    {
-     "d": 1,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 104 prof. Jarosław Korpysa",
-     "dates": [
-      "2026-12-08"
-     ],
-     "n": "Jednorazowo: 8.12.2026"
     }
    ]
   },
@@ -292,17 +248,6 @@
      "r": "s. SIL 325"
     },
     {
-     "d": 0,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 104 prof. Jarosław Korpysa",
-     "dates": [
-      "2026-11-30"
-     ],
-     "n": "Jednorazowo: 30.11.2026"
-    },
-    {
      "d": 2,
      "s": 4,
      "pl": "Odrabianie zajęć",
@@ -316,28 +261,6 @@
     }
    ],
    "even": [
-    {
-     "d": 0,
-     "s": 0,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 003 dr Marcin Janowski",
-     "dates": [
-      "2026-11-23"
-     ],
-     "n": "Jednorazowo: 23.11.2026"
-    },
-    {
-     "d": 0,
-     "s": 1,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 407 dr Marcin Janowski",
-     "dates": [
-      "2026-11-23"
-     ],
-     "n": "Jednorazowo: 23.11.2026"
-    },
     {
      "d": 1,
      "s": 1,
@@ -386,17 +309,6 @@
      "k": "CW",
      "p": "dr Joanna Rzempała",
      "r": "s. SIL 316"
-    },
-    {
-     "d": 1,
-     "s": 4,
-     "pl": "Odrabianie zajęć",
-     "k": "X",
-     "r": "sala 104 prof. Jarosław Korpysa",
-     "dates": [
-      "2026-12-08"
-     ],
-     "n": "Jednorazowo: 8.12.2026"
     }
    ]
   }
@@ -608,8 +520,7 @@
      "k": "W",
      "p": "dr Marcin Janowski",
      "r": "s. 003",
-     "post": 3,
-     "dup": true
+     "post": 3
     },
     {
      "type": "cancel",
@@ -631,8 +542,7 @@
      "k": "W",
      "p": "dr hab. prof. US Jarosław Korpysa",
      "r": "s. 104",
-     "post": 5,
-     "dup": true
+     "post": 5
     },
     {
      "type": "cancel",
@@ -664,8 +574,7 @@
      "k": "W",
      "p": "dr hab. prof. US Jarosław Korpysa",
      "r": "s. 104",
-     "post": 4,
-     "dup": true
+     "post": 4
     },
     {
      "type": "extra",
@@ -702,8 +611,7 @@
      "k": "W",
      "p": "dr Marcin Janowski",
      "r": "s. 003",
-     "post": 3,
-     "dup": true
+     "post": 3
     },
     {
      "type": "cancel",
@@ -725,8 +633,7 @@
      "k": "W",
      "p": "dr hab. prof. US Jarosław Korpysa",
      "r": "s. 104",
-     "post": 5,
-     "dup": true
+     "post": 5
     },
     {
      "type": "cancel",
@@ -758,8 +665,7 @@
      "k": "W",
      "p": "dr hab. prof. US Jarosław Korpysa",
      "r": "s. 104",
-     "post": 4,
-     "dup": true
+     "post": 4
     },
     {
      "type": "extra",
@@ -776,6 +682,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-08T16:45:28.643Z"
+  "updatedAt": "2026-12-10T21:02:32.317Z"
  }
 }

@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-13T13:10:38.170Z",
- "checkedAt": "2026-12-09T22:06:19.987Z",
+ "checkedAt": "2026-12-10T20:57:28.461Z",
  "groups": {
   "PRAWO2": {
    "odd": [
@@ -2235,6 +2235,20 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-ii-ssa-i-st-ii-r-informacja-dotyczaca-lektoratu-z-jezyka-niemieckiego-dotyczy-zajec-w-dniach-15-12-2026-22-12-2026-12-01-19-01-26-01-2027/",
+    "title": "SSP II / SSA I st. II r. Informacja dotycząca lektoratu z języka niemieckiego (dotyczy zajęć w dniach 15.12/2026, 22.12.2026/ 12.01/ 19.01/ 26.01.2027)",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Szanowni Państwo, chcielibyśmy poinformować, że od 15 grudnia 2026 będzie kontynuowane zastępstwo za mgr Joannę Piaśnicką-Stopę oraz nastąpi zmiana sali w terminach 15.12/2026, 22.12.2026/ 12.01/ 19.01/ 26.01.2027 Lektorat z języka niemieckiego będzie prowadzony przez Panią dr K. Sztandarską, sala 117 budynek nr 4, WH al. Piastów 40b"
+   },
+   {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/iii-ssp-gr-5-3-8-9-zmiana-sali-w-dniu-14-12-2026-cwiczenia-z-przedmiotu-prawo-samorzadu-terytorialnego/",
+    "title": "III SSP (gr. 5, 3, 8, 9) – zmiana sali w dniu 14.12.2026 (ćwiczenia z przedmiotu Prawo samorządu terytorialnego)",
+    "ym": "2026-12",
+    "pub": "2026-12-10",
+    "text": "Informujemy, że ćwiczenia z przedmiotu Prawo samorządu terytorialnego dla grupy 5, 3, 8, 9 w dniu 14.12.2026 wyjątkowo odbędą się w sali 201 Narutowicza."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-ii-rok-odwolanie-zajec-dydaktycznych-miedzynarodowe-prawo-publiczne-dr-k-slotwinska/",
     "title": "SSP II rok – odwołanie zajęć dydaktycznych Międzynarodowe prawo publiczne (dr K.Słotwińska)",
     "ym": "2026-12",
@@ -2429,13 +2443,6 @@
     "ym": "2026-11",
     "pub": "2026-11-03",
     "text": "Informujemy, że ćwiczenia dla grupy 3 i 6 z przedmiotu Prawo administracyjne I (mgr W. Brewka) w dn. 9.11.2026 r. nie odbędą się. Termin odrobienia zajęć zostanie ustalony wkrótce."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/10/odwolany-dyzur-dr-hab-e-cala-wacinkiewicz-prof-us-w-dn-5-11-2026-r/",
-    "title": "Odwołany dyżur dr hab. E. Cała-Wacinkiewicz, prof. US w dn. 5.11.2026 r.",
-    "ym": "2026-10",
-    "pub": "2026-10-30",
-    "text": "Informujemy, że dyżur dydaktyczny dr hab. E. Cała-Wacinkiewicz, prof. US w dn. 5.11.2026 r. nie odbędzie się."
    }
   ],
   "zmiany": {
@@ -2445,9 +2452,9 @@
      "date": "2026-11-09",
      "start": "17:00",
      "pl": "Prawo administracyjne I",
-     "post": 27,
+     "post": 29,
      "posts": [
-      27
+      29
      ]
     },
     {
@@ -2455,15 +2462,15 @@
      "date": "2026-11-09",
      "start": "15:15",
      "pl": "Prawo administracyjne I",
-     "post": 27,
+     "post": 29,
      "posts": [
-      27
+      29
      ]
     },
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 26,
+     "post": 28,
      "niska": true
     },
     {
@@ -2471,9 +2478,9 @@
      "date": "2026-11-20",
      "start": "13:30",
      "pl": "Prawo karne I",
-     "post": 17,
+     "post": 19,
      "posts": [
-      17
+      19
      ]
     },
     {
@@ -2481,26 +2488,26 @@
      "date": "2026-11-20",
      "start": "15:15",
      "pl": "Prawo karne I",
-     "post": 17,
+     "post": 19,
      "posts": [
-      17
+      19
      ]
     },
     {
      "type": "note",
      "date": "2026-11-25",
-     "post": 20
+     "post": 22
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 10,
+     "post": 12,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 23,
+     "post": 25,
      "niska": true
     },
     {
@@ -2508,8 +2515,19 @@
      "date": "2026-11-26",
      "start": "10:00",
      "pl": "Prawo karne I",
-     "post": 11,
+     "post": 13,
      "posts": [
+      13
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-27",
+     "start": "10:00",
+     "pl": "Prawo administracyjne I",
+     "post": 7,
+     "posts": [
+      7,
       11
      ]
     },
@@ -2517,21 +2535,10 @@
      "type": "cancel",
      "date": "2026-11-27",
      "start": "10:00",
-     "pl": "Prawo administracyjne I",
-     "post": 5,
-     "posts": [
-      5,
-      9
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-27",
-     "start": "10:00",
      "pl": "Prawo cywilne część ogólna",
-     "post": 18,
+     "post": 20,
      "posts": [
-      18
+      20
      ]
     },
     {
@@ -2539,10 +2546,10 @@
      "date": "2026-11-27",
      "start": "11:45",
      "pl": "Prawo administracyjne I",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5,
-      9
+      7,
+      11
      ]
     },
     {
@@ -2550,9 +2557,9 @@
      "date": "2026-11-27",
      "start": "11:45",
      "pl": "Prawo cywilne część ogólna",
-     "post": 18,
+     "post": 20,
      "posts": [
-      18
+      20
      ]
     },
     {
@@ -2560,10 +2567,10 @@
      "date": "2026-11-27",
      "start": "13:30",
      "pl": "Prawo administracyjne I",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5,
-      9
+      7,
+      11
      ]
     },
     {
@@ -2571,16 +2578,16 @@
      "date": "2026-11-27",
      "start": "15:15",
      "pl": "Prawo administracyjne I",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5,
-      9
+      7,
+      11
      ]
     },
     {
      "type": "note",
      "date": "2026-12-01",
-     "post": 6,
+     "post": 8,
      "niska": true
     },
     {
@@ -2593,43 +2600,43 @@
      "k": "CW",
      "p": "mgr W. Brewka",
      "r": "s. 220",
-     "post": 12
+     "post": 14
     },
     {
      "type": "cancel",
      "date": "2026-12-01",
      "start": "16:00",
      "pl": "Prawo administracyjne I",
-     "post": 7,
+     "post": 9,
      "posts": [
-      7
+      9
      ]
     },
     {
      "type": "note",
      "date": "2026-12-02",
-     "post": 3,
+     "post": 5,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 23,
+     "post": 25,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 8
+     "post": 10
     },
     {
      "type": "cancel",
      "date": "2026-12-08",
      "start": "10:00",
      "pl": "Język angielski",
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -2642,16 +2649,16 @@
      "k": "CW",
      "p": "mgr W. Brewka",
      "r": "s. 218",
-     "post": 12
+     "post": 14
     },
     {
      "type": "cancel",
      "date": "2026-12-08",
      "start": "11:45",
      "pl": "Język angielski",
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -2659,9 +2666,9 @@
      "date": "2026-12-08",
      "start": "13:30",
      "pl": "Język angielski",
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -2669,19 +2676,30 @@
      "date": "2026-12-09",
      "start": "11:45",
      "pl": "Międzynarodowe prawo publiczne",
-     "post": 0,
+     "post": 2,
      "posts": [
-      0
+      2
      ]
     },
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 4,
+     "post": 6,
      "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-14",
+     "post": 1,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-15",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-08T16:46:28.957Z"
+  "updatedAt": "2026-12-10T21:13:13.112Z"
  }
 }
