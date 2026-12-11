@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "10.12.2026 13:35",
+ "updated": "11.12.2026 08:59",
  "changedAt": "2026-12-10T20:44:45.244Z",
- "checkedAt": "2026-12-10T23:42:09.935Z",
+ "checkedAt": "2026-12-11T21:52:26.009Z",
  "groups": {
   "C121": {
    "odd": [
@@ -803,27 +803,6 @@
     "ym": "2026-10",
     "pub": "2026-10-20",
     "text": "Dnia 21.10.2026 zostają odwołane zajęcia z mgr inż. Michałem Gracelem. Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c121-c122-c123-16/",
-    "title": "GRUPA C121, C122, C123",
-    "ym": "2026-10",
-    "pub": "2026-10-19",
-    "text": "Dnia 19.11.2026 o godz. 13:45 w Sali 002 odbędzie się odrabianie zajęć z dr Joanną Furmańską."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/77637/",
-    "title": "GRUPA C123",
-    "ym": "2026-10",
-    "pub": "2026-10-19",
-    "text": "Dnia 28.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 28.10.2026 godz. 15:30 s. SIL 314"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c122-26/",
-    "title": "GRUPA C122",
-    "ym": "2026-10",
-    "pub": "2026-10-19",
-    "text": "Dnia 28.10.2026 zostaje odwołane zajęcia z prof. Katarzyną Gadomską- Lila. Termin odrobienia zajęć: 28.10.2026 godz. 13:45 s. SIL 314"
    }
   ],
   "zmiany": {
@@ -875,18 +854,6 @@
      "posts": [
       2
      ]
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-19",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Podstawy psychologii",
-     "k": "W",
-     "p": "dr Joanna Furmańska",
-     "r": "s. 002",
-     "post": 5
     }
    ],
    "C122": [
@@ -901,35 +868,6 @@
       0,
       4
      ]
-    },
-    {
-     "type": "note",
-     "date": "2026-10-28",
-     "post": 7
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-28",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Kultura organizacyjna",
-     "k": "K",
-     "p": "dr hab. prof. US Katarzyna Gadomska-Lila",
-     "r": "s. SIL 314",
-     "post": 7
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-19",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Podstawy psychologii",
-     "k": "W",
-     "p": "dr Joanna Furmańska",
-     "r": "s. 002",
-     "post": 5
     },
     {
      "type": "extra",
@@ -960,35 +898,6 @@
      ]
     },
     {
-     "type": "note",
-     "date": "2026-10-28",
-     "post": 6
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-28",
-     "start": "15:30",
-     "end": "17:00",
-     "pl": "Kultura organizacyjna",
-     "k": "K",
-     "p": "dr hab. prof. US Katarzyna Gadomska-Lila",
-     "r": "s. SIL 314",
-     "post": 6
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-19",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Podstawy psychologii",
-     "k": "W",
-     "p": "dr Joanna Furmańska",
-     "r": "s. 002",
-     "post": 5
-    },
-    {
      "type": "extra",
      "kind": "makeup",
      "date": "2026-12-17",
@@ -1004,6 +913,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:00:56.535Z"
+  "updatedAt": "2026-12-11T22:06:45.569Z"
  }
 }

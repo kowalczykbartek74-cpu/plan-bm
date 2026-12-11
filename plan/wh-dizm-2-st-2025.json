@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/DiZM-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-15-X-2026.xlsx",
- "wersja": "2026-10-15",
- "sha256": "5cdab0cde059df50d2d9b6c6fc4831b7e1025fb6807c75689795265e92008107",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/DiZM-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-11-XII-2026.xlsx",
+ "wersja": "2026-12-11",
+ "sha256": "f59c3678aaa6850df05d35b5010c77f2b8b3e2a93bafd416dafb112e4b3d58b4",
  "kierunek": "Dziennikarstwo i zarządzanie mediami",
  "kierunekEn": "Journalism and Media Management",
  "id": "wh-dizm-2-st-2025",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-10T23:50:17.539Z",
+ "changedAt": "2026-12-11T22:03:04.637Z",
+ "checkedAt": "2026-12-11T22:03:04.637Z",
  "groups": {
   "DIZM2": {
    "odd": [
@@ -60,10 +60,10 @@
       "10:00",
       "11:30"
      ],
-     "pl": "Medialne formy ekspresji Cukrowa",
+     "pl": "Medialne formy ekspresji Kampus Piastów",
      "k": "K",
      "p": "dr Maria Kabata",
-     "r": "s. 047",
+     "r": "s. 1, bud. 6",
      "pg": "gr:1",
      "dates": [
       "2026-12-16",
@@ -96,6 +96,17 @@
       "2026-11-25",
       "2026-12-02"
      ]
+    },
+    {
+     "d": 2,
+     "time": [
+      "11:45",
+      "13:15"
+     ],
+     "pl": "Nadzór właścicielski w Kampus Piastów",
+     "k": "W",
+     "p": "dr hab. Agnieszka Preś-Perepeczo, prof. US",
+     "r": "s. 101, bud. 6"
     },
     {
      "d": 2,
@@ -185,17 +196,6 @@
       "2026-12-03",
       "2026-12-10"
      ]
-    },
-    {
-     "d": 3,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Nadzór właścicielski w",
-     "k": "W",
-     "p": "dr hab. Agnieszka Preś-Perepeczo, prof. US",
-     "r": "s. 117"
     },
     {
      "d": 3,
@@ -262,10 +262,10 @@
       "10:00",
       "11:30"
      ],
-     "pl": "Medialne formy ekspresji Cukrowa",
+     "pl": "Medialne formy ekspresji Kampus Piastów",
      "k": "K",
      "p": "dr Maria Kabata",
-     "r": "s. 047",
+     "r": "s. 1, bud. 6",
      "pg": "gr:1",
      "dates": [
       "2026-12-16",
@@ -298,6 +298,17 @@
       "2026-11-25",
       "2026-12-02"
      ]
+    },
+    {
+     "d": 2,
+     "time": [
+      "11:45",
+      "13:15"
+     ],
+     "pl": "Nadzór właścicielski w Kampus Piastów",
+     "k": "W",
+     "p": "dr hab. Agnieszka Preś-Perepeczo, prof. US",
+     "r": "s. 101, bud. 6"
     },
     {
      "d": 2,
@@ -387,17 +398,6 @@
       "2026-12-03",
       "2026-12-10"
      ]
-    },
-    {
-     "d": 3,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Nadzór właścicielski w",
-     "k": "W",
-     "p": "dr hab. Agnieszka Preś-Perepeczo, prof. US",
-     "r": "s. 117"
     },
     {
      "d": 3,
@@ -575,17 +575,12 @@
   "zmiany": {
    "DIZM2": [
     {
-     "type": "cancel",
+     "type": "note",
      "date": "2026-10-15",
-     "start": "13:30",
-     "pl": "Nadzór właścicielski w",
-     "post": 0,
-     "posts": [
-      0
-     ]
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:29:59.410Z"
+  "updatedAt": "2026-12-11T22:15:27.148Z"
  }
 }

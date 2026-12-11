@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-10T23:51:25.068Z",
+ "checkedAt": "2026-12-11T22:04:10.658Z",
  "groups": {
   "PSM2": {
    "odd": [
@@ -543,6 +543,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/konsultacje-prof-dr-hab-a-bien-kacala-przelozenie-konsultacji-z-dn-10-12-2026/",
+    "title": "Konsultacje prof. dr hab. A. Bień-Kacała (przełożenie konsultacji z dn. 10.12.2026)",
+    "ym": "2026-12",
+    "pub": "2026-12-11",
+    "text": "Informujemy, że konsultacje Pani Profesor A. Bień-Kacała, które nie odbyły się w dniu 10.12.2026, odbędą się dnia 29.01.2027 w godzinach 15.00 – 16.30"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-dydaktyczne-prof-a-bien-kacala-w-dniu-10-12-2026/",
     "title": "Odwołane konsultacje dydaktyczne prof. A. Bień-Kacała w dniu 10.12.2026",
     "ym": "2026-12",
@@ -641,9 +648,9 @@
      "date": "2026-11-18",
      "start": "10:00",
      "pl": "Cyberbezpieczeństwo w sektorze ochrony i bezpieczeństwa państwa - PDW",
-     "post": 10,
+     "post": 11,
      "posts": [
-      10
+      11
      ]
     },
     {
@@ -656,13 +663,7 @@
      "k": "K",
      "p": "dr D. Skoczylas",
      "r": "s. 218",
-     "post": 10
-    },
-    {
-     "type": "note",
-     "date": "2026-11-26",
-     "post": 7,
-     "niska": true
+     "post": 11
     },
     {
      "type": "note",
@@ -678,6 +679,12 @@
     },
     {
      "type": "note",
+     "date": "2026-11-26",
+     "post": 10,
+     "niska": true
+    },
+    {
+     "type": "note",
      "date": "2026-12-10",
      "post": 0,
      "niska": true
@@ -685,23 +692,29 @@
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 3,
+     "post": 1,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 11,
+     "post": 4,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-10",
+     "post": 12,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-07",
-     "post": 5,
+     "post": 6,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:13:13.170Z"
+  "updatedAt": "2026-12-11T22:19:12.610Z"
  }
 }

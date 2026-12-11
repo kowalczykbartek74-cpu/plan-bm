@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:54:22.756Z",
- "checkedAt": "2026-12-10T23:51:25.068Z",
+ "checkedAt": "2026-12-11T22:04:10.658Z",
  "groups": {
   "IEBL2": {
    "odd": [
@@ -631,6 +631,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/konsultacje-prof-dr-hab-a-bien-kacala-przelozenie-konsultacji-z-dn-10-12-2026/",
+    "title": "Konsultacje prof. dr hab. A. Bień-Kacała (przełożenie konsultacji z dn. 10.12.2026)",
+    "ym": "2026-12",
+    "pub": "2026-12-11",
+    "text": "Informujemy, że konsultacje Pani Profesor A. Bień-Kacała, które nie odbyły się w dniu 10.12.2026, odbędą się dnia 29.01.2027 w godzinach 15.00 – 16.30"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolane-konsultacje-dydaktyczne-prof-a-bien-kacala-w-dniu-10-12-2026/",
     "title": "Odwołane konsultacje dydaktyczne prof. A. Bień-Kacała w dniu 10.12.2026",
     "ym": "2026-12",
@@ -706,13 +713,6 @@
     "ym": "2026-11",
     "pub": "2026-11-04",
     "text": "Environmental Law and Business class (dr A. Ogonowska) on November 4, 2026, will not take place."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/iebl-2nd-year-changed-class-schedule-spanish-language/",
-    "title": "IEBL – 2nd year – changed class schedule (Spanish language)",
-    "ym": "2026-11",
-    "pub": "2026-11-03",
-    "text": "There has been a change in the class schedule – the updated schedule is on the website Rozkłady zajęć – Wydział Prawa i Administracji Uniwersytetu Szczecińskiego"
    }
   ],
   "zmiany": {
@@ -722,39 +722,6 @@
      "date": "2026-10-09",
      "start": "17:00",
      "pl": "International Trade Dispute Resolution",
-     "post": 3,
-     "posts": [
-      3
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-04",
-     "start": "17:00",
-     "pl": "Environmental Law and Business",
-     "post": 8,
-     "posts": [
-      8,
-      10
-     ]
-    },
-    {
-     "type": "note",
-     "date": "2026-11-18",
-     "post": 6,
-     "niska": true
-    },
-    {
-     "type": "note",
-     "date": "2026-11-18",
-     "post": 9,
-     "niska": true
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-18",
-     "start": "18:45",
-     "pl": "Business English",
      "post": 4,
      "posts": [
       4
@@ -762,39 +729,72 @@
     },
     {
      "type": "cancel",
+     "date": "2026-11-04",
+     "start": "17:00",
+     "pl": "Environmental Law and Business",
+     "post": 9,
+     "posts": [
+      9,
+      11
+     ]
+    },
+    {
+     "type": "note",
+     "date": "2026-11-18",
+     "post": 7,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-11-18",
+     "post": 10,
+     "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-11-18",
+     "start": "18:45",
+     "pl": "Business English",
+     "post": 5,
+     "posts": [
+      5
+     ]
+    },
+    {
+     "type": "cancel",
      "date": "2026-11-26",
      "start": "13:45",
      "pl": "German language",
-     "post": 7,
+     "post": 8,
      "posts": [
-      7
+      8
      ]
     },
     {
      "type": "note",
      "date": "2026-12-02",
-     "post": 2
+     "post": 3
     },
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 5,
+     "post": 6,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-07",
-     "post": 5,
+     "post": 6,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-20",
-     "post": 9,
+     "post": 10,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:13:13.018Z"
+  "updatedAt": "2026-12-11T22:19:12.414Z"
  }
 }

@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
  "wersja": "63 plików zjazdów (21 dni)",
- "sha256": "c9634ddadabd588f983e6637b1fea5ad0770fe05f4e4e4a1f88c84467dddcace",
+ "sha256": "4e4183a67248c927503cd044940010eaed17c08de4ae4708da45f92c36b86a0c",
  "kierunek": "Pedagogika przedszkolna i wczesnoszkolna",
  "kierunekEn": "Preschool and Early School Education",
  "id": "wns-ppiw-0-nst-2023",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-10T20:56:35.485Z",
- "checkedAt": "2026-12-10T23:50:18.235Z",
+ "changedAt": "2026-12-11T22:03:05.334Z",
+ "checkedAt": "2026-12-11T22:03:05.334Z",
  "groups": {
   "PPIW4": {
    "odd": [
@@ -95,7 +95,7 @@
       "17:00",
       "20:15"
      ],
-     "p": "dr hab.J. Orzelska, prof. US, dr hab. J. Król prof. US, dr hab. J. Nowotniak prof. US",
+     "p": "dr hab.J. Orzelska, prof. US, dr hab. J. Nowotniak prof. US",
      "r": "s. 50 ul. Ogińskiego 16-17",
      "dates": [
       "2026-12-11"
@@ -187,6 +187,20 @@
     },
     {
      "d": 5,
+     "pl": "Metodyka edukacji społeczno-przyrodniczej",
+     "k": "W",
+     "time": [
+      "10:00",
+      "11:30"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-30"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Metodyka wychowania fizycznego",
      "k": "W",
      "time": [
@@ -252,7 +266,6 @@
       "13:15"
      ],
      "p": "dr hab. L. Dziaczkowska, prof. US",
-     "r": "s. 44",
      "dates": [
       "2027-01-30"
      ]
@@ -351,7 +364,7 @@
      "k": "W",
      "time": [
       "15:15",
-      "20:15"
+      "18:30"
      ],
      "p": "dr J. Karapuda",
      "r": "s. 58 ul. Ogińskiego 16-17",
@@ -733,7 +746,7 @@
       "17:00",
       "20:15"
      ],
-     "p": "dr hab.J. Orzelska, prof. US, dr hab. J. Król prof. US, dr hab. J. Nowotniak prof. US",
+     "p": "dr hab.J. Orzelska, prof. US, dr hab. J. Nowotniak prof. US",
      "r": "s. 50 ul. Ogińskiego 16-17",
      "dates": [
       "2026-12-11"
@@ -825,6 +838,20 @@
     },
     {
      "d": 5,
+     "pl": "Metodyka edukacji społeczno-przyrodniczej",
+     "k": "W",
+     "time": [
+      "10:00",
+      "11:30"
+     ],
+     "p": "dr J. Karapuda",
+     "r": "s. 58 ul. Ogińskiego 16-17",
+     "dates": [
+      "2027-01-30"
+     ]
+    },
+    {
+     "d": 5,
      "pl": "Metodyka wychowania fizycznego",
      "k": "W",
      "time": [
@@ -890,7 +917,6 @@
       "13:15"
      ],
      "p": "dr hab. L. Dziaczkowska, prof. US",
-     "r": "s. 44",
      "dates": [
       "2027-01-30"
      ]
@@ -989,7 +1015,7 @@
      "k": "W",
      "time": [
       "15:15",
-      "20:15"
+      "18:30"
      ],
      "p": "dr J. Karapuda",
      "r": "s. 58 ul. Ogińskiego 16-17",

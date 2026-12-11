@@ -8,9 +8,9 @@
  "rok": 3,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "10.12.2026 13:35",
- "changedAt": "2026-11-08T20:22:57.701Z",
- "checkedAt": "2026-12-10T23:42:09.937Z",
+ "updated": "11.12.2026 08:59",
+ "changedAt": "2026-12-11T21:53:00.141Z",
+ "checkedAt": "2026-12-11T21:53:00.141Z",
  "groups": {
   "C331": {
    "odd": [
@@ -105,7 +105,7 @@
      "s": 2,
      "pl": "Szkolenie z obrony cywilnej",
      "k": "X",
-     "r": "Aula WNS ul. Krakowska 71-79, Szczecin",
+     "r": "Aula WNS ul. Krakowska 71-79, Szczecin Odrabianie zajęć z języka angielskiego 07.01.2027 sala 5 - ACKJ mgra Magdalena Troczyńska",
      "dates": [
       "2026-12-17"
      ],
@@ -730,6 +730,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c331-20/",
+    "title": "GRUPA C331",
+    "ym": "2026-12",
+    "pub": "2026-12-11",
+    "text": "Odrabianie zajęć z języka angielskiego z mgr Magdaleną Troczyńską odbędzie się w następującym terminie: Grupa z godz. 10:00 (piątek) – odrobienie zajęć w czwartek 07.01.2026, godz. 12:00 ACKJ, s. 5"
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c321-c332-c361/",
     "title": "GRUPA C331, C332, C361",
     "ym": "2026-11",
@@ -747,24 +754,35 @@
   "zmiany": {
    "C331": [
     {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-01-07",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "s. 5",
+     "post": 0
+    },
+    {
      "type": "cancel",
      "date": "2026-10-28",
      "start": "10:00",
      "pl": "Systemy informatyczne w transporcie ładunków",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
      "type": "note",
      "date": "2026-11-27",
-     "post": 0
+     "post": 1
     },
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -776,7 +794,7 @@
      "k": "LAB",
      "p": "dr Sylwia Kowalska",
      "r": "s. 124/125 SIL",
-     "post": 1,
+     "post": 2,
      "dup": true
     }
    ],
@@ -784,15 +802,15 @@
     {
      "type": "note",
      "date": "2026-11-27",
-     "post": 0
+     "post": 1
     },
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 0
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-11-24T15:56:34.724Z"
+  "updatedAt": "2026-12-11T22:07:14.109Z"
  }
 }

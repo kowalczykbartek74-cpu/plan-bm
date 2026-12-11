@@ -1,6 +1,6 @@
 {
  "source": "https://planyzajec-kfz.usz.edu.pl/index.html",
- "wersja": "o1.html 2026-12-08 13:51:52",
+ "wersja": "o1.html 2026-12-11 14:54:15",
  "kierunek": "Zdrowie publiczne",
  "kierunekEn": "Public Health",
  "id": "wkfiz-zp-2-nst-2026",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-04T06:02:29.893Z",
- "checkedAt": "2026-12-10T23:50:10.075Z",
+ "changedAt": "2026-12-11T22:02:57.137Z",
+ "checkedAt": "2026-12-11T22:02:57.137Z",
  "groups": {
   "ZP1": {
    "odd": [
@@ -346,6 +346,20 @@
      "d": 5,
      "time": [
       "13:30",
+      "16:45"
+     ],
+     "pl": "Bioetyka",
+     "k": "K",
+     "p": "dr Lucyna Kirczuk",
+     "r": "s. 26",
+     "dates": [
+      "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "13:30",
       "15:00"
      ],
      "pl": "Ekonomia zdrowia i opieki zdrowotnej",
@@ -439,20 +453,6 @@
      "r": "salka 13, hala WKFiZ",
      "dates": [
       "2027-01-16"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "15:15",
-      "18:30"
-     ],
-     "pl": "Bioetyka",
-     "k": "K",
-     "p": "dr Lucyna Kirczuk",
-     "r": "s. 26",
-     "dates": [
-      "2026-12-12"
      ]
     },
     {
@@ -1071,6 +1071,20 @@
      "d": 5,
      "time": [
       "13:30",
+      "16:45"
+     ],
+     "pl": "Bioetyka",
+     "k": "K",
+     "p": "dr Lucyna Kirczuk",
+     "r": "s. 26",
+     "dates": [
+      "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "13:30",
       "15:00"
      ],
      "pl": "Ekonomia zdrowia i opieki zdrowotnej",
@@ -1164,20 +1178,6 @@
      "r": "salka 13, hala WKFiZ",
      "dates": [
       "2027-01-16"
-     ]
-    },
-    {
-     "d": 5,
-     "time": [
-      "15:15",
-      "18:30"
-     ],
-     "pl": "Bioetyka",
-     "k": "K",
-     "p": "dr Lucyna Kirczuk",
-     "r": "s. 26",
-     "dates": [
-      "2026-12-12"
      ]
     },
     {

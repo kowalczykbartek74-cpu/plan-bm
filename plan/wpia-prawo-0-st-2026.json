@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-10T23:51:25.068Z",
+ "checkedAt": "2026-12-11T22:04:10.658Z",
  "groups": {
   "PRAWO1": {
    "odd": [
@@ -3747,6 +3747,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/konsultacje-prof-dr-hab-a-bien-kacala-przelozenie-konsultacji-z-dn-10-12-2026/",
+    "title": "Konsultacje prof. dr hab. A. Bień-Kacała (przełożenie konsultacji z dn. 10.12.2026)",
+    "ym": "2026-12",
+    "pub": "2026-12-11",
+    "text": "Informujemy, że konsultacje Pani Profesor A. Bień-Kacała, które nie odbyły się w dniu 10.12.2026, odbędą się dnia 29.01.2027 w godzinach 15.00 – 16.30"
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/iii-ssp-gr-5-3-8-9-zmiana-sali-w-dniu-14-12-2026-cwiczenia-z-przedmiotu-prawo-samorzadu-terytorialnego/",
     "title": "III SSP (gr. 5, 3, 8, 9) – zmiana sali w dniu 14.12.2026 (ćwiczenia z przedmiotu Prawo samorządu terytorialnego)",
     "ym": "2026-12",
@@ -3852,9 +3859,9 @@
      "date": "2026-10-14",
      "start": "15:15",
      "pl": "Wstęp do prawoznawstwa",
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
@@ -3862,9 +3869,9 @@
      "date": "2026-11-05",
      "start": "10:00",
      "pl": "Wstęp do prawoznawstwa",
-     "post": 13,
+     "post": 14,
      "posts": [
-      13
+      14
      ]
     },
     {
@@ -3877,16 +3884,16 @@
      "k": "X",
      "p": "dr B. Kanarek, prof. US",
      "r": "s. 121",
-     "post": 9
+     "post": 10
     },
     {
      "type": "cancel",
      "date": "2026-11-16",
      "start": "08:15",
      "pl": "Organizacja czasu i efektywna nauka",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
@@ -3899,7 +3906,7 @@
      "k": "CW",
      "p": "mgr B. Boryca",
      "r": "s. 118 al",
-     "post": 10
+     "post": 11
     },
     {
      "type": "extra",
@@ -3911,7 +3918,7 @@
      "k": "CW",
      "p": "mgr B. Boryca",
      "r": "s. 118 al",
-     "post": 10
+     "post": 11
     },
     {
      "type": "extra",
@@ -3923,7 +3930,7 @@
      "k": "CW",
      "p": "mgr B. Boryca",
      "r": "s. 118 al",
-     "post": 10
+     "post": 11
     },
     {
      "type": "cancel",
@@ -3931,9 +3938,9 @@
      "start": "08:15",
      "pl": "Legal Tech start",
      "moved": true,
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -3942,9 +3949,9 @@
      "start": "11:00",
      "pl": "Legal Tech start",
      "moved": true,
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -3957,7 +3964,7 @@
      "k": "CW",
      "p": "mgr J. Cieślicki",
      "r": "s. 7-9 al",
-     "post": 5
+     "post": 6
     },
     {
      "type": "cancel",
@@ -3965,31 +3972,31 @@
      "start": "13:45",
      "pl": "Legal Tech start",
      "moved": true,
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 7,
+     "post": 8,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 7,
+     "post": 8,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-14",
-     "post": 0,
+     "post": 1,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:13:13.133Z"
+  "updatedAt": "2026-12-11T22:19:12.563Z"
  }
 }

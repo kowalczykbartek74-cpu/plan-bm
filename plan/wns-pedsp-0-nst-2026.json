@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
- "wersja": "63 plików zjazdów (20 dni)",
- "sha256": "c9634ddadabd588f983e6637b1fea5ad0770fe05f4e4e4a1f88c84467dddcace",
+ "wersja": "63 plików zjazdów (21 dni)",
+ "sha256": "4e4183a67248c927503cd044940010eaed17c08de4ae4708da45f92c36b86a0c",
  "kierunek": "Pedagogika specjalna",
  "kierunekEn": "Special Education",
  "id": "wns-pedsp-0-nst-2026",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-10T20:56:35.485Z",
- "checkedAt": "2026-12-10T23:50:18.235Z",
+ "changedAt": "2026-12-11T22:03:05.334Z",
+ "checkedAt": "2026-12-11T22:03:05.334Z",
  "groups": {
   "PEDSP1": {
    "odd": [
@@ -202,6 +202,19 @@
      "r": "s. 117 ul. Krakowska 71-79",
      "dates": [
       "2026-10-10"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "KOLOKWIUM Miedzynarodowe i krajowe regulacje dotyczące praw człowieka i dziecka",
+     "k": "W",
+     "time": [
+      "10:00",
+      "11:30"
+     ],
+     "p": "dr M. Wąsik",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {
@@ -865,6 +878,19 @@
      "r": "s. 117 ul. Krakowska 71-79",
      "dates": [
       "2026-10-10"
+     ]
+    },
+    {
+     "d": 5,
+     "pl": "KOLOKWIUM Miedzynarodowe i krajowe regulacje dotyczące praw człowieka i dziecka",
+     "k": "W",
+     "time": [
+      "10:00",
+      "11:30"
+     ],
+     "p": "dr M. Wąsik",
+     "dates": [
+      "2027-01-23"
      ]
     },
     {

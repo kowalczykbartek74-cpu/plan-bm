@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-b04f3463a3aa",
+ "wersja": "planynst-0847dc4fb2f3",
  "kierunek": "Data Science",
  "kierunekEn": "Data Science",
  "id": "wefiz-ds-2-nst-2025",
@@ -12,7 +12,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-12-10T22:14:29.369Z",
- "checkedAt": "2026-12-10T23:46:16.268Z",
+ "checkedAt": "2026-12-11T21:59:03.948Z",
  "groups": {
   "F40": {
    "odd": [
@@ -2354,6 +2354,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-a10-oraz-b10-terminy-odrabiania-zajec-z-dr-izabela-szamrej-baran/",
+    "title": "Grupa A10 oraz B10 – terminy odrabiania zajęć z dr Izabelą Szamrej-Baran",
+    "ym": "2026-12",
+    "pub": "2026-12-11",
+    "text": "Informujemy, że zajęcia z dr Izabelą Szamrej-Baran odwołane w dniach 5–6.12.2026 r. zostaną odrobione w następujących terminach: Grupa A10 – „Polityka społeczna” (wykład) – 9.01.2027 r. (sobota), godz. 16:20-18:50, s. S07. Grupa A10 – „Polityka społeczna” (ćwiczenia) – 23.01.2027 r. (sobota), godz. 15:30-18:50, s. S017. Grupa B10 – „Ekonomia zrównoważonego rozwoju” (ćwiczenia) – 9.01.2027 r. (sobota), godz. 8:15–9:50, s. S017. Wprowadzone zmiany są już widoczne w harmonogramie zajęć. Prosimy o zapoznanie się z aktualnym harmonogramem."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-a10-oraz-b10-odwolanie-zajec-z-dr-i-szamrej-baran-w-dniach-5-6-12-2026-r/",
     "title": "Grupa A10 oraz B10 – odwołanie zajęć z dr I. Szamrej-Baran w dniach 5-6.12.2026 r.",
     "ym": "2026-12",
@@ -2387,11 +2394,11 @@
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 1,
+     "post": 2,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-04T14:49:56.412Z"
+  "updatedAt": "2026-12-11T22:09:30.641Z"
  }
 }

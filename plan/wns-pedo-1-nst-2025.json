@@ -1,7 +1,7 @@
 {
  "source": "https://nsp.usz.edu.pl/studenci/plany-zajec-studia-niestacjonarne/",
  "wersja": "63 plików zjazdów (24 dni)",
- "sha256": "c9634ddadabd588f983e6637b1fea5ad0770fe05f4e4e4a1f88c84467dddcace",
+ "sha256": "4e4183a67248c927503cd044940010eaed17c08de4ae4708da45f92c36b86a0c",
  "kierunek": "Pedagogika",
  "kierunekEn": "Pedagogy",
  "id": "wns-pedo-1-nst-2025",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-10T20:56:35.485Z",
- "checkedAt": "2026-12-10T23:50:18.235Z",
+ "changedAt": "2026-12-11T22:03:05.334Z",
+ "checkedAt": "2026-12-11T22:03:05.334Z",
  "groups": {
   "PEDO2": {
    "odd": [
@@ -277,7 +277,7 @@
       "16:00"
      ],
      "p": "dr B. Kozińska",
-     "r": "s. 40 ul. Ogińskiego 16-17",
+     "r": "s. 52 ul. Ogińskiego 16-17",
      "dates": [
       "2026-12-12"
      ]
@@ -537,20 +537,6 @@
     },
     {
      "d": 6,
-     "pl": "Seminarium dyplomowe",
-     "k": "S",
-     "time": [
-      "10:45",
-      "13:15"
-     ],
-     "p": "dr hab. M. Chutorański prof.",
-     "r": "s. 49 ul. Ogińskiego 16-17",
-     "dates": [
-      "2026-12-13"
-     ]
-    },
-    {
-     "d": 6,
      "pl": "Technologia informacyjna",
      "k": "CW",
      "time": [
@@ -561,6 +547,20 @@
      "r": "s. 210",
      "dates": [
       "2026-11-08"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "11:45",
+      "14:15"
+     ],
+     "p": "dr hab. M. Chutorański prof.",
+     "r": "s. 49 ul. Ogińskiego 16-17",
+     "dates": [
+      "2026-12-13"
      ]
     },
     {
@@ -937,7 +937,7 @@
       "16:00"
      ],
      "p": "dr B. Kozińska",
-     "r": "s. 40 ul. Ogińskiego 16-17",
+     "r": "s. 52 ul. Ogińskiego 16-17",
      "dates": [
       "2026-12-12"
      ]
@@ -1197,20 +1197,6 @@
     },
     {
      "d": 6,
-     "pl": "Seminarium dyplomowe",
-     "k": "S",
-     "time": [
-      "10:45",
-      "13:15"
-     ],
-     "p": "dr hab. M. Chutorański prof.",
-     "r": "s. 49 ul. Ogińskiego 16-17",
-     "dates": [
-      "2026-12-13"
-     ]
-    },
-    {
-     "d": 6,
      "pl": "Technologia informacyjna",
      "k": "CW",
      "time": [
@@ -1221,6 +1207,20 @@
      "r": "s. 210",
      "dates": [
       "2026-11-08"
+     ]
+    },
+    {
+     "d": 6,
+     "pl": "Seminarium dyplomowe",
+     "k": "S",
+     "time": [
+      "11:45",
+      "14:15"
+     ],
+     "p": "dr hab. M. Chutorański prof.",
+     "r": "s. 49 ul. Ogińskiego 16-17",
+     "dates": [
+      "2026-12-13"
      ]
     },
     {
