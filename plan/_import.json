@@ -1,6 +1,6 @@
 {
  "opis": "Stan importu planów (update-plan.mjs --wszystkie). status: ok / bez zmian / czeka na zatwierdzenie / błąd (szczegoly: nowy, zmiana, bez zmian uczelni…). wydzial, zrodlo (adres strony/pliku), wersja (Aktualizacja planu albo data z nazwy pliku). Błąd = w plan/<id>.json zostaje poprzednia wersja.",
- "at": "2026-12-13T19:58:01.957Z",
+ "at": "2026-12-13T21:13:44.482Z",
  "roczniki": [
   {
    "id": "wefiz-af-2-st-2025",
@@ -5045,16 +5045,6 @@
  "log": [
   {
    "at": "2026-11-28T14:17:14.295Z",
-   "id": "wefiz-iie-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-11-28T14:17:14.295Z",
-   "id": "wefiz-iie-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-11-28T14:17:14.295Z",
    "id": "wefiz-iie-1-st-2026",
    "blad": "brak odpowiedzi uczelni: plan"
   },
@@ -6040,6 +6030,16 @@
   },
   {
    "at": "2026-12-13T19:58:01.957Z",
+   "id": "wns-pedsp-0-st-2024",
+   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
+  },
+  {
+   "at": "2026-12-13T21:13:44.482Z",
+   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
+   "blad": "brak kierunku undefined w config/kierunki-us.json"
+  },
+  {
+   "at": "2026-12-13T21:13:44.482Z",
    "id": "wns-pedsp-0-st-2024",
    "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
   }
