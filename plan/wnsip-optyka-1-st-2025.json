@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:37:44.669Z",
- "checkedAt": "2026-12-13T21:13:08.487Z",
+ "checkedAt": "2026-12-14T22:25:55.569Z",
  "groups": {
   "OPTYKA2": {
    "odd": [
@@ -613,6 +613,20 @@
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/optyka-okularowa-i-st-2-rok-odwolanie-zajec-z-dn-22-12-z-mgr-k-manka/",
+    "title": "Optyka okularowa I st. 2 rok-odwołanie zajęć w dn. 22.12. z mgr K. Mańka",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "Konwersatoria z anatomii i fizjologii oka w dniu 22.12.2026 r. nie odbędą się. Zajęcia zostaną odrobione w dniu 22.01.2027 (godz.16:15, sala 35)."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/optyka-okularowa-i-st-2-rok-odwolanie-zajec-z-dn-15-12-z-mgr-k-manka/",
+    "title": "Optyka okularowa I st. 2 rok-odwołanie zajęć w dn. 15.12. z mgr K. Mańka",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "Konwersatoria z anatomii i fizjologii oka w dniu 15.12. nie odbędą. się. Zajęcia zostają przełożone na dzień 08.01.2027r. ( godz. 16:15, sala 35)."
+   },
+   {
     "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/10/optyka-okularowa-i-st-2-rok-odwolane-zajecia-z-dr-marcinem-sleczka/",
     "title": "Optyka okularowa I st. 2 rok – odwołane zajęcia z dr. Marcinem Ślęczką",
     "ym": "2026-10",
@@ -641,9 +655,9 @@
      "date": "2026-10-20",
      "start": "16:15",
      "pl": "Anatomia i fizjologia oka",
-     "post": 2,
+     "post": 4,
      "posts": [
-      2
+      4
      ]
     },
     {
@@ -651,9 +665,9 @@
      "date": "2026-10-26",
      "start": "09:40",
      "pl": "Biochemia i patobiochemia narządu wzroku",
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -666,16 +680,16 @@
      "k": "K",
      "p": "mgr K. Mańka",
      "r": "s. 35",
-     "post": 2
+     "post": 4
     },
     {
      "type": "cancel",
      "date": "2026-11-09",
      "start": "09:40",
      "pl": "Biochemia i patobiochemia narządu wzroku",
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -688,7 +702,7 @@
      "k": "LAB",
      "p": "dr M. Ślęczka",
      "r": "s. 301",
-     "post": 0
+     "post": 2
     },
     {
      "type": "extra",
@@ -700,10 +714,54 @@
      "k": "LAB",
      "p": "dr M. Ślęczka",
      "r": "s. 301",
+     "post": 2
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-15",
+     "start": "16:15",
+     "pl": "Anatomia i fizjologia oka",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
+     "start": "16:15",
+     "pl": "Anatomia i fizjologia oka",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-08",
+     "start": "16:15",
+     "end": "17:45",
+     "pl": "Anatomia i fizjologia oka",
+     "k": "K",
+     "p": "mgr K. Mańka",
+     "r": "s. 35",
+     "post": 1
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-22",
+     "start": "16:15",
+     "end": "17:45",
+     "pl": "Anatomia i fizjologia oka",
+     "k": "K",
+     "p": "mgr K. Mańka",
+     "r": "s. 35",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-18T14:08:21.340Z"
+  "updatedAt": "2026-12-14T22:41:37.939Z"
  }
 }

@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/FG-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-30-XI-2026.xlsx",
- "wersja": "2026-11-30",
- "sha256": "890a7c59f96dcae4a6a88905f6c31a591e05cde7d06f29b8efa316f5ac3263b3",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/FG-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-14-XII-2026.xlsx",
+ "wersja": "2026-12-14",
+ "sha256": "7bfac4cf0eeb0cb48fecc800c08ad844e38131176be07f21763e7778e53d7936",
  "kierunek": "Filologia germańska",
  "kierunekEn": "German Philology",
  "id": "wh-fg-2-st-2025",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-30T16:56:08.984Z",
- "checkedAt": "2026-12-13T21:12:25.351Z",
+ "changedAt": "2026-12-14T22:24:40.309Z",
+ "checkedAt": "2026-12-14T22:24:40.309Z",
  "groups": {
   "FG2": {
    "odd": [
@@ -43,17 +43,6 @@
     {
      "d": 0,
      "time": [
-      "11:45",
-      "13:15"
-     ],
-     "pl": "Warsztaty badawcze do wyboru: językoznawstwo (Emotionen in der Sprache ;Emocje w języku) dr hab.",
-     "k": "LAB",
-     "p": "prof. US Jolanta Mazurkiewicz-Sokołowska",
-     "r": "s.220, bud. 6 WKFiZ"
-    },
-    {
-     "d": 0,
-     "time": [
       "13:30",
       "15:00"
      ],
@@ -72,6 +61,17 @@
       "2026-11-23",
       "2026-11-30"
      ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "10:00",
+      "11:30"
+     ],
+     "pl": "Warsztaty badawcze do wyboru: językoznawstwo (Emotionen in der Sprache ;Emocje w języku) dr hab.",
+     "k": "LAB",
+     "p": "prof. US Jolanta Mazurkiewicz-Sokołowska",
+     "r": "s.120, bud. 6 WKFiZ"
     },
     {
      "d": 1,
@@ -331,17 +331,6 @@
     {
      "d": 0,
      "time": [
-      "11:45",
-      "13:15"
-     ],
-     "pl": "Warsztaty badawcze do wyboru: językoznawstwo (Emotionen in der Sprache ;Emocje w języku) dr hab.",
-     "k": "LAB",
-     "p": "prof. US Jolanta Mazurkiewicz-Sokołowska",
-     "r": "s.220, bud. 6 WKFiZ"
-    },
-    {
-     "d": 0,
-     "time": [
       "13:30",
       "15:00"
      ],
@@ -360,6 +349,17 @@
       "2026-11-23",
       "2026-11-30"
      ]
+    },
+    {
+     "d": 1,
+     "time": [
+      "10:00",
+      "11:30"
+     ],
+     "pl": "Warsztaty badawcze do wyboru: językoznawstwo (Emotionen in der Sprache ;Emocje w języku) dr hab.",
+     "k": "LAB",
+     "p": "prof. US Jolanta Mazurkiewicz-Sokołowska",
+     "r": "s.120, bud. 6 WKFiZ"
     },
     {
      "d": 1,
@@ -737,6 +737,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-dr-hab-mazurkiewicz-sokolowska-jolanta-odwolanie-zajec/",
+    "title": "dr hab., dr hab. Mazurkiewicz-Sokołowska Jolanta – odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "Dzień dobry, informujemy, że pracownik Jolanta Mazurkiewicz-Sokołowska zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Językoznawstwa Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-15 10:00 2026-12-22 9:00 do ustalenia – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia germańska stacjonarne drugiego stopnia 2 Emotionen in der Sprache (emocje w języku) laboratorium – Przyczyna nieobecności inne Uzasadnienie Okoliczności losowe Proponowana treść ogłoszenia dla studentów: Zajęcia przełożone na 22.12. 60 min. od godz. 9.00, pozostałe 30 min. do uzgodnienia w styczniu."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-ramona-funke/",
     "title": "mgr Ramona Funke",
     "ym": "2026-12",
@@ -805,17 +812,40 @@
     {
      "type": "note",
      "date": "2026-10-14",
-     "post": 8,
+     "post": 9,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-21",
-     "post": 8,
+     "post": 9,
      "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-15",
+     "start": "10:00",
+     "pl": "Warsztaty badawcze do wyboru: językoznawstwo (Emotionen in der Sprache ;Emocje w języku) dr hab.",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-22",
+     "start": "9:00",
+     "end": "10:30",
+     "pl": "Warsztaty badawcze do wyboru: językoznawstwo (Emotionen in der Sprache ;Emocje w języku) dr hab.",
+     "k": "LAB",
+     "p": "prof. US Jolanta Mazurkiewicz-Sokołowska",
+     "r": "do ustalenia",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:12:20.018Z"
+  "updatedAt": "2026-12-14T22:37:47.571Z"
  }
 }

@@ -8,9 +8,9 @@
  "rok": 3,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "11.12.2026 08:59",
+ "updated": "14.12.2026 12:38",
  "changedAt": "2026-11-08T20:19:58.962Z",
- "checkedAt": "2026-12-13T21:04:19.314Z",
+ "checkedAt": "2026-12-14T22:11:38.107Z",
  "groups": {
   "M310": {
    "odd": [
@@ -421,6 +421,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-m310-5/",
+    "title": "Grupa M310",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "W dniu 15.12.2026 r. zajęcia z dr Marcinem Pawlakiem zostają odwołane. Termin odrobienia zajęć: Wycena małych przedsiębiorstw wykład w dniu 22.12.2026 godzina 8:15 Aula Nowa Wycena małych przedsiębiorstw ćwiczenia w dniu 12.01.2027 godzina 8:15 Aula Nowa"
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/m310-m170-m171-odwolanie-zajec-z-drem-wojciechem-naruciem-w-dniu-30-11-2026-r/",
     "title": "M310, M170, M171- odwołanie zajęć z drem Wojciechem Naruciem w dniu 30.11.2026 r.",
     "ym": "2026-11",
@@ -475,7 +482,7 @@
      "k": "W",
      "p": "dr Mateusz Czerwiński",
      "r": "N203 MBA",
-     "post": 5
+     "post": 6
     },
     {
      "type": "extra",
@@ -487,30 +494,57 @@
      "k": "X",
      "p": "dr Ewa Bilewicz",
      "r": "S03",
-     "post": 4
+     "post": 5
     },
     {
      "type": "note",
      "date": "2026-11-09",
-     "post": 2
-    },
-    {
-     "type": "note",
-     "date": "2026-11-10",
      "post": 3
     },
     {
      "type": "note",
+     "date": "2026-11-10",
+     "post": 4
+    },
+    {
+     "type": "note",
      "date": "2026-11-17",
-     "post": 1
+     "post": 2
     },
     {
      "type": "note",
      "date": "2026-11-30",
+     "post": 1
+    },
+    {
+     "type": "note",
+     "date": "2026-12-15",
+     "post": 0
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-22",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "p": "dr Marcin Pawlak",
+     "post": 0
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-12",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "p": "dr Marcin Pawlak",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-30T16:59:18.044Z"
+  "updatedAt": "2026-12-14T22:28:01.652Z"
  }
 }

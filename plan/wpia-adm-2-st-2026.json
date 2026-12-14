@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-13T21:13:25.744Z",
+ "checkedAt": "2026-12-14T22:26:19.360Z",
  "groups": {
   "ADM1": {
    "odd": [
@@ -677,6 +677,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/przelozenie-konsultacji-z-dnia-21-01-2027-na-dzien-15-01-2027-r-prof-a-barczak/",
+    "title": "Przełożenie konsultacji z dnia 21.01.2027 na dzień 15.01.2027 r. (prof. A.Barczak)",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "Informujemy, że konsultacje prof. A. Barczak zaplanowane na dzień 21.01.27 r. zostają przełożone na dzień 15.01.27 r. w godzinach 10.00-11.30, gabinet 332 Narutowicza."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssa-ii-st-i-r-odwolanie-wykladu-z-przedmiotu-zasady-ustroju-konstytucyjnego-panstwa-prof-a-balaban-dn-3-12-2026/",
     "title": "SSA II st. I r. – odwołanie wykładu z przedmiotu Zasady ustroju konstytucyjnego państwa (prof. A. Bałaban) dn. 3.12.2026",
     "ym": "2026-12",
@@ -719,9 +726,9 @@
      "date": "2026-11-24",
      "start": "11:45",
      "pl": "Prawo gospodarcze publiczne",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -729,9 +736,9 @@
      "date": "2026-12-03",
      "start": "08:15",
      "pl": "Zasady ustroju konstytucyjnego państwa",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -744,10 +751,10 @@
      "k": "CW",
      "p": "mgr W. Szczap",
      "r": "s. 121",
-     "post": 2
+     "post": 3
     }
    ]
   },
-  "updatedAt": "2026-12-08T16:46:28.788Z"
+  "updatedAt": "2026-12-14T22:41:38.019Z"
  }
 }

@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-13T21:12:25.351Z",
+ "checkedAt": "2026-12-14T22:24:40.309Z",
  "groups": {
   "SM1": {
    "odd": [
@@ -823,6 +823,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-aleksander-poczewski-odwolanie-zajec-2/",
+    "title": "mgr Aleksander Poczewski- odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "Szanowni Państwo, Uprzejmie informuję, że od dzisiaj do środy włącznie posiadam zwolnienie lekarskie tj. 14-16 grudnia i zajęcia ze mną nie odbędą się -oraz Stosunki międzynarodowe II st. I rok SM (przedmiot Koncepcje międzynarodowej ochrony praw człowieka – 16.12.2026 r.)."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/10/dr-frithjof-strauss-zastepstwo-dla-lektoratu-dla-kierunkow-itaarchhistsmdiksfilo/",
     "title": "dr Frithjof Strauss- zastępstwo dla lektoratu dla kierunków: ITA+ARCH+HIST+SM+DiKS+FILO",
     "ym": "2026-10",
@@ -835,11 +842,17 @@
     {
      "type": "note",
      "date": "2026-10-05",
+     "post": 1,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-16",
      "post": 0,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-09T18:07:28.863Z"
+  "updatedAt": "2026-12-14T22:37:48.486Z"
  }
 }

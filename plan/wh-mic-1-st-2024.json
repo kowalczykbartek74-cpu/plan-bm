@@ -1,7 +1,7 @@
 {
- "source": "https://hum.usz.edu.pl/wp-content/uploads/MiC-I-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-25-XI-2026.xlsx",
- "wersja": "2026-11-25",
- "sha256": "a8482858107b833b47e7e40cd82948ea1feccebe2dcf32cd426dcf10bc01b368",
+ "source": "https://hum.usz.edu.pl/wp-content/uploads/MiC-I-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-14-XII-2026.xlsx",
+ "wersja": "2026-12-14",
+ "sha256": "e4f0f7880122451799acb269cd8b70e1b5dcf1127065dc6e3a0ba0434508dd39",
  "kierunek": "Media i cywilizacja",
  "kierunekEn": "Media and Civilisation",
  "id": "wh-mic-1-st-2024",
@@ -12,8 +12,8 @@
  "tryb": "st",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-12T13:45:02.656Z",
- "checkedAt": "2026-12-13T21:12:25.351Z",
+ "changedAt": "2026-12-14T22:24:40.309Z",
+ "checkedAt": "2026-12-14T22:24:40.309Z",
  "groups": {
   "MIC3": {
    "odd": [
@@ -273,51 +273,11 @@
       "11:45",
       "13:15"
      ],
-     "pl": "Społeczeństwo obywatelskie",
+     "pl": "Społeczeństwo obywatelskie dniu 17.XII. wyjątkowo w sali 105",
      "k": "W",
      "p": "dr M. Brzostek",
      "r": "s. 134 (IH)",
      "dates": [
-      "2026-11-26",
-      "2026-12-03",
-      "2026-12-10",
-      "2026-12-17",
-      "2026-12-24",
-      "2026-12-31",
-      "2027-01-07",
-      "2027-01-14",
-      "2027-01-21",
-      "2027-01-28"
-     ]
-    },
-    {
-     "d": 3,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Seminarium dyplomowe",
-     "k": "S",
-     "p": "dr hab. B. Ochendowska-Grzelak",
-     "r": "gab. 132 (IH)"
-    },
-    {
-     "d": 3,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Seminarium dyplomowe",
-     "k": "S",
-     "p": "dr hab. P. Weber, prof. US",
-     "r": "gab. 082 (IH)",
-     "dates": [
-      "2026-10-15",
-      "2026-10-22",
-      "2026-10-29",
-      "2026-11-05",
-      "2026-11-12",
-      "2026-11-19",
       "2026-11-26",
       "2026-12-03",
       "2026-12-10",
@@ -609,51 +569,11 @@
       "11:45",
       "13:15"
      ],
-     "pl": "Społeczeństwo obywatelskie",
+     "pl": "Społeczeństwo obywatelskie dniu 17.XII. wyjątkowo w sali 105",
      "k": "W",
      "p": "dr M. Brzostek",
      "r": "s. 134 (IH)",
      "dates": [
-      "2026-11-26",
-      "2026-12-03",
-      "2026-12-10",
-      "2026-12-17",
-      "2026-12-24",
-      "2026-12-31",
-      "2027-01-07",
-      "2027-01-14",
-      "2027-01-21",
-      "2027-01-28"
-     ]
-    },
-    {
-     "d": 3,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Seminarium dyplomowe",
-     "k": "S",
-     "p": "dr hab. B. Ochendowska-Grzelak",
-     "r": "gab. 132 (IH)"
-    },
-    {
-     "d": 3,
-     "time": [
-      "13:30",
-      "15:00"
-     ],
-     "pl": "Seminarium dyplomowe",
-     "k": "S",
-     "p": "dr hab. P. Weber, prof. US",
-     "r": "gab. 082 (IH)",
-     "dates": [
-      "2026-10-15",
-      "2026-10-22",
-      "2026-10-29",
-      "2026-11-05",
-      "2026-11-12",
-      "2026-11-19",
       "2026-11-26",
       "2026-12-03",
       "2026-12-10",
@@ -838,13 +758,6 @@
     "ym": "2026-11",
     "pub": "2026-11-27",
     "text": "Uwaga Studenci, Zajęcia 2r. – 3r. I stopnia z mgr Agnieszką Jakóbiak język hiszpański w dniach 26.11 i 3.12 zostają odwołane."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/10/dr-hab-b-ochendowska-grzelak-odwolanie-zajec/",
-    "title": "dr hab. B. Ochendowska-Grzelak – odwołanie zajęć",
-    "ym": "2026-10",
-    "pub": "2026-10-06",
-    "text": "Uprzejmie informujemy, że zajęcia z przedmiotu zarys historii sztuki na 3 roku archeologii w dniu 06.X. zostają odwołane."
    }
   ],
   "zmiany": {
@@ -863,6 +776,6 @@
     }
    ]
   },
-  "updatedAt": "2026-11-27T15:10:18.216Z"
+  "updatedAt": "2026-12-14T22:37:48.362Z"
  }
 }

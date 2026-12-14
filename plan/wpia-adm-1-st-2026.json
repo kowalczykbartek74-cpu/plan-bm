@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-13T21:13:25.744Z",
+ "checkedAt": "2026-12-14T22:26:19.360Z",
  "groups": {
   "ADM1": {
    "odd": [
@@ -1001,13 +1001,6 @@
     "ym": "2026-11",
     "pub": "2026-11-09",
     "text": "Informujemy, że odrabianie zajęć z przedmiotu Instytucje i źródła prawa UE z dnia 08.10.26 odbędzie się dnia 19.01.27 w godzinach 10.45-12.30 sala 119 ul. Narutowicza."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/ssa-i-st-i-r-przelozenie-zajec-z-przedmiotu-mikroekonomia-dr-a-lopatka-z-dn-1-12-2026/",
-    "title": "SSA I st. I r. – przełożenie zajęć z przedmiotu Mikroekonomia (dr A. Łopatka) z dn. 1.12.2026",
-    "ym": "2026-11",
-    "pub": "2026-11-03",
-    "text": "Informujemy, że zajęcia z przedmiotu Mikroekonomia z dr A. Łopatką z dnia 1.12.2026 r. zostają przełożone na dzień 20.01.2027 r. (środa) w godzinach 14.00 – 17.15, sala 219 Narutowicza"
    }
   ],
   "zmiany": {
@@ -1038,16 +1031,6 @@
      "date": "2026-11-25",
      "post": 5,
      "niska": true
-    },
-    {
-     "type": "cancel",
-     "date": "2026-12-01",
-     "start": "14:30",
-     "pl": "Mikroekonomia",
-     "post": 8,
-     "posts": [
-      8
-     ]
     },
     {
      "type": "note",
@@ -1086,6 +1069,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:13:12.991Z"
+  "updatedAt": "2026-12-14T22:41:37.996Z"
  }
 }

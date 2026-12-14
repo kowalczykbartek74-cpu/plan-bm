@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-12-10T20:57:28.461Z",
- "checkedAt": "2026-12-13T21:13:25.744Z",
+ "checkedAt": "2026-12-14T22:26:19.360Z",
  "groups": {
   "PRAWO3": {
    "odd": [
@@ -2719,6 +2719,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/przelozenie-konsultacji-z-dnia-21-01-2027-na-dzien-15-01-2027-r-prof-a-barczak/",
+    "title": "Przełożenie konsultacji z dnia 21.01.2027 na dzień 15.01.2027 r. (prof. A.Barczak)",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "Informujemy, że konsultacje prof. A. Barczak zaplanowane na dzień 21.01.27 r. zostają przełożone na dzień 15.01.27 r. w godzinach 10.00-11.30, gabinet 332 Narutowicza."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iii-ssa-i-st-iii-r-psm-i-st-iii-r-informacja-dotyczaca-lektoratu-z-jezyka-niemieckiego-dotyczy-zajec-od-16-12-2026-do-29-01-2027-r/",
     "title": "SSP III / SSA I st. III r. / PSM I st. III r. Informacja dotycząca lektoratu z języka niemieckiego (dotyczy zajęć od 16.12.2026 do 29.01.2027 r.)",
     "ym": "2026-12",
@@ -2815,13 +2822,6 @@
     "ym": "2026-11",
     "pub": "2026-11-17",
     "text": "Informujemy, że seminarium dyplomowe dnia 3.12.2026 r. nie odbędzie się. Zostaje przeniesione na 26.11.2026 r., godz. 13.30, sala 117."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/repetytorium-z-przedmiotu-logika-prawnicza-dotyczy-osob-ktore-maja-do-zaliczenia-przedmiot-w-semestrze-zimowym/",
-    "title": "Repetytorium z przedmiotu Logika prawnicza – dotyczy osób, które mają do zaliczenia przedmiot w semestrze zimowym",
-    "ym": "2026-11",
-    "pub": "2026-11-04",
-    "text": "Informujemy, że repetytorium z przedmiotu Logika prawnicza (dr B. Kanarek, prof. US) w dniu 12.11.2026 r. odbędzie się o godzinie 10.30, sala 112-114 al. Piastów 40b"
    }
   ],
   "zmiany": {
@@ -2829,27 +2829,21 @@
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 9
-    },
-    {
-     "type": "note",
-     "date": "2026-11-12",
-     "post": 14,
-     "niska": true
+     "post": 10
     },
     {
      "type": "note",
      "date": "2026-11-24",
-     "post": 11
+     "post": 12
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "14:30",
      "pl": "Prawo gospodarcze publiczne",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
@@ -2857,20 +2851,20 @@
      "date": "2026-11-24",
      "start": "16:15",
      "pl": "Postępowanie administracyjne i sądowoadministracyjne",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 7
+     "post": 8
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 13,
+     "post": 14,
      "niska": true
     },
     {
@@ -2883,12 +2877,12 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 220",
-     "post": 8
+     "post": 9
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 13,
+     "post": 14,
      "niska": true
     },
     {
@@ -2896,9 +2890,9 @@
      "date": "2026-12-07",
      "start": "13:30",
      "pl": "Prawo cywilne - zobowiązania I",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -2906,9 +2900,9 @@
      "date": "2026-12-07",
      "start": "15:15",
      "pl": "Prawo cywilne - zobowiązania I",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -2920,7 +2914,7 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr I. Mycko-Katner, dr S. Słotwiński",
-     "post": 5
+     "post": 6
     },
     {
      "type": "extra",
@@ -2932,7 +2926,7 @@
      "k": "CW",
      "p": "dr I. Mycko-Katner, dr S. Słotwiński",
      "r": "s. 201",
-     "post": 5
+     "post": 6
     },
     {
      "type": "extra",
@@ -2944,28 +2938,28 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 201",
-     "post": 8
+     "post": 9
     },
     {
      "type": "note",
      "date": "2026-12-14",
-     "post": 1
+     "post": 2
     },
     {
      "type": "note",
      "date": "2026-12-14",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-14",
-     "post": 3
+     "post": 4
     },
     {
      "type": "note",
      "date": "2026-12-16",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -2976,10 +2970,10 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr A. Tomczyk",
-     "post": 12
+     "post": 13
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:13:13.086Z"
+  "updatedAt": "2026-12-14T22:41:38.119Z"
  }
 }

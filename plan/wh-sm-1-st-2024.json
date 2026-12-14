@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-13T21:12:25.351Z",
+ "checkedAt": "2026-12-14T22:24:40.309Z",
  "groups": {
   "SM3": {
    "odd": [
@@ -685,6 +685,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-regina-ptak-odwolanie-zajec-14/",
+    "title": "mgr Regina Ptak- odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "Dzień dobry, informujemy, że pracownik Regina Ptak zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Zespół Języków Klasycznych, Neołacińskich i Słowiańskich Sekcja kształcenia wg jednostki zatrudnienia: Akademickie Centrum Kształcenia Językowego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Nieprzewidziana nieobecność Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-14 15:15 2027-01-14 11:45 113 – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo stosunki międzynarodowe stacjonarne pierwszego stopnia 3 język francuski lektorat – Przyczyna nieobecności inne Uzasadnienie Zajęcia odwołane z powodu choroby Proponowana treść ogłoszenia dla studentów: Z powodu choroby zajęcia są odwołane Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 2 2026-12-15 15:15 – – – – Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo Global Communication stacjonarne pierwszego stopnia 3 French I (język francuski I) laboratorium – Przyczyna nieobecności inne Uzasadnienie Zajęcia odwołane z powodu choroby Proponowana treść ogłoszenia dla studentów: Z powodu choroby zajęcia są odwołane w dniach 14.12- 16.12.2026 Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 3 2026-12-16 8:15 – – – – Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo Global Communication stacjonarne pierwszego stopnia 3 French I (język francuski I) laboratorium – Przyczyna nieobecności inne Uzasadnienie Zajęcia odwołane z powodu choroby Proponowana treść ogłoszenia dla studentów: Z powodu choroby zajęcia są odwołane w dniach 14.12- 16.12.2026"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-regina-ptak-odrobienie-zajec/",
     "title": "mgr Regina Ptak- Odrobienie zajęć",
     "ym": "2026-12",
@@ -725,13 +732,13 @@
     {
      "type": "note",
      "date": "2026-10-05",
-     "post": 4,
+     "post": 5,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-09",
-     "post": 3
+     "post": 4
     },
     {
      "type": "cancel",
@@ -739,15 +746,15 @@
      "start": "15:15",
      "pl": "Język francuski",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 1,
+     "post": 2,
      "niska": true
     },
     {
@@ -755,15 +762,15 @@
      "date": "2026-11-26",
      "start": "15:15",
      "pl": "Język hiszpański",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 1,
+     "post": 2,
      "niska": true
     },
     {
@@ -776,20 +783,43 @@
      "k": "CW",
      "p": "mgr R. Ptak",
      "r": "s. 214",
-     "post": 0
+     "post": 1
     },
     {
      "type": "cancel",
      "date": "2026-12-03",
      "start": "15:15",
      "pl": "Język hiszpański",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-14",
+     "start": "15:15",
+     "pl": "Język francuski",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-14",
+     "start": "11:45",
+     "end": "13:15",
+     "pl": "Język francuski",
+     "k": "CW",
+     "p": "mgr R. Ptak",
+     "r": "s. 113",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:03:13.003Z"
+  "updatedAt": "2026-12-14T22:37:48.429Z"
  }
 }

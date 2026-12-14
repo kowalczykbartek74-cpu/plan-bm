@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-13T21:13:25.744Z",
+ "checkedAt": "2026-12-14T22:26:19.360Z",
  "groups": {
   "PSM2": {
    "odd": [
@@ -543,6 +543,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/przelozenie-konsultacji-z-dnia-21-01-2027-na-dzien-15-01-2027-r-prof-a-barczak/",
+    "title": "Przełożenie konsultacji z dnia 21.01.2027 na dzień 15.01.2027 r. (prof. A.Barczak)",
+    "ym": "2026-12",
+    "pub": "2026-12-14",
+    "text": "Informujemy, że konsultacje prof. A. Barczak zaplanowane na dzień 21.01.27 r. zostają przełożone na dzień 15.01.27 r. w godzinach 10.00-11.30, gabinet 332 Narutowicza."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/konsultacje-prof-dr-hab-a-bien-kacala-przelozenie-konsultacji-z-dn-10-12-2026/",
     "title": "Konsultacje prof. dr hab. A. Bień-Kacała (przełożenie konsultacji z dn. 10.12.2026)",
     "ym": "2026-12",
@@ -648,9 +655,9 @@
      "date": "2026-11-18",
      "start": "10:00",
      "pl": "Cyberbezpieczeństwo w sektorze ochrony i bezpieczeństwa państwa - PDW",
-     "post": 11,
+     "post": 12,
      "posts": [
-      11
+      12
      ]
     },
     {
@@ -663,13 +670,7 @@
      "k": "K",
      "p": "dr D. Skoczylas",
      "r": "s. 218",
-     "post": 11
-    },
-    {
-     "type": "note",
-     "date": "2026-11-26",
-     "post": 8,
-     "niska": true
+     "post": 12
     },
     {
      "type": "note",
@@ -685,8 +686,8 @@
     },
     {
      "type": "note",
-     "date": "2026-12-10",
-     "post": 0,
+     "date": "2026-11-26",
+     "post": 11,
      "niska": true
     },
     {
@@ -698,23 +699,35 @@
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 4,
+     "post": 2,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 12,
+     "post": 5,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-10",
+     "post": 13,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-07",
-     "post": 6,
+     "post": 7,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2027-01-21",
+     "post": 0,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-11T22:19:12.610Z"
+  "updatedAt": "2026-12-14T22:41:38.221Z"
  }
 }
