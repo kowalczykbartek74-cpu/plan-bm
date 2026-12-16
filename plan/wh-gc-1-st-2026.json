@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-27T18:31:05.805Z",
- "checkedAt": "2026-12-15T03:12:23.834Z",
+ "checkedAt": "2026-12-16T02:16:05.592Z",
  "groups": {
   "GC1": {
    "odd": [
@@ -1277,6 +1277,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-witold-konopka-odwolanie-zajec/",
+    "title": "dr Witold Konopka-odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-15",
+    "text": "Dzień dobry, informujemy, że pracownik Witold Konopka zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Wydział Humanistyczny Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-15 11:45 2026-12-15 12:30 310 GCO-SI.26-11,GCO-SI.26-12,GCO-SI.26-13 Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo Global Communication stacjonarne pierwszego stopnia 1 Selected Aspects of Global History (wybrane zagadnienia historii powszechnej) wykład – Przyczyna nieobecności inne Uzasadnienie Przełożenie zajęć z godz. 11.45 na 12.30, tego samego dnia Proponowana treść ogłoszenia dla studentów: Dear all, Classes today will exceptionally begin at 12:30 pm instead of the usual time. Kind regards, Witold Konopla"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/10/mgr-malgorzata-dula-odwolanie-zajec-7/",
     "title": "mgr Małgorzata Dula- odwołanie zajęć",
     "ym": "2026-10",
@@ -1303,23 +1310,46 @@
     {
      "type": "note",
      "date": "2026-10-09",
-     "post": 2,
+     "post": 3,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-23",
-     "post": 1,
+     "post": 2,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-30",
-     "post": 0,
+     "post": 1,
      "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-15",
+     "start": "11:45",
+     "pl": "GC year 1 Selected Aspects of Global History",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-15",
+     "start": "12:30",
+     "end": "14:00",
+     "pl": "GC year 1 Selected Aspects of Global History",
+     "k": "W",
+     "p": "dr Witold Konopka",
+     "r": "s. 310",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-09T18:07:28.419Z"
+  "updatedAt": "2026-12-16T02:28:40.137Z"
  }
 }

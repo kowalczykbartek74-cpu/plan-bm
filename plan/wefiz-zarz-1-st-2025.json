@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "14.12.2026 12:38",
+ "updated": "15.12.2026 10:41",
  "changedAt": "2026-12-10T20:46:43.358Z",
- "checkedAt": "2026-12-15T03:04:12.563Z",
+ "checkedAt": "2026-12-16T02:07:22.403Z",
  "groups": {
   "C251": {
    "odd": [
@@ -513,28 +513,10 @@
     "ym": "2026-11",
     "pub": "2026-11-09",
     "text": "Dnia 09.12.2026 o godz. 15:30 w sali 423lab Aula odbędzie się odrabianie zajęć z mgr Maciejem Lewandowskim"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c251a-i-c25b/",
-    "title": "GRUPA C251a i C25b",
-    "ym": "2026-10",
-    "pub": "2026-10-20",
-    "text": "Dnia 20.10.2026 zostaną odwołane zajęcia o godz. 10:00 i 12:00 z mgr Maciejem Lewandowskim. Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami."
    }
   ],
   "zmiany": {
    "C251": [
-    {
-     "type": "cancel",
-     "date": "2026-10-20",
-     "start": "10:00",
-     "pl": "Badania marketingowe",
-     "g": "A",
-     "post": 1,
-     "posts": [
-      1
-     ]
-    },
     {
      "type": "extra",
      "kind": "makeup",
@@ -550,6 +532,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:02:16.947Z"
+  "updatedAt": "2026-12-16T02:21:11.164Z"
  }
 }

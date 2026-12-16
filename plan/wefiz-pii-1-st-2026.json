@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "14.12.2026 12:38",
- "changedAt": "2026-12-10T20:46:08.880Z",
- "checkedAt": "2026-12-15T03:04:12.562Z",
+ "updated": "15.12.2026 10:41",
+ "changedAt": "2026-12-16T02:06:48.000Z",
+ "checkedAt": "2026-12-16T02:06:48.000Z",
  "groups": {
   "C181": {
    "odd": [
@@ -220,6 +220,18 @@
      "r": "s. 607"
     },
     {
+     "d": 0,
+     "s": 4,
+     "pl": "Odrabianie zajęć:",
+     "k": "X",
+     "p": "mgr Krzysztof Kosmala",
+     "r": "sala SIL 124/125 (lab)",
+     "dates": [
+      "2026-12-21"
+     ],
+     "n": "Jednorazowo: 21.12.2026"
+    },
+    {
      "d": 1,
      "s": 4,
      "pl": "Podstawy prawa dla ekonomistów",
@@ -389,6 +401,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c181-70/",
+    "title": "GRUPA C181",
+    "ym": "2026-12",
+    "pub": "2026-12-15",
+    "text": "Dnia 21.12.2026 o godz.15:30 w sali SIL 124/125 odbędzie się odrabianie zajęć z mgr Krzysztofem Kosmala z dnia 07.12.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c181-69/",
     "title": "GRUPA C181",
     "ym": "2026-12",
@@ -443,16 +462,16 @@
      "k": "CW",
      "p": "mgr Julia Klimek",
      "r": "s. 046",
-     "post": 4
+     "post": 5
     },
     {
      "type": "cancel",
      "date": "2026-10-23",
      "start": "10:00",
      "pl": "Podstawy makroekonomii",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -461,9 +480,9 @@
      "start": "12:00",
      "pl": "Podstawy ekonomiki przedsiębiorstw",
      "moved": true,
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
@@ -476,16 +495,16 @@
      "k": "CW",
      "p": "dr Małgorzata Zakrzewska-Grünwald",
      "r": "s. 041",
-     "post": 5
+     "post": 6
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "15:30",
      "pl": "Podstawy prawa dla ekonomistów",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -498,7 +517,7 @@
      "k": "CW",
      "p": "mgr Marcin Podlewski",
      "r": "s. 707",
-     "post": 2
+     "post": 3
     },
     {
      "type": "cancel",
@@ -507,17 +526,31 @@
      "pl": "Marketing w małej firmie",
      "post": 0,
      "posts": [
-      0
+      0,
+      1
      ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-21",
+     "start": "15:30",
+     "end": "17:00",
+     "pl": "Marketing w małej firmie",
+     "k": "LAB",
+     "p": "mgr Krzysztof Kosmala",
+     "r": "s. SIL 124/125",
+     "post": 0,
+     "dup": true
     },
     {
      "type": "cancel",
      "date": "2027-01-11",
      "start": "10:00",
      "pl": "Metody twórczego rozwiązywania problemów",
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
@@ -525,9 +558,9 @@
      "date": "2027-01-11",
      "start": "12:00",
      "pl": "Metody twórczego rozwiązywania problemów",
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
@@ -535,9 +568,9 @@
      "date": "2027-01-12",
      "start": "10:00",
      "pl": "Sztuka wystąpień publicznych",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -550,7 +583,7 @@
      "k": "CW",
      "p": "mgr Sebastian Matysik",
      "r": "s. 507",
-     "post": 3,
+     "post": 4,
      "dup": true
     },
     {
@@ -563,7 +596,7 @@
      "k": "CW",
      "p": "mgr Sebastian Matysik",
      "r": "s. 607",
-     "post": 3,
+     "post": 4,
      "dup": true
     },
     {
@@ -576,11 +609,11 @@
      "k": "K",
      "p": "dr Marta Sidorkiewicz",
      "r": "s. 041",
-     "post": 1,
+     "post": 2,
      "dup": true
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:04:42.756Z"
+  "updatedAt": "2026-12-16T02:20:49.156Z"
  }
 }

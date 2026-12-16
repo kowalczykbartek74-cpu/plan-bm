@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:36:16.379Z",
- "checkedAt": "2026-12-15T03:12:24.411Z",
+ "checkedAt": "2026-12-16T02:16:06.469Z",
  "groups": {
   "SOC1": {
    "odd": [
@@ -545,6 +545,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/odwolane-zajecia-z-dr-kalina-kukielko/",
+    "title": "Odwołane zajęcia z dr Kaliną Kukiełko",
+    "ym": "2026-12",
+    "pub": "2026-12-15",
+    "text": "Zajęcia z dr Kaliną Kukiełko zostają odwołane od dnia 15.XII do 22 XII (włącznie)."
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/10/zmiana-terminu-prowadzenia-zajec-z-dr-hab-agnieszka-kolodziej-durnas-prof-us/",
     "title": "Zmiana terminu prowadzenia zajęć z dr hab. Agnieszką Kołodziej-Durnaś, prof US",
     "ym": "2026-10",
@@ -557,11 +564,11 @@
     {
      "type": "note",
      "date": "2026-10-13",
-     "post": 0,
+     "post": 1,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:31:07.022Z"
+  "updatedAt": "2026-12-16T02:30:34.946Z"
  }
 }

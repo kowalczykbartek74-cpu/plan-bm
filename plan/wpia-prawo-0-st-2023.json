@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-26T15:00:56.911Z",
- "checkedAt": "2026-12-15T03:13:25.763Z",
+ "checkedAt": "2026-12-16T02:17:12.180Z",
  "groups": {
   "PRAWO4": {
    "odd": [
@@ -2635,6 +2635,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iv-v-odwolane-seminaria-dyplomowe-dr-hab-w-staszewski-prof-us-w-dn-17-12-2026/",
+    "title": "SSP IV/V – odwołane seminaria dyplomowe dr hab. W. Staszewski, prof. US w dn. 17.12.2026",
+    "ym": "2026-12",
+    "pub": "2026-12-15",
+    "text": "Informujemy, że w dniu 17.12.2026 seminaria dyplomowe z dr hab. W. Staszewskim, prof. US nie odbędą się. Termin odrobienia seminariów zostanie ustalony wkrótce."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iv-rok-przelozenie-seminarium-dyplomowego-z-dnia-21-01-27-r-na-dzien-14-01-27-r-prof-a-barczak/",
     "title": "SSP IV rok, przełożenie seminarium dyplomowego z dnia 21.01.27 r. na dzień 14.01.27 r. (prof. A.Barczak)",
     "ym": "2026-12",
@@ -2808,20 +2815,6 @@
     "ym": "2026-11",
     "pub": "2026-11-12",
     "text": "Informujemy, że ćwiczenia dla grupy 2 z przedmiotu Prawo spadkowe (dr M. Białkowski) w dn. 12.11.2026 r. nie odbędą się. Termin odrobienia zajęć zostanie ustalony wkrótce."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/ssp-iv-przelozenie-zajec-dydaktycznych-z-przedmiotu-postepowanie-cywilne-i-gr-1-i-2-dr-m-wojdala/",
-    "title": "SSP IV – przełożenie zajęć dydaktycznych z przedmiotu Postępowanie cywilne I gr. 1 i 2 (dr M.Wojdała)",
-    "ym": "2026-11",
-    "pub": "2026-11-09",
-    "text": "Informujemy, że zajęcia z przedmiotu Postępowanie cywilne I z dnia 12.01.27 zostają przełożone na dzień 22.12.26. Grupa 2 w godzinach 11.45-13.30, grupa 1 w godzinach 13.30-15.00 (sala 218 ul. Narutowicza)."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/ssp-iv-aktualizacja-sal-seminarium-dyplomowe-dr-hab-a-kosinska-prof-us/",
-    "title": "SSP IV – aktualizacja sal – seminarium dyplomowe dr hab. A. Kosińska, prof. US",
-    "ym": "2026-11",
-    "pub": "2026-11-05",
-    "text": "Prosimy o zapoznanie się z zaktualizowanym wykazem seminariów dyplomowych i przypisanymi salami (dot. seminariów dr hab. A. Kosińskiej, prof. US) Seminaria dyplomowe – Wydział Prawa i Administracji Uniwersytetu Szczecińskiego"
    }
   ],
   "zmiany": {
@@ -2831,9 +2824,9 @@
      "date": "2026-11-12",
      "start": "10:00",
      "pl": "Prawo spadkowe",
-     "post": 24,
+     "post": 25,
      "posts": [
-      24
+      25
      ]
     },
     {
@@ -2841,32 +2834,27 @@
      "date": "2026-11-19",
      "start": "13:30",
      "pl": "Seminarium dyplomowe",
-     "post": 19,
+     "post": 20,
      "posts": [
-      19
+      20
      ]
     },
     {
      "type": "note",
      "date": "2026-11-25",
-     "post": 10,
+     "post": 11,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-25",
-     "post": 15,
+     "post": 16,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 13
-    },
-    {
-     "type": "note",
-     "date": "2026-11-26",
-     "post": 16
+     "post": 14
     },
     {
      "type": "note",
@@ -2876,12 +2864,17 @@
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 21
+     "post": 18
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 22,
+     "post": 22
+    },
+    {
+     "type": "note",
+     "date": "2026-11-26",
+     "post": 23,
      "niska": true
     },
     {
@@ -2889,20 +2882,20 @@
      "date": "2026-11-26",
      "start": "08:15",
      "pl": "Prawo spadkowe",
-     "post": 14,
+     "post": 15,
      "posts": [
-      14
+      15
      ]
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 4
+     "post": 5
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 22,
+     "post": 23,
      "niska": true
     },
     {
@@ -2910,40 +2903,45 @@
      "date": "2026-12-03",
      "start": "13:30",
      "pl": "Seminarium dyplomowe",
-     "post": 18,
+     "post": 19,
      "posts": [
-      18
+      19
      ]
     },
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 11
+     "post": 12
     },
     {
      "type": "cancel",
      "date": "2026-12-10",
      "start": "13:30",
      "pl": "Seminarium dyplomowe",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
      "type": "note",
      "date": "2026-12-14",
-     "post": 1,
+     "post": 2,
      "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-17",
+     "post": 0
     },
     {
      "type": "cancel",
      "date": "2026-12-18",
      "start": "10:00",
      "pl": "Prawo handlowe I",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -2951,9 +2949,9 @@
      "date": "2026-12-18",
      "start": "11:45",
      "pl": "Prawo handlowe I",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -2961,40 +2959,20 @@
      "date": "2026-12-18",
      "start": "13:30",
      "pl": "Prawo handlowe I",
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
      "type": "note",
      "date": "2026-12-22",
-     "post": 3
+     "post": 4
     },
     {
      "type": "note",
      "date": "2027-01-07",
-     "post": 6
-    },
-    {
-     "type": "cancel",
-     "date": "2027-01-12",
-     "start": "11:45",
-     "pl": "Postępowanie cywilne I",
-     "post": 25,
-     "posts": [
-      25
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2027-01-12",
-     "start": "13:30",
-     "pl": "Postępowanie cywilne I",
-     "post": 25,
-     "posts": [
-      25
-     ]
+     "post": 7
     },
     {
      "type": "extra",
@@ -3005,7 +2983,7 @@
      "pl": "Seminarium dyplomowe",
      "k": "S",
      "r": "s. 332",
-     "post": 0,
+     "post": 1,
      "dup": true
     },
     {
@@ -3013,13 +2991,13 @@
      "date": "2027-01-21",
      "start": "13:30",
      "pl": "Seminarium dyplomowe",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     }
    ]
   },
-  "updatedAt": "2026-12-14T22:41:38.091Z"
+  "updatedAt": "2026-12-16T02:32:35.212Z"
  }
 }

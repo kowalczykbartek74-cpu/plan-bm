@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "14.12.2026 12:38",
- "changedAt": "2026-12-14T22:14:34.383Z",
- "checkedAt": "2026-12-15T03:04:12.560Z",
+ "updated": "15.12.2026 10:41",
+ "changedAt": "2026-12-16T02:06:08.621Z",
+ "checkedAt": "2026-12-16T02:06:08.621Z",
  "groups": {
   "C131": {
    "odd": [
@@ -95,7 +95,7 @@
      "s": 2,
      "pl": "Szkolenie z obrony cywilnej",
      "k": "X",
-     "r": "Aula WNS ul. Krakowska 71-79, Szczecin",
+     "r": "Aula WNS ul. Krakowska 71-79, Szczecin Odrabianie zajeć 17.12.2026 sala 307 dr Agnieszka Pokorska",
      "dates": [
       "2026-12-17"
      ],
@@ -175,6 +175,17 @@
      "k": "CW",
      "p": "mgr Paweł Miązek",
      "r": "s. 104"
+    },
+    {
+     "d": 3,
+     "s": 2,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "sala 307 dr Agnieszka Pokorska",
+     "dates": [
+      "2027-01-14"
+     ],
+     "n": "Jednorazowo: 14.01.2027"
     },
     {
      "d": 0,
@@ -364,6 +375,17 @@
      "k": "CW",
      "p": "dr Małgorzata Smolska",
      "r": "s. 523"
+    },
+    {
+     "d": 3,
+     "s": 2,
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "sala 307 dr Agnieszka Pokorska",
+     "dates": [
+      "2027-01-14"
+     ],
+     "n": "Jednorazowo: 14.01.2027"
     },
     {
      "d": 4,
@@ -563,6 +585,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c131-c132-8/",
+    "title": "GRUPA C131, C132",
+    "ym": "2026-12",
+    "pub": "2026-12-15",
+    "text": "Dnia 07.01.2027 zostają odwołane zajęcia z dr Agnieszką Pokorską. Odrabianie zajęć odbędzie się w następujących terminach: Podstawy logistyki wykład gr. C131, C132 – 14.01.27r., godz. 12:00-13:30 sala 307 Podstawy logistyki ćwiczenia gr. C131 – 17.12.26r., godz. 12:00-13:30 sala 307"
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c131-c132-7/",
     "title": "GRUPA C131, C132",
     "ym": "2026-12",
@@ -603,16 +632,16 @@
     {
      "type": "note",
      "date": "2026-11-22",
-     "post": 2
+     "post": 3
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "13:45",
      "pl": "Etyka zawodowa",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -624,7 +653,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -635,7 +664,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -646,7 +675,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0100",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -657,7 +686,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -668,16 +697,16 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 3
+     "post": 4
     },
     {
      "type": "cancel",
      "date": "2026-12-15",
      "start": "10:00",
      "pl": "Podstawy marketingu",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -690,7 +719,7 @@
      "k": "K",
      "p": "dr Marta Młokosiewicz",
      "r": "s. 044",
-     "post": 1,
+     "post": 2,
      "dup": true
     },
     {
@@ -698,11 +727,45 @@
      "kind": "makeup",
      "date": "2026-12-17",
      "start": "12:00",
-     "end": "15:15",
-     "pl": "Odrabianie zajęć",
+     "end": "13:30",
+     "pl": "Podstawy logistyki",
      "k": "X",
-     "r": "S0205/0206",
-     "post": 3,
+     "p": "dr Agnieszka Pokorska",
+     "r": "s. 307",
+     "post": 0,
+     "dup": true
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-07",
+     "start": "8:15",
+     "pl": "Podstawy logistyki",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-07",
+     "start": "10:00",
+     "pl": "Podstawy logistyki",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-14",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Podstawy logistyki",
+     "k": "X",
+     "p": "dr Agnieszka Pokorska",
+     "r": "s. 307",
+     "post": 0,
      "dup": true
     },
     {
@@ -715,7 +778,7 @@
      "k": "W",
      "p": "dr Agnieszka Smalec",
      "r": "s. 044",
-     "post": 0
+     "post": 1
     }
    ],
    "C132": [
@@ -728,7 +791,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -739,7 +802,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -750,7 +813,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0100",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -761,7 +824,7 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -772,13 +835,36 @@
      "pl": "Odrabianie zajęć",
      "k": "X",
      "r": "S0205/0206",
-     "post": 3
+     "post": 4
     },
     {
      "type": "cancel",
      "date": "2026-12-15",
      "start": "10:00",
      "pl": "Podstawy marketingu",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-17",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Podstawy logistyki",
+     "k": "X",
+     "p": "dr Agnieszka Pokorska",
+     "r": "s. 307",
+     "post": 0,
+     "dup": true
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-07",
+     "start": "8:15",
+     "pl": "Podstawy logistyki",
      "post": 0,
      "posts": [
       0
@@ -787,13 +873,14 @@
     {
      "type": "extra",
      "kind": "makeup",
-     "date": "2026-12-17",
+     "date": "2027-01-14",
      "start": "12:00",
-     "end": "15:15",
-     "pl": "Odrabianie zajęć",
+     "end": "13:30",
+     "pl": "Podstawy logistyki",
      "k": "X",
-     "r": "S0205/0206",
-     "post": 3,
+     "p": "dr Agnieszka Pokorska",
+     "r": "s. 307",
+     "post": 0,
      "dup": true
     },
     {
@@ -806,10 +893,10 @@
      "k": "W",
      "p": "dr Agnieszka Smalec",
      "r": "s. 044",
-     "post": 0
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-12-14T22:29:37.402Z"
+  "updatedAt": "2026-12-16T02:20:24.977Z"
  }
 }

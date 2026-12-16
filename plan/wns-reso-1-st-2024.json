@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-25T15:37:16.282Z",
- "checkedAt": "2026-12-15T03:12:24.411Z",
+ "checkedAt": "2026-12-16T02:16:06.469Z",
  "groups": {
   "RESO3": {
    "odd": [
@@ -857,6 +857,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/zajecia-z-dr-b-chojnacka-odwolane-9/",
+    "title": "Zajęcia z dr B. Chojnacką odwołane",
+    "ym": "2026-12",
+    "pub": "2026-12-15",
+    "text": "Informujemy, że zajęcia z panią dr Barbarą Chojnacką są odwołane do czwartku 17 XII."
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/zastepstwa-za-mgr-joanne-pasnicka-stope/",
     "title": "Zastępstwa za mgr Joannę Paśnicką-Stopę",
     "ym": "2026-12",
@@ -883,35 +890,35 @@
     {
      "type": "note",
      "date": "2026-12-21",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-11",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-18",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-01-25",
-     "post": 0,
+     "post": 1,
      "niska": true
     },
     {
      "type": "note",
      "date": "2027-02-01",
-     "post": 0,
+     "post": 1,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:11:20.758Z"
+  "updatedAt": "2026-12-16T02:30:34.739Z"
  }
 }

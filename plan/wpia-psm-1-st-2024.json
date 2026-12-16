@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-15T03:13:25.763Z",
+ "checkedAt": "2026-12-16T02:17:12.180Z",
  "groups": {
   "PSM3": {
    "odd": [
@@ -713,6 +713,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/psm-i-st-iii-r-zmiana-sali-seminarium-dyplomowe-dr-k-dabrowski-17-12-2026/",
+    "title": "PSM I st. III r. – zmiana sali – seminarium dyplomowe dr K. Dąbrowski (17.12.2026)",
+    "ym": "2026-12",
+    "pub": "2026-12-15",
+    "text": "Informujemy, że wyjątkowo w dn. 17.12.2026 seminarium dyplomowe z dr K. Dąbrowskim odbędzie się w gab. 213 Narutowicza."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iii-ssa-i-st-iii-r-psm-i-st-iii-r-informacja-dotyczaca-lektoratu-z-jezyka-niemieckiego-dotyczy-zajec-od-16-12-2026-do-29-01-2027-r/",
     "title": "SSP III / SSA I st. III r. / PSM I st. III r. Informacja dotycząca lektoratu z języka niemieckiego (dotyczy zajęć od 16.12.2026 do 29.01.2027 r.)",
     "ym": "2026-12",
@@ -760,7 +767,7 @@
      "k": "K",
      "p": "mgr W. Szelestowicz",
      "r": "s. 117",
-     "post": 4
+     "post": 5
     },
     {
      "type": "cancel",
@@ -768,15 +775,15 @@
      "start": "15:15",
      "pl": "Typologia broni",
      "moved": true,
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 1,
+     "post": 2,
      "niska": true
     },
     {
@@ -784,9 +791,9 @@
      "date": "2026-12-03",
      "start": "13:30",
      "pl": "Seminarium dyplomowe",
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
@@ -795,9 +802,9 @@
      "start": "11:45",
      "pl": "Przestępczość gospodarcza",
      "moved": true,
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
@@ -810,11 +817,16 @@
      "k": "K",
      "p": "dr S. Kowalski",
      "r": "s. 219",
-     "post": 3
+     "post": 4
     },
     {
      "type": "note",
      "date": "2026-12-16",
+     "post": 1
+    },
+    {
+     "type": "note",
+     "date": "2026-12-17",
      "post": 0
     },
     {
@@ -827,10 +839,10 @@
      "k": "S",
      "p": "dr hab. M. Tkaczuk, prof. US, dr K. Dąbrowski, dr E. Koniuszewska, dr S. Kowalski",
      "r": "s. 302",
-     "post": 2
+     "post": 3
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:13:13.141Z"
+  "updatedAt": "2026-12-16T02:32:35.347Z"
  }
 }

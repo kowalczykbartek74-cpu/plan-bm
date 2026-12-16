@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-19T14:05:46.797Z",
- "checkedAt": "2026-12-15T03:12:24.411Z",
+ "checkedAt": "2026-12-16T02:16:06.469Z",
  "groups": {
   "MIPIPR3": {
    "odd": [
@@ -1019,6 +1019,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/odwolane-zajecia-z-dr-m-mieczkowska-2/",
+    "title": "Odwołane zajęcia z dr M. Mieczkowską",
+    "ym": "2026-12",
+    "pub": "2026-12-15",
+    "text": "Informujemy, że w dniach 15, 17 i 22 grudnia 2026 r. zajęcia z dr Małgorzatą Mieczkowską są odwołane."
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/10/zmiana-terminu-realizacji-zajec-z-dr-hab-m-drzonkiem-prof-us/",
     "title": "Zmiana terminu realizacji zajęć z dr hab. M. Drzonkiem, prof. US",
     "ym": "2026-10",
@@ -1038,23 +1045,29 @@
     {
      "type": "note",
      "date": "2026-10-14",
-     "post": 0,
-     "niska": true
-    },
-    {
-     "type": "note",
-     "date": "2026-10-15",
      "post": 1,
      "niska": true
     },
     {
      "type": "note",
+     "date": "2026-10-15",
+     "post": 2,
+     "niska": true
+    },
+    {
+     "type": "note",
      "date": "2026-10-21",
+     "post": 1,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2026-12-22",
      "post": 0,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-09T23:31:06.517Z"
+  "updatedAt": "2026-12-16T02:30:34.088Z"
  }
 }
