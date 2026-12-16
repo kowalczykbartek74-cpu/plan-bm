@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-16T02:54:01.266Z",
+ "checkedAt": "2026-12-16T16:07:23.815Z",
  "groups": {
   "PRAWO5": {
    "odd": [
@@ -987,13 +987,6 @@
     "ym": "2026-11",
     "pub": "2026-11-10",
     "text": "Informujemy, że konsultacje mgr K. Dzwonkowskiej w dniu 13.11.2026 r. nie odbędą się i zostają przełożone na dzień 27.11.2026 r. (godz. 15.15-16.45)."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/ssp-v-zmiana-terminu-realizacji-zajec-z-przedmiotu-wina-w-polskim-prawie-karnym-z-dn-13-11-2026-r-mgr-k-dzwonkowska/",
-    "title": "SSP V – zmiana terminu realizacji zajęć z przedmiotu Wina w polskim prawie karnym z dn. 13.11.2026 r. (mgr K. Dzwonkowska)",
-    "ym": "2026-11",
-    "pub": "2026-11-10",
-    "text": "Informujemy, że zajęcia z przedmiotu Wina w polskim prawie karnym z mgr K. Dzwonkowską w dniu 13.11.2026 r. nie odbędą się i zostają przełożone na dzień 27.11.2026 r., godz. 11.45 – 15.00, s. 112-114 al. Piastów 40b"
    }
   ],
   "zmiany": {
@@ -1003,16 +996,6 @@
      "date": "2026-11-13",
      "post": 15,
      "niska": true
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-13",
-     "start": "11:45",
-     "pl": "Wina w polskim prawie karnym - KDW V",
-     "post": 16,
-     "posts": [
-      16
-     ]
     },
     {
      "type": "cancel",
@@ -1039,18 +1022,6 @@
      "date": "2026-11-26",
      "post": 13,
      "niska": true
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-27",
-     "start": "11:45",
-     "end": "15:00",
-     "pl": "Wina w polskim prawie karnym - KDW V",
-     "k": "K",
-     "p": "mgr K. Dzwonkowska",
-     "r": "s. 112-114 al",
-     "post": 16
     },
     {
      "type": "note",
@@ -1163,6 +1134,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-14T22:41:38.059Z"
+  "updatedAt": "2026-12-16T16:12:34.704Z"
  }
 }

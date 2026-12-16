@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "15.12.2026 10:41",
+ "updated": "16.12.2026 13:25",
  "changedAt": "2026-11-27T14:52:53.278Z",
- "checkedAt": "2026-12-16T02:44:46.394Z",
+ "checkedAt": "2026-12-16T15:55:05.359Z",
  "groups": {
   "M140": {
    "odd": [
@@ -312,6 +312,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m140-odrabianie-zajec-mgrem-krzysztofem-heberleinem-w-dniu-12-01-27-r/",
+    "title": "M140- odrabianie zajęć mgrem Krzysztofem Heberleinem w dniu 12.01.27 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-16",
+    "text": "Zajęcia z algebry liniowej, które nie odbyły się 6 października zostaną odrobione 12.01.2027, o godz. 12.00 w sali P-8."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/10/m140-odwolanie-zajec-z-mgrem-krzysztofem-heberleinem-w-dniu-06-10-2026-r/",
     "title": "M140- odwołanie zajęć z mgrem Krzysztofem Heberleinem w dniu 06.10.2026 r.",
     "ym": "2026-10",
@@ -324,10 +331,21 @@
     {
      "type": "note",
      "date": "2026-10-06",
+     "post": 1
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-12",
+     "start": "12:00",
+     "end": "13:30",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "P-8",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-09T18:02:52.214Z"
+  "updatedAt": "2026-12-16T16:09:29.501Z"
  }
 }

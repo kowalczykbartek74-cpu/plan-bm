@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-0cbde4324e87",
+ "wersja": "planynst-d97cfb64a3bd",
  "kierunek": "Finanse i rachunkowość",
  "kierunekEn": "Finance and Accounting",
  "id": "wefiz-fir-2-nst-2025",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-04T05:58:36.152Z",
- "checkedAt": "2026-12-16T02:48:54.738Z",
+ "changedAt": "2026-12-16T16:02:25.144Z",
+ "checkedAt": "2026-12-16T16:02:25.144Z",
  "groups": {
   "F20": {
    "odd": [
@@ -478,6 +478,21 @@
      "d": 5,
      "time": [
       "14:35",
+      "16:15"
+     ],
+     "pl": "Metody wyceny przedsiębiorstw",
+     "k": "LAB",
+     "p": "dr Aurelia Bajerska-Osman",
+     "r": "s. N08c lab Mic.64",
+     "pg": "lab:A",
+     "dates": [
+      "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "14:35",
       "17:05"
      ],
      "pl": "Metody wyceny przedsiębiorstw",
@@ -558,6 +573,21 @@
      "pg": "lab:A",
      "dates": [
       "2026-12-05"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "16:20",
+      "18:00"
+     ],
+     "pl": "Metody wyceny przedsiębiorstw",
+     "k": "LAB",
+     "p": "dr Aurelia Bajerska-Osman",
+     "r": "s. N08c lab Mic.64",
+     "pg": "lab:B",
+     "dates": [
+      "2027-01-09"
      ]
     },
     {
@@ -680,21 +710,6 @@
      "d": 6,
      "time": [
       "10:50",
-      "12:30"
-     ],
-     "pl": "Metody wyceny przedsiębiorstw",
-     "k": "LAB",
-     "p": "dr Aurelia Bajerska-Osman",
-     "r": "s. S0123A Mic.64",
-     "pg": "lab:B",
-     "dates": [
-      "2027-01-10"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "10:50",
       "13:20"
      ],
      "pl": "Sprawozdawczość banków (lab gr. A) M2",
@@ -748,21 +763,6 @@
      "n": "e-zajęcia",
      "dates": [
       "2026-11-15"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "12:35",
-      "14:30"
-     ],
-     "pl": "Metody wyceny przedsiębiorstw",
-     "k": "LAB",
-     "p": "dr Aurelia Bajerska-Osman",
-     "r": "s. S0123A Mic.64",
-     "pg": "lab:A",
-     "dates": [
-      "2027-01-10"
      ]
     },
     {
@@ -1330,6 +1330,21 @@
      "d": 5,
      "time": [
       "14:35",
+      "16:15"
+     ],
+     "pl": "Metody wyceny przedsiębiorstw",
+     "k": "LAB",
+     "p": "dr Aurelia Bajerska-Osman",
+     "r": "s. N08c lab Mic.64",
+     "pg": "lab:A",
+     "dates": [
+      "2027-01-09"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "14:35",
       "17:05"
      ],
      "pl": "Metody wyceny przedsiębiorstw",
@@ -1410,6 +1425,21 @@
      "pg": "lab:A",
      "dates": [
       "2026-12-05"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "16:20",
+      "18:00"
+     ],
+     "pl": "Metody wyceny przedsiębiorstw",
+     "k": "LAB",
+     "p": "dr Aurelia Bajerska-Osman",
+     "r": "s. N08c lab Mic.64",
+     "pg": "lab:B",
+     "dates": [
+      "2027-01-09"
      ]
     },
     {
@@ -1532,21 +1562,6 @@
      "d": 6,
      "time": [
       "10:50",
-      "12:30"
-     ],
-     "pl": "Metody wyceny przedsiębiorstw",
-     "k": "LAB",
-     "p": "dr Aurelia Bajerska-Osman",
-     "r": "s. S0123A Mic.64",
-     "pg": "lab:B",
-     "dates": [
-      "2027-01-10"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "10:50",
       "13:20"
      ],
      "pl": "Sprawozdawczość banków (lab gr. A) M2",
@@ -1600,21 +1615,6 @@
      "n": "e-zajęcia",
      "dates": [
       "2026-11-15"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "12:35",
-      "14:30"
-     ],
-     "pl": "Metody wyceny przedsiębiorstw",
-     "k": "LAB",
-     "p": "dr Aurelia Bajerska-Osman",
-     "r": "s. S0123A Mic.64",
-     "pg": "lab:A",
-     "dates": [
-      "2027-01-10"
      ]
     },
     {
@@ -1864,6 +1864,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-f20-zmiana-terminu-zajec-metody-wyceny-przedsiebiorstw-z-dr-a-bajerska-osman/",
+    "title": "Grupa F20 – Zmiana terminu zajęć „Metody wyceny przedsiębiorstw” z dr A. Bajerską-Osman",
+    "ym": "2026-12",
+    "pub": "2026-12-16",
+    "text": "Informujemy, że laboratoria z przedmiotu „Metody wyceny przedsiębiorstw” z dr Aurelią Bajerską-Osman dla studentów kierunku FiR 2 rok II stopień, studia niestacjonarne (grupa F20), zaplanowane pierwotnie na 10 stycznia 2027 r. , zostały przełożone na: Grupa F20 A – 9 stycznia 2027 r. (sobota), godz. 14.35–16.15 , s. N08C lab Grupa F20 B – 9 stycznia 2027 r. (sobota), godz. 16.20–18.00 , s. N08C lab Prosimy o zapoznanie się z aktualnym harmonogramem."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/odwolanie-zajec-z-mgr-magdalena-kisiel-spychala-w-dniach-18-11-27-11/",
     "title": "Odwołanie zajęć z mgr Magdaleną Kisiel-Spychałą w dniach 18.11- 27.11",
     "ym": "2026-11",
@@ -1881,6 +1888,6 @@
   "zmiany": {
    "F20": []
   },
-  "updatedAt": "2026-11-19T14:14:25.922Z"
+  "updatedAt": "2026-12-16T16:12:05.704Z"
  }
 }
