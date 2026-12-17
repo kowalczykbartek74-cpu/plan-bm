@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:54:22.756Z",
- "checkedAt": "2026-12-16T17:53:22.872Z",
+ "checkedAt": "2026-12-17T11:40:23.053Z",
  "groups": {
   "PSM2": {
    "odd": [
@@ -655,6 +655,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/psm-i-st-ii-r-odwolanie-lektoratu-z-jezyka-angielskiego-dr-p-wahl-prof-us-w-dn-17-12-2026/",
+    "title": "PSM I st. II r. – odwołanie lektoratu z języka angielskiego dr P. Wahl, prof. US w dn. 17.12.2026",
+    "ym": "2026-12",
+    "pub": "2026-12-17",
+    "text": "Informujemy, że lektorat z języka angielskiego (dr P. Wahl, prof. US) w dn. 17.12.2026 nie odbędzie się. Termin odrobienia zajęć zostanie ustalony wkrótce."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/psm-i-st-ii-rok-zaliczenie-z-przedmiotu-teoria-i-praktyka-negocjacji-dr-e-jedrzejewska/",
     "title": "PSM I st. II rok – zaliczenie z przedmiotu Teoria i praktyka negocjacji (dr E. Jędrzejewska)",
     "ym": "2026-12",
@@ -679,6 +686,16 @@
   "zmiany": {
    "PSM2": [
     {
+     "type": "cancel",
+     "date": "2026-12-17",
+     "start": "08:15",
+     "pl": "Język angielski",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
      "type": "extra",
      "kind": "change",
      "date": "2026-12-17",
@@ -688,15 +705,15 @@
      "k": "W",
      "p": "dr hab. W. Bożek, prof. US",
      "r": "s. 119",
-     "post": 1
+     "post": 2
     },
     {
      "type": "note",
      "date": "2026-12-18",
-     "post": 0
+     "post": 1
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:13:13.149Z"
+  "updatedAt": "2026-12-17T11:55:47.695Z"
  }
 }

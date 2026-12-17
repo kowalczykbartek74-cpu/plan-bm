@@ -1,6 +1,6 @@
 {
  "opis": "Stan importu planów (update-plan.mjs --wszystkie). status: ok / bez zmian / czeka na zatwierdzenie / błąd (szczegoly: nowy, zmiana, bez zmian uczelni…). wydzial, zrodlo (adres strony/pliku), wersja (Aktualizacja planu albo data z nazwy pliku). Błąd = w plan/<id>.json zostaje poprzednia wersja.",
- "at": "2026-12-16T17:53:42.505Z",
+ "at": "2026-12-17T11:40:41.076Z",
  "roczniki": [
   {
    "id": "wefiz-af-2-st-2025",
@@ -4517,10 +4517,10 @@
   {
    "id": "wpia-psm-1-st-2024",
    "wydzial": "wpia",
-   "zrodlo": "https://wpia.usz.edu.pl/wp-content/uploads/III-prawo-s%C5%82u%C5%BCb-mundurowych-stacjonarne-I-stopnia.pdf",
-   "wersja": "III-prawo-służb-mundurowych-stacjonarne-I-stopnia.pdf",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://wpia.usz.edu.pl/wp-content/uploads/III-PSM-I-st.-19.pdf",
+   "wersja": "III-PSM-I-st.-19.pdf",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 32,
    "kolejka": {
@@ -4857,10 +4857,10 @@
   {
    "id": "wpia-psm-1-nst-2024",
    "wydzial": "wpia",
-   "zrodlo": "https://wpia.usz.edu.pl/wp-content/uploads/III-NPSM-I-st.-3.pdf",
-   "wersja": "III-NPSM-I-st.-3.pdf",
-   "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "zrodlo": "https://wpia.usz.edu.pl/wp-content/uploads/III-NPSM-I-st.-4.pdf",
+   "wersja": "III-NPSM-I-st.-4.pdf",
+   "status": "ok",
+   "szczegoly": "zmiana",
    "grupy": 1,
    "zajec": 104,
    "kolejka": {
@@ -5045,16 +5045,6 @@
  "log": [
   {
    "at": "2026-12-12T00:22:42.168Z",
-   "id": "wefiz-zarz-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-12T00:22:42.168Z",
-   "id": "wefiz-zarz-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-12T00:22:42.168Z",
    "id": "wefiz-zarz-1-st-2026",
    "blad": "brak odpowiedzi uczelni: plan"
   },
@@ -6040,6 +6030,16 @@
   },
   {
    "at": "2026-12-16T17:53:42.505Z",
+   "id": "wns-pedsp-0-st-2024",
+   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
+  },
+  {
+   "at": "2026-12-17T11:40:41.076Z",
+   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
+   "blad": "brak kierunku undefined w config/kierunki-us.json"
+  },
+  {
+   "at": "2026-12-17T11:40:41.076Z",
    "id": "wns-pedsp-0-st-2024",
    "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
   }

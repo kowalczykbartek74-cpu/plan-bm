@@ -1,7 +1,7 @@
 {
- "source": "https://wpia.usz.edu.pl/wp-content/uploads/III-NPSM-I-st.-3.pdf",
- "wersja": "III-NPSM-I-st.-3.pdf",
- "sha256": "7e9d721c1a8665ff0b97ec6dd89c40a13aaa9eaa228ed403e6a34751ba0e8fa8",
+ "source": "https://wpia.usz.edu.pl/wp-content/uploads/III-NPSM-I-st.-4.pdf",
+ "wersja": "III-NPSM-I-st.-4.pdf",
+ "sha256": "f55dfab115f54d83fe7aa2cbfca15a53e1771587e764fb09d754b707aa63a60a",
  "kierunek": "Prawo służb mundurowych",
  "kierunekEn": "Law for Uniformed Services",
  "id": "wpia-psm-1-nst-2024",
@@ -12,8 +12,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-11-11T09:59:24.706Z",
- "checkedAt": "2026-12-16T17:53:22.872Z",
+ "changedAt": "2026-12-17T11:40:23.053Z",
+ "checkedAt": "2026-12-17T11:40:23.053Z",
  "groups": {
   "PSM3": {
    "odd": [
@@ -515,6 +515,20 @@
      "d": 6,
      "time": [
       "08:15",
+      "10:45"
+     ],
+     "pl": "Przestępczość gospodarcza",
+     "k": "X",
+     "p": "mgr K. Dzwonkowska",
+     "r": "s. 115 al. Piastów 40b",
+     "dates": [
+      "2026-12-20"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
+      "08:15",
       "09:45"
      ],
      "pl": "Typologia broni",
@@ -537,20 +551,6 @@
      "r": "s. 220 Narutowicza",
      "dates": [
       "2026-12-06"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "08:15",
-      "11:30"
-     ],
-     "pl": "Usługi detektywistyczne",
-     "k": "X",
-     "p": "mgr N. Michalska",
-     "r": "s. 115 al. Piastów 40b",
-     "dates": [
-      "2026-12-20"
      ]
     },
     {
@@ -640,6 +640,20 @@
     {
      "d": 6,
      "time": [
+      "11:00",
+      "14:15"
+     ],
+     "pl": "Usługi detektywistyczne",
+     "k": "X",
+     "p": "mgr N. Michalska",
+     "r": "s. 115 al. Piastów 40b",
+     "dates": [
+      "2026-12-20"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
       "11:45",
       "14:15"
      ],
@@ -711,20 +725,6 @@
      "r": "s. 218 Narutowicza",
      "dates": [
       "2026-11-22"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "11:45",
-      "14:15"
-     ],
-     "pl": "Przestępczość gospodarcza",
-     "k": "X",
-     "p": "mgr K. Dzwonkowska",
-     "r": "s. 115 al. Piastów 40b",
-     "dates": [
-      "2026-12-20"
      ]
     },
     {
@@ -1255,6 +1255,20 @@
      "d": 6,
      "time": [
       "08:15",
+      "10:45"
+     ],
+     "pl": "Przestępczość gospodarcza",
+     "k": "X",
+     "p": "mgr K. Dzwonkowska",
+     "r": "s. 115 al. Piastów 40b",
+     "dates": [
+      "2026-12-20"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
+      "08:15",
       "09:45"
      ],
      "pl": "Typologia broni",
@@ -1277,20 +1291,6 @@
      "r": "s. 220 Narutowicza",
      "dates": [
       "2026-12-06"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "08:15",
-      "11:30"
-     ],
-     "pl": "Usługi detektywistyczne",
-     "k": "X",
-     "p": "mgr N. Michalska",
-     "r": "s. 115 al. Piastów 40b",
-     "dates": [
-      "2026-12-20"
      ]
     },
     {
@@ -1380,6 +1380,20 @@
     {
      "d": 6,
      "time": [
+      "11:00",
+      "14:15"
+     ],
+     "pl": "Usługi detektywistyczne",
+     "k": "X",
+     "p": "mgr N. Michalska",
+     "r": "s. 115 al. Piastów 40b",
+     "dates": [
+      "2026-12-20"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
       "11:45",
       "14:15"
      ],
@@ -1451,20 +1465,6 @@
      "r": "s. 218 Narutowicza",
      "dates": [
       "2026-11-22"
-     ]
-    },
-    {
-     "d": 6,
-     "time": [
-      "11:45",
-      "14:15"
-     ],
-     "pl": "Przestępczość gospodarcza",
-     "k": "X",
-     "p": "mgr K. Dzwonkowska",
-     "r": "s. 115 al. Piastów 40b",
-     "dates": [
-      "2026-12-20"
      ]
     },
     {

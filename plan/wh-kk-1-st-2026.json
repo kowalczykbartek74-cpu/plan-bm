@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-16T17:52:14.200Z",
+ "checkedAt": "2026-12-17T11:39:18.716Z",
  "groups": {
   "KK1": {
    "odd": [
@@ -609,6 +609,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-tomasz-szubart-przelozenie-zajec-5/",
+    "title": "dr Tomasz Szubart-przełożenie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-17",
+    "text": "Dzień dobry, informujemy, że pracownik Tomasz Szubart zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Filozofii i Kognitywistyki Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-17 13:30 – – – – Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo kognitywistyka komunikacji stacjonarne pierwszego stopnia 1 kultura logicznego myślenia ćwiczenia – Przyczyna nieobecności delegacja Proponowana treść ogłoszenia dla studentów: Szanowni Państwo, z uwagi na wyjazd Erasmus muszę przełożyć zajęcia. Odrobimy je w styczniu. Pozdrawiam Tomasz Szubart"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/dr-tomasz-szubart-przelozenie-zajec-4/",
     "title": "dr Tomasz Szubart-przełożenie zajęć",
     "ym": "2026-11",
@@ -656,16 +663,16 @@
     {
      "type": "note",
      "date": "2026-10-16",
-     "post": 5
+     "post": 6
     },
     {
      "type": "cancel",
      "date": "2026-11-06",
      "start": "10:00",
      "pl": "Tworzenie stron internetowych",
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
@@ -673,15 +680,15 @@
      "date": "2026-11-06",
      "start": "11:45",
      "pl": "Tworzenie stron internetowych",
-     "post": 3,
+     "post": 4,
      "posts": [
-      3
+      4
      ]
     },
     {
      "type": "note",
      "date": "2026-11-19",
-     "post": 4,
+     "post": 5,
      "niska": true
     },
     {
@@ -689,20 +696,30 @@
      "date": "2026-12-03",
      "start": "13:30",
      "pl": "Kultura logicznego myślenia",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0,
-      1
+      1,
+      2
      ]
     },
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 4,
+     "post": 5,
      "niska": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-17",
+     "start": "13:30",
+     "pl": "Kultura logicznego myślenia",
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-11-27T15:10:18.173Z"
+  "updatedAt": "2026-12-17T11:51:52.584Z"
  }
 }

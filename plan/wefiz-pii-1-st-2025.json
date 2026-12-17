@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "16.12.2026 13:25",
  "changedAt": "2026-12-10T20:46:04.453Z",
- "checkedAt": "2026-12-16T17:44:03.990Z",
+ "checkedAt": "2026-12-17T11:31:06.428Z",
  "groups": {
   "C281": {
    "odd": [
@@ -455,6 +455,13 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c281-48/",
+    "title": "GRUPA C281",
+    "ym": "2026-12",
+    "pub": "2026-12-17",
+    "text": "Dnia 17.12.2026 zostają odwołane zajęcia z języka angielskiego z prof. dr Piotrem Wahlem. Termin odrobienia zajęć zostanie ustalony później."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c281-47/",
     "title": "GRUPA C281",
     "ym": "2026-10",
@@ -474,10 +481,15 @@
      "k": "W",
      "p": "dr hab. prof. US Krzysztof Janasz",
      "r": "s. 523",
+     "post": 1
+    },
+    {
+     "type": "note",
+     "date": "2026-12-17",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:01:49.463Z"
+  "updatedAt": "2026-12-17T11:43:51.097Z"
  }
 }
