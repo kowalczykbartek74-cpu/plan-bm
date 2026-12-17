@@ -1,6 +1,6 @@
 {
  "source": "https://planyzajec-kfz.usz.edu.pl/index.html",
- "wersja": "o4.html 2026-12-11 14:54:16",
+ "wersja": "o4.html 2026-12-17 13:51:29",
  "kierunek": "Wychowanie fizyczne",
  "kierunekEn": "Physical Education",
  "id": "wkfiz-wf-1-nst-2024",
@@ -11,11 +11,25 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-08T16:40:00.610Z",
- "checkedAt": "2026-12-17T11:39:11.235Z",
+ "changedAt": "2026-12-17T12:51:55.257Z",
+ "checkedAt": "2026-12-17T12:51:55.257Z",
  "groups": {
   "WF3": {
    "odd": [
+    {
+     "d": 4,
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
+     "k": "W",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
+     "dates": [
+      "2026-10-23"
+     ],
+     "n": "kod do zajęć zgodnie z wybranym wykładem"
+    },
     {
      "d": 4,
      "time": [
@@ -24,9 +38,21 @@
      ],
      "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
      "k": "W",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
      "dates": [
-      "2026-10-23",
-      "2026-11-06",
+      "2026-11-06"
+     ],
+     "n": "kod do zajęć zgodnie z wybranym wykładem"
+    },
+    {
+     "d": 4,
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
+     "k": "W",
+     "dates": [
       "2026-12-11"
      ],
      "n": "kod do zajęć zgodnie z wybranym wykładem"
@@ -70,6 +96,21 @@
      "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
      "k": "W",
      "dates": [
+      "2026-10-23"
+     ],
+     "n": "kod do zajęć zgodnie z wybranym wykładem"
+    },
+    {
+     "d": 4,
+     "time": [
+      "18:45",
+      "20:15"
+     ],
+     "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
+     "k": "W",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
+     "dates": [
+      "2026-12-11",
       "2027-01-08"
      ],
      "n": "kod do zajęć zgodnie z wybranym wykładem"
@@ -114,6 +155,20 @@
      "r": "s. 201",
      "dates": [
       "2026-10-17"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "08:15",
+      "09:45"
+     ],
+     "pl": "Teoria i metodyka piłki siatkowej",
+     "k": "CW",
+     "p": "mgr Kacper Cieśluk",
+     "r": "hala WKFiZ al.Piastów 40b, bud.7",
+     "dates": [
+      "2027-01-09"
      ]
     },
     {
@@ -483,8 +538,7 @@
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
       "2026-10-18",
-      "2026-10-25",
-      "2027-01-10"
+      "2026-10-25"
      ]
     },
     {
@@ -650,7 +704,20 @@
      "dates": [
       "2026-10-25",
       "2026-11-08",
-      "2026-12-13",
+      "2026-12-13"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
+      "11:45",
+      "15:00"
+     ],
+     "pl": "Język niemiecki (łączony z WPiA)",
+     "k": "CW",
+     "p": "mgr Joanna Paśnicka-Stopa",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
+     "dates": [
       "2027-01-10",
       "2027-01-31"
      ]
@@ -802,13 +869,39 @@
      "d": 4,
      "time": [
       "17:00",
+      "18:30"
+     ],
+     "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
+     "k": "W",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
+     "dates": [
+      "2026-10-23"
+     ],
+     "n": "kod do zajęć zgodnie z wybranym wykładem"
+    },
+    {
+     "d": 4,
+     "time": [
+      "17:00",
       "20:15"
      ],
      "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
      "k": "W",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
      "dates": [
-      "2026-10-23",
-      "2026-11-06",
+      "2026-11-06"
+     ],
+     "n": "kod do zajęć zgodnie z wybranym wykładem"
+    },
+    {
+     "d": 4,
+     "time": [
+      "17:00",
+      "18:30"
+     ],
+     "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
+     "k": "W",
+     "dates": [
       "2026-12-11"
      ],
      "n": "kod do zajęć zgodnie z wybranym wykładem"
@@ -852,6 +945,21 @@
      "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
      "k": "W",
      "dates": [
+      "2026-10-23"
+     ],
+     "n": "kod do zajęć zgodnie z wybranym wykładem"
+    },
+    {
+     "d": 4,
+     "time": [
+      "18:45",
+      "20:15"
+     ],
+     "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
+     "k": "W",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
+     "dates": [
+      "2026-12-11",
       "2027-01-08"
      ],
      "n": "kod do zajęć zgodnie z wybranym wykładem"
@@ -896,6 +1004,20 @@
      "r": "s. 201",
      "dates": [
       "2026-10-17"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "08:15",
+      "09:45"
+     ],
+     "pl": "Teoria i metodyka piłki siatkowej",
+     "k": "CW",
+     "p": "mgr Kacper Cieśluk",
+     "r": "hala WKFiZ al.Piastów 40b, bud.7",
+     "dates": [
+      "2027-01-09"
      ]
     },
     {
@@ -1265,8 +1387,7 @@
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
       "2026-10-18",
-      "2026-10-25",
-      "2027-01-10"
+      "2026-10-25"
      ]
     },
     {
@@ -1432,7 +1553,20 @@
      "dates": [
       "2026-10-25",
       "2026-11-08",
-      "2026-12-13",
+      "2026-12-13"
+     ]
+    },
+    {
+     "d": 6,
+     "time": [
+      "11:45",
+      "15:00"
+     ],
+     "pl": "Język niemiecki (łączony z WPiA)",
+     "k": "CW",
+     "p": "mgr Joanna Paśnicka-Stopa",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
+     "dates": [
       "2027-01-10",
       "2027-01-31"
      ]

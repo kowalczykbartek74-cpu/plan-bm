@@ -1,6 +1,6 @@
 {
  "source": "https://planyzajec-kfz.usz.edu.pl/index.html",
- "wersja": "o6.html 2026-12-11 14:54:16",
+ "wersja": "o6.html 2026-12-17 13:51:29",
  "kierunek": "Wychowanie fizyczne",
  "kierunekEn": "Physical Education",
  "id": "wkfiz-wf-2-nst-2025",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-08T16:40:00.610Z",
- "checkedAt": "2026-12-17T11:39:11.235Z",
+ "changedAt": "2026-12-17T12:51:55.257Z",
+ "checkedAt": "2026-12-17T12:51:55.257Z",
  "groups": {
   "WF2": {
    "odd": [
@@ -39,6 +39,7 @@
      ],
      "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
      "k": "W",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
      "dates": [
       "2027-01-08"
      ],
@@ -69,7 +70,9 @@
      "p": "dr Lila Pławińska-Kopeć",
      "r": "s. 101",
      "dates": [
-      "2026-11-21"
+      "2026-11-21",
+      "2027-01-09",
+      "2027-01-16"
      ]
     },
     {
@@ -83,7 +86,7 @@
      "p": "mgr Paweł Stężała",
      "r": "s. 101",
      "dates": [
-      "2026-12-12"
+      "2026-12-19"
      ]
     },
     {
@@ -157,7 +160,8 @@
      "p": "dr Maciej Zawadzki",
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-19"
      ]
     },
     {
@@ -308,6 +312,20 @@
     {
      "d": 5,
      "time": [
+      "11:45",
+      "13:15"
+     ],
+     "pl": "Rekreacja ruchowa",
+     "k": "CW",
+     "p": "dr Maciej Zawadzki",
+     "r": "s. 101",
+     "dates": [
+      "2026-12-19"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
       "13:30",
       "15:00"
      ],
@@ -323,6 +341,20 @@
       "2026-11-28",
       "2026-12-05",
       "2026-12-12"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "13:30",
+      "15:00"
+     ],
+     "pl": "Dydaktyka przedmiotu w szkole ponadpodstawowej",
+     "k": "LAB",
+     "p": "dr Lila Pławińska-Kopeć",
+     "r": "salka 13, hala WKFiZ",
+     "dates": [
+      "2026-12-19"
      ]
     },
     {
@@ -350,7 +382,6 @@
      "p": "dr Maciej Zawadzki",
      "r": "salka 13, hala WKFiZ",
      "dates": [
-      "2026-12-19",
       "2027-01-30"
      ]
     },
@@ -358,7 +389,7 @@
      "d": 5,
      "time": [
       "15:15",
-      "18:30"
+      "16:45"
      ],
      "pl": "Dydaktyka przedmiotu w szkole ponadpodstawowej",
      "k": "LAB",
@@ -514,8 +545,7 @@
      "p": "dr Maciej Zawadzki",
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
-      "2026-10-11",
-      "2026-12-20"
+      "2026-10-11"
      ]
     },
     {
@@ -571,7 +601,6 @@
      "p": "dr Lila Pławińska-Kopeć",
      "r": "s. 101",
      "dates": [
-      "2026-12-20",
       "2027-01-10"
      ]
     },
@@ -723,6 +752,7 @@
      ],
      "pl": "Wykład z dziedziny nauk humanistycznych lub społecznych",
      "k": "W",
+     "r": "s. 15, budynek 4, Wydział Humanistyczny",
      "dates": [
       "2027-01-08"
      ],
@@ -753,7 +783,9 @@
      "p": "dr Lila Pławińska-Kopeć",
      "r": "s. 101",
      "dates": [
-      "2026-11-21"
+      "2026-11-21",
+      "2027-01-09",
+      "2027-01-16"
      ]
     },
     {
@@ -767,7 +799,7 @@
      "p": "mgr Paweł Stężała",
      "r": "s. 101",
      "dates": [
-      "2026-12-12"
+      "2026-12-19"
      ]
     },
     {
@@ -841,7 +873,8 @@
      "p": "dr Maciej Zawadzki",
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-19"
      ]
     },
     {
@@ -992,6 +1025,20 @@
     {
      "d": 5,
      "time": [
+      "11:45",
+      "13:15"
+     ],
+     "pl": "Rekreacja ruchowa",
+     "k": "CW",
+     "p": "dr Maciej Zawadzki",
+     "r": "s. 101",
+     "dates": [
+      "2026-12-19"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
       "13:30",
       "15:00"
      ],
@@ -1007,6 +1054,20 @@
       "2026-11-28",
       "2026-12-05",
       "2026-12-12"
+     ]
+    },
+    {
+     "d": 5,
+     "time": [
+      "13:30",
+      "15:00"
+     ],
+     "pl": "Dydaktyka przedmiotu w szkole ponadpodstawowej",
+     "k": "LAB",
+     "p": "dr Lila Pławińska-Kopeć",
+     "r": "salka 13, hala WKFiZ",
+     "dates": [
+      "2026-12-19"
      ]
     },
     {
@@ -1034,7 +1095,6 @@
      "p": "dr Maciej Zawadzki",
      "r": "salka 13, hala WKFiZ",
      "dates": [
-      "2026-12-19",
       "2027-01-30"
      ]
     },
@@ -1042,7 +1102,7 @@
      "d": 5,
      "time": [
       "15:15",
-      "18:30"
+      "16:45"
      ],
      "pl": "Dydaktyka przedmiotu w szkole ponadpodstawowej",
      "k": "LAB",
@@ -1198,8 +1258,7 @@
      "p": "dr Maciej Zawadzki",
      "r": "hala WKFiZ al.Piastów 40b, bud.7",
      "dates": [
-      "2026-10-11",
-      "2026-12-20"
+      "2026-10-11"
      ]
     },
     {
@@ -1255,7 +1314,6 @@
      "p": "dr Lila Pławińska-Kopeć",
      "r": "s. 101",
      "dates": [
-      "2026-12-20",
       "2027-01-10"
      ]
     },
