@@ -851,14 +851,14 @@
     "title": "GRUPA C153",
     "ym": "2026-12",
     "pub": "2026-12-18",
-    "text": "Dnia 21.12.2026 zostają odwołane zajęcia z dr hab. Moniką Różycką. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+    "text": "Dnia 21.12.2026 zostają odwołane zajęcia z dr hab. Moniką Różycką. Termin odrobienia zajęć: 22.12.2026 godz. 8:15 sala 003"
    },
    {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c151-53/",
     "title": "GRUPA C151",
     "ym": "2026-12",
     "pub": "2026-12-18",
-    "text": "Dnia 21.12.2026 zostają odwołane zajęcia z dr hab. Moniką Różycką. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+    "text": "Dnia 21.12.2026 zostają odwołane zajęcia z dr hab. Moniką Różycką. Termin odrobienia zajęć: 22.12.2026 godz. 15:15 sala 034"
    },
    {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c151-c152-c153-9/",
@@ -1024,6 +1024,18 @@
     {
      "type": "extra",
      "kind": "makeup",
+     "date": "2026-12-22",
+     "start": "15:15",
+     "end": "16:45",
+     "pl": "Nauka o przedsiębiorstwie",
+     "k": "CW",
+     "p": "dr hab. Monika Różycka",
+     "r": "s. 034",
+     "post": 1
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
      "date": "2027-01-28",
      "start": "10:00",
      "end": "11:30",
@@ -1181,6 +1193,18 @@
      ]
     },
     {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-22",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Nauka o przedsiębiorstwie",
+     "k": "CW",
+     "p": "dr hab. Monika Różycka",
+     "r": "s. 003",
+     "post": 0
+    },
+    {
      "type": "cancel",
      "date": "2026-12-22",
      "start": "8:15",
@@ -1205,6 +1229,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-18T11:15:06.736Z"
+  "updatedAt": "2026-12-18T19:05:11.719Z"
  }
 }

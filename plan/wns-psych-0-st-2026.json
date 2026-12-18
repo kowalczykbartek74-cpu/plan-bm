@@ -1409,6 +1409,20 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/odpracowanie-zaleglych-zajec-z-dr-tomaszem-szubartem-1-rok-psychologia/",
+    "title": "Odpracowanie zaległych zajęć z drem Tomaszem Szubartem, 1 rok, psychologia",
+    "ym": "2026-12",
+    "pub": "2026-12-18",
+    "text": "Zaległe zajęcia z przedmiotu filozofia z elementami logiki, na kier. Psychologia, rok 1, za dzień 7 XII zostaną odpracowane w dniu 22.I.2027 ."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/odwolanie-zajec-z-mgr-marianna-chmiel-22-xii/",
+    "title": "Odwołanie zajęć z mgr Marianną Chmiel (22 XII)",
+    "ym": "2026-12",
+    "pub": "2026-12-18",
+    "text": "Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-22 8:15 2027-01-12 11:45 17H PSYC-SJM.26-12,PSYC-SJM.26-13 Odrobienie zajęć 12.01.2027 w sali 17H w godzinach: – 11:45-13:30 – Grupa 3 – 13:45 – 15:00 – Grupa 2 Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo psychologia stacjonarne jednolite magisterskie 1 psychologia ogólna ćwiczenia – Proponowana treść ogłoszenia dla studentów: Zajęcia z „Psychologii ogólnej” prowadzone na kierunku „Psychologia” w dniu 22.12.2026 r. zostają odwołane. Ćwiczenia zostaną odrobione w dniu: 12.01.2027 r. w sali 17H w godzinach: – 11:45-13:30 – Grupa 3 – 13:45 – 15:00 – Grupa 2"
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/odwolanie-zajec-z-dr-tomaszem-szubartem-7-xii/",
     "title": "Odwołanie zajęć z dr. Tomaszem Szubartem (7 XII)",
     "ym": "2026-12",
@@ -1463,7 +1477,7 @@
     {
      "type": "note",
      "date": "2026-10-19",
-     "post": 4,
+     "post": 6,
      "niska": true
     },
     {
@@ -1472,9 +1486,9 @@
      "start": "10:00",
      "pl": "Psychologia rozwoju człowieka w cyklu życia",
      "moved": true,
-     "post": 2,
+     "post": 4,
      "posts": [
-      2
+      4
      ]
     },
     {
@@ -1483,15 +1497,20 @@
      "start": "11:45",
      "pl": "Psychologia rozwoju człowieka w cyklu życia",
      "moved": true,
-     "post": 2,
+     "post": 4,
      "posts": [
-      2
+      4
      ]
     },
     {
      "type": "note",
      "date": "2026-12-07",
-     "post": 0,
+     "post": 0
+    },
+    {
+     "type": "note",
+     "date": "2026-12-07",
+     "post": 2,
      "niska": true
     },
     {
@@ -1504,7 +1523,7 @@
      "k": "LAB",
      "p": "dr A. Malinowska",
      "r": "s. 12H",
-     "post": 2
+     "post": 4
     },
     {
      "type": "cancel",
@@ -1512,9 +1531,9 @@
      "start": "08:15",
      "pl": "Historia myśli psychologicznej",
      "moved": true,
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -1523,9 +1542,9 @@
      "start": "08:15",
      "pl": "Historia myśli psychologicznej",
      "moved": true,
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -1538,7 +1557,7 @@
      "k": "CW",
      "p": "dr A. Malinowska",
      "r": "s. 12H",
-     "post": 2
+     "post": 4
     },
     {
      "type": "cancel",
@@ -1546,9 +1565,9 @@
      "start": "10:00",
      "pl": "Filozofia z elementami logiki",
      "moved": true,
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
@@ -1557,9 +1576,9 @@
      "start": "11:45",
      "pl": "Filozofia z elementami logiki",
      "moved": true,
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
@@ -1568,9 +1587,9 @@
      "start": "13:30",
      "pl": "Filozofia z elementami logiki",
      "moved": true,
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
@@ -1579,9 +1598,31 @@
      "start": "15:15",
      "pl": "Filozofia z elementami logiki",
      "moved": true,
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
+     "start": "08:15",
+     "pl": "Psychologia ogólna",
+     "moved": true,
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
+     "start": "10:00",
+     "pl": "Psychologia ogólna",
+     "moved": true,
+     "post": 1,
+     "posts": [
+      1
      ]
     },
     {
@@ -1594,7 +1635,7 @@
      "k": "W",
      "p": "dr M. Szcześniak",
      "r": "s. 117",
-     "post": 1
+     "post": 3
     },
     {
      "type": "extra",
@@ -1606,6 +1647,18 @@
      "k": "W",
      "p": "dr M. Szcześniak",
      "r": "s. 117",
+     "post": 3
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-12",
+     "start": "11:45",
+     "end": "13:15",
+     "pl": "Psychologia ogólna",
+     "k": "CW",
+     "p": "mgr M. Chmiel",
+     "r": "s. 17H",
      "post": 1
     },
     {
@@ -1618,7 +1671,7 @@
      "k": "CW",
      "p": "dr T. Szubart",
      "r": "s. 152",
-     "post": 3
+     "post": 5
     },
     {
      "type": "extra",
@@ -1630,7 +1683,7 @@
      "k": "CW",
      "p": "dr T. Szubart",
      "r": "s. 152",
-     "post": 3
+     "post": 5
     },
     {
      "type": "extra",
@@ -1642,10 +1695,10 @@
      "k": "CW",
      "p": "dr T. Szubart",
      "r": "s. 152",
-     "post": 3
+     "post": 5
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:14:05.376Z"
+  "updatedAt": "2026-12-18T19:14:29.983Z"
  }
 }
