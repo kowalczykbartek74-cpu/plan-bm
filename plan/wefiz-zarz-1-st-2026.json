@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "17.12.2026 13:07",
  "changedAt": "2026-12-10T20:46:49.769Z",
- "checkedAt": "2026-12-17T13:55:54.163Z",
+ "checkedAt": "2026-12-18T11:01:43.532Z",
  "groups": {
   "C151": {
    "odd": [
@@ -847,6 +847,20 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c153-39/",
+    "title": "GRUPA C153",
+    "ym": "2026-12",
+    "pub": "2026-12-18",
+    "text": "Dnia 21.12.2026 zostają odwołane zajęcia z dr hab. Moniką Różycką. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c151-53/",
+    "title": "GRUPA C151",
+    "ym": "2026-12",
+    "pub": "2026-12-18",
+    "text": "Dnia 21.12.2026 zostają odwołane zajęcia z dr hab. Moniką Różycką. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c151-c152-c153-9/",
     "title": "GRUPA C151, C152, C153",
     "ym": "2026-12",
@@ -903,9 +917,9 @@
      "date": "2026-10-02",
      "start": "10:00",
      "pl": "Matematyka",
-     "post": 2,
+     "post": 4,
      "posts": [
-      2
+      4
      ]
     },
     {
@@ -914,9 +928,9 @@
      "start": "10:00",
      "pl": "Podstawy finansów",
      "g": "A",
-     "post": 6,
+     "post": 8,
      "posts": [
-      6
+      8
      ]
     },
     {
@@ -925,9 +939,9 @@
      "start": "12:00",
      "pl": "Podstawy finansów",
      "g": "B",
-     "post": 6,
+     "post": 8,
      "posts": [
-      6
+      8
      ]
     },
     {
@@ -940,7 +954,7 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL116lab 151A-",
-     "post": 6
+     "post": 8
     },
     {
      "type": "extra",
@@ -952,16 +966,16 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL116lab",
-     "post": 6
+     "post": 8
     },
     {
      "type": "cancel",
      "date": "2026-11-25",
      "start": "10:00",
      "pl": "Podstawy prawa",
-     "post": 4,
+     "post": 6,
      "posts": [
-      4
+      6
      ]
     },
     {
@@ -969,9 +983,9 @@
      "date": "2026-12-14",
      "start": "10:00",
      "pl": "Nauka o przedsiębiorstwie",
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -984,17 +998,27 @@
      "k": "CW",
      "p": "mgr Krzysztof Heberlein",
      "r": "s. 607",
-     "post": 2,
+     "post": 4,
      "dup": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-21",
+     "start": "10:00",
+     "pl": "Nauka o przedsiębiorstwie",
+     "post": 1,
+     "posts": [
+      1
+     ]
     },
     {
      "type": "cancel",
      "date": "2026-12-22",
      "start": "8:15",
      "pl": "Podstawy finansów",
-     "post": 0,
+     "post": 2,
      "posts": [
-      0
+      2
      ]
     },
     {
@@ -1007,7 +1031,7 @@
      "k": "CW",
      "p": "mgr Krzysztof Heberlein",
      "r": "s. 607",
-     "post": 2
+     "post": 4
     }
    ],
    "C152": [
@@ -1016,9 +1040,9 @@
      "date": "2026-10-02",
      "start": "8:15",
      "pl": "Matematyka",
-     "post": 2,
+     "post": 4,
      "posts": [
-      2
+      4
      ]
     },
     {
@@ -1027,9 +1051,9 @@
      "start": "8:15",
      "pl": "Podstawy finansów",
      "g": "A",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5
+      7
      ]
     },
     {
@@ -1038,9 +1062,9 @@
      "start": "13:45",
      "pl": "Podstawy finansów",
      "g": "B",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5
+      7
      ]
     },
     {
@@ -1053,7 +1077,7 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL323 lab",
-     "post": 5
+     "post": 7
     },
     {
      "type": "extra",
@@ -1065,16 +1089,16 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL 116 lab 152A-",
-     "post": 5
+     "post": 7
     },
     {
      "type": "cancel",
      "date": "2026-12-14",
      "start": "8:15",
      "pl": "Nauka o przedsiębiorstwie",
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
      ]
     },
     {
@@ -1087,7 +1111,7 @@
      "k": "CW",
      "p": "mgr Krzysztof Heberlein",
      "r": "s. 607",
-     "post": 2,
+     "post": 4,
      "dup": true
     },
     {
@@ -1095,9 +1119,9 @@
      "date": "2026-12-22",
      "start": "8:15",
      "pl": "Podstawy finansów",
-     "post": 0,
+     "post": 2,
      "posts": [
-      0
+      2
      ]
     },
     {
@@ -1110,7 +1134,7 @@
      "k": "CW",
      "p": "mgr Krzysztof Heberlein",
      "r": "s. 607",
-     "post": 2
+     "post": 4
     }
    ],
    "C153": [
@@ -1120,9 +1144,9 @@
      "start": "8:15",
      "pl": "Podstawy finansów",
      "g": "B",
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
@@ -1131,9 +1155,9 @@
      "start": "10:00",
      "pl": "Podstawy finansów",
      "g": "A",
-     "post": 3,
+     "post": 5,
      "posts": [
-      3
+      5
      ]
     },
     {
@@ -1141,9 +1165,19 @@
      "date": "2026-12-14",
      "start": "13:45",
      "pl": "Nauka o przedsiębiorstwie",
-     "post": 1,
+     "post": 3,
      "posts": [
-      1
+      3
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-21",
+     "start": "12:00",
+     "pl": "Nauka o przedsiębiorstwie",
+     "post": 0,
+     "posts": [
+      0
      ]
     },
     {
@@ -1151,9 +1185,9 @@
      "date": "2026-12-22",
      "start": "8:15",
      "pl": "Podstawy finansów",
-     "post": 0,
+     "post": 2,
      "posts": [
-      0
+      2
      ]
     },
     {
@@ -1166,11 +1200,11 @@
      "k": "LAB",
      "p": "dr Dominika Kordela",
      "r": "s. SIL 126/127",
-     "post": 3,
+     "post": 5,
      "dup": true
     }
    ]
   },
-  "updatedAt": "2026-12-14T22:30:30.234Z"
+  "updatedAt": "2026-12-18T11:15:06.736Z"
  }
 }

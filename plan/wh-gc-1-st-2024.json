@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-17T14:04:05.662Z",
+ "checkedAt": "2026-12-18T11:09:56.846Z",
  "groups": {
   "GC3": {
    "odd": [
@@ -721,6 +721,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-jolanta-mazurkiewicz-sokolowska-prof-us-odrabianie-wykladu-how-do-meanings-emerge/",
+    "title": "dr hab. Jolanta Mazurkiewicz-Sokołowska, prof. US- odrabianie wykładu How do meanings emerge.",
+    "ym": "2026-12",
+    "pub": "2026-12-18",
+    "text": "Informuję, że pierwszy wykład po przerwie będzie zgodnie z planem 7.01.2027, a wykład odrabiany za 3.12.2026 odbędzie się 14.01.2027 o godz. 10.00. Czyli 14.01. będą dwa: o 10.00 i potem o 17.45. Chodzi o wykład How do meanings emerge. Jolanta Mazurkiewicz-Sokołowska"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-regina-ptak-odwolanie-zajec-14/",
     "title": "mgr Regina Ptak- odwołanie zajęć",
     "ym": "2026-12",
@@ -778,10 +785,10 @@
      "start": "10:00",
      "pl": "Diploma seminar",
      "moved": true,
-     "post": 2,
+     "post": 3,
      "posts": [
-      2,
-      3
+      3,
+      4
      ]
     },
     {
@@ -794,7 +801,7 @@
      "k": "S",
      "p": "dr Anna Łazuka-Banach",
      "r": "s. 120",
-     "post": 2
+     "post": 3
     },
     {
      "type": "extra",
@@ -806,12 +813,12 @@
      "k": "X",
      "p": "dr J. Sypiańska",
      "r": "s. 120",
-     "post": 5
+     "post": 6
     },
     {
      "type": "note",
      "date": "2026-12-10",
-     "post": 5
+     "post": 6
     },
     {
      "type": "cancel",
@@ -819,9 +826,9 @@
      "start": "08:15",
      "pl": "Spanish I",
      "moved": true,
-     "post": 5,
+     "post": 6,
      "posts": [
-      5
+      6
      ]
     },
     {
@@ -829,9 +836,9 @@
      "date": "2026-12-15",
      "start": "15:15",
      "pl": "French I",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -839,13 +846,13 @@
      "date": "2026-12-16",
      "start": "08:15",
      "pl": "French I",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     }
    ]
   },
-  "updatedAt": "2026-12-14T22:37:48.054Z"
+  "updatedAt": "2026-12-18T11:15:54.343Z"
  }
 }

@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "17.12.2026 13:07",
  "changedAt": "2026-12-10T20:46:00.062Z",
- "checkedAt": "2026-12-17T13:55:54.160Z",
+ "checkedAt": "2026-12-18T11:01:43.528Z",
  "groups": {
   "C381": {
    "odd": [
@@ -404,13 +404,6 @@
     "ym": "2026-10",
     "pub": "2026-10-20",
     "text": "Dnia 21.10.2026 zostają odwołane zajęcia z dr Barbarą Czerniachowicz. Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c381-37/",
-    "title": "GRUPA C381",
-    "ym": "2026-10",
-    "pub": "2026-10-20",
-    "text": "Dnia 17.11.2026 o godz. 13:45 w Sali 523 odbędzie się odrabianie zajęć dr hab. prof. US Krzysztofem Janaszem"
    }
   ],
   "zmiany": {
@@ -429,18 +422,6 @@
      "type": "note",
      "date": "2026-10-26",
      "post": 1
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-17",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Zarządzanie projektami w małym przedsiębiorstwie",
-     "k": "W",
-     "p": "dr hab. prof. US Krzysztof Janasz",
-     "r": "s. 523",
-     "post": 3
     },
     {
      "type": "extra",
@@ -489,6 +470,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-14T22:29:52.591Z"
+  "updatedAt": "2026-12-18T11:14:24.680Z"
  }
 }

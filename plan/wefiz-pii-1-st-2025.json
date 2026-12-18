@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "17.12.2026 13:07",
  "changedAt": "2026-12-10T20:46:04.453Z",
- "checkedAt": "2026-12-17T13:55:54.161Z",
+ "checkedAt": "2026-12-18T11:01:43.528Z",
  "groups": {
   "C281": {
    "odd": [
@@ -460,29 +460,10 @@
     "ym": "2026-12",
     "pub": "2026-12-17",
     "text": "Dnia 17.12.2026 zostają odwołane zajęcia z języka angielskiego z prof. dr Piotrem Wahlem. Termin odrobienia zajęć zostanie ustalony później."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c281-47/",
-    "title": "GRUPA C281",
-    "ym": "2026-10",
-    "pub": "2026-10-20",
-    "text": "Dnia 03.11.2026 o godz. 13:45 w Sali 523 odbędzie się odrabianie zajęć dr hab. prof. US Krzysztofem Janaszem"
    }
   ],
   "zmiany": {
    "C281": [
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-03",
-     "start": "13:45",
-     "end": "15:15",
-     "pl": "Zarządzanie strategiczne małą firmą",
-     "k": "W",
-     "p": "dr hab. prof. US Krzysztof Janasz",
-     "r": "s. 523",
-     "post": 1
-    },
     {
      "type": "note",
      "date": "2026-12-17",
@@ -490,6 +471,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-17T11:43:51.097Z"
+  "updatedAt": "2026-12-18T11:14:25.665Z"
  }
 }

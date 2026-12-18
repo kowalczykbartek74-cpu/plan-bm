@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-12T13:45:02.656Z",
- "checkedAt": "2026-12-17T14:04:05.662Z",
+ "checkedAt": "2026-12-18T11:09:56.846Z",
  "groups": {
   "GC2": {
    "odd": [
@@ -759,6 +759,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-jolanta-mazurkiewicz-sokolowska-prof-us-odrabianie-wykladu-how-do-meanings-emerge/",
+    "title": "dr hab. Jolanta Mazurkiewicz-Sokołowska, prof. US- odrabianie wykładu How do meanings emerge.",
+    "ym": "2026-12",
+    "pub": "2026-12-18",
+    "text": "Informuję, że pierwszy wykład po przerwie będzie zgodnie z planem 7.01.2027, a wykład odrabiany za 3.12.2026 odbędzie się 14.01.2027 o godz. 10.00. Czyli 14.01. będą dwa: o 10.00 i potem o 17.45. Chodzi o wykład How do meanings emerge. Jolanta Mazurkiewicz-Sokołowska"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-jolanta-mazurkiewicz-sokolowska-prof-us-odwolanie-wykladu/",
     "title": "dr hab. Jolanta Mazurkiewicz-Sokołowska, prof. US- odwołanie wykładu",
     "ym": "2026-12",
@@ -799,19 +806,19 @@
     {
      "type": "note",
      "date": "2026-10-08",
-     "post": 4,
+     "post": 5,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-29",
-     "post": 3,
+     "post": 4,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 2
+     "post": 3
     },
     {
      "type": "note",
@@ -821,11 +828,29 @@
     },
     {
      "type": "note",
+     "date": "2026-12-03",
+     "post": 1,
+     "niska": true
+    },
+    {
+     "type": "note",
      "date": "2027-01-07",
-     "post": 1
+     "post": 0,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2027-01-07",
+     "post": 2
+    },
+    {
+     "type": "note",
+     "date": "2027-01-14",
+     "post": 0,
+     "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-02T00:03:12.522Z"
+  "updatedAt": "2026-12-18T11:15:54.372Z"
  }
 }

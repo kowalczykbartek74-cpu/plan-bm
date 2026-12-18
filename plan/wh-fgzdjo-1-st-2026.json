@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-30T16:56:08.984Z",
- "checkedAt": "2026-12-17T14:04:05.662Z",
+ "checkedAt": "2026-12-18T11:09:56.846Z",
  "groups": {
   "FGZDJO1": {
    "odd": [
@@ -1365,6 +1365,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-joanna-franek-zaborowska-odrobienie-zajec/",
+    "title": "dr Joanna Franek-Zaborowska- odrobienie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-18",
+    "text": "Dzień dobry, informujemy, że pracownik Joanna Franek-Zaborowska zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Językoznawstwa Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-22 15:15 2026-12-21 15:15 114 FGDJ-SI.26-1-L.1,FGDJ-SI.26-1-L.2 Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia germańska z dodatkowym językiem obcym stacjonarne pierwszego stopnia 1 praktyczna nauka języka niemieckiego – kurs podstawowy 1 (kurs podstawowy 1) laboratorium – Przyczyna nieobecności inne Uzasadnienie Na prośbę studentów 1. roku FGzDJO, grupa 2. , aby zajęcia z wtorku 22.12.2026 r. z godz. 15:15 -16:45 zrealizować w poniedziałek 21.12.2026 r. w godz. 15:15-16:45. Proponowana treść ogłoszenia dla studentów: Zajęcia z PNJN z dn. 22.12.2026 zostaną zrealizowane w dn. 21.12.2026 r."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-joanna-franek-zaborowska-odwolanie-zajec-9/",
     "title": "dr Joanna Franek-Zaborowska- odwołanie zajęć",
     "ym": "2026-12",
@@ -1461,7 +1468,7 @@
     {
      "type": "note",
      "date": "2026-10-07",
-     "post": 12,
+     "post": 13,
      "niska": true
     },
     {
@@ -1474,7 +1481,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 11
+     "post": 12
     },
     {
      "type": "extra",
@@ -1486,7 +1493,7 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 11
+     "post": 12
     },
     {
      "type": "cancel",
@@ -1494,9 +1501,9 @@
      "start": "17:00",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 11,
+     "post": 12,
      "posts": [
-      11
+      12
      ]
     },
     {
@@ -1505,15 +1512,15 @@
      "start": "18:45",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 11,
+     "post": 12,
      "posts": [
-      11
+      12
      ]
     },
     {
      "type": "note",
      "date": "2026-11-19",
-     "post": 7,
+     "post": 8,
      "niska": true
     },
     {
@@ -1526,16 +1533,16 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 4
+     "post": 5
     },
     {
      "type": "cancel",
      "date": "2026-12-08",
      "start": "15:15",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -1548,7 +1555,30 @@
      "k": "LAB",
      "p": "dr Katarzyna Sztandarska",
      "r": "s. 221, bud. 6",
-     "post": 4
+     "post": 5
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2026-12-21",
+     "start": "15:15",
+     "end": "16:45",
+     "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
+     "k": "LAB",
+     "p": "dr Joanna Franek-Zaborowska",
+     "r": "s. 114",
+     "post": 0
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
+     "start": "15:15",
+     "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
     },
     {
      "type": "cancel",
@@ -1556,9 +1586,9 @@
      "start": "17:00",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     },
     {
@@ -1567,13 +1597,13 @@
      "start": "18:45",
      "pl": "Praktyczna nauka języka niemieckiego – kurs podstawowy 1",
      "moved": true,
-     "post": 4,
+     "post": 5,
      "posts": [
-      4
+      5
      ]
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:12:20.141Z"
+  "updatedAt": "2026-12-18T11:15:53.743Z"
  }
 }
