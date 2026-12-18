@@ -1,6 +1,6 @@
 {
  "opis": "Stan importu planów (update-plan.mjs --wszystkie). status: ok / bez zmian / czeka na zatwierdzenie / błąd (szczegoly: nowy, zmiana, bez zmian uczelni…). wydzial, zrodlo (adres strony/pliku), wersja (Aktualizacja planu albo data z nazwy pliku). Błąd = w plan/<id>.json zostaje poprzednia wersja.",
- "at": "2026-12-18T12:31:58.995Z",
+ "at": "2026-12-18T13:51:39.588Z",
  "roczniki": [
   {
    "id": "wefiz-af-2-st-2025",
@@ -558,401 +558,6 @@
  ],
  "log": [
   {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-tir-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-tir-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zarz-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zarz-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zarz-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zarz-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zarz-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zloz-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zoze-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zoze-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-zoze-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wefiz-*",
-   "blad": "brak odpowiedzi: https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wkfiz-*",
-   "blad": "brak odpowiedzi: https://planyzajec-kfz.usz.edu.pl/api/get_schedule.php"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wh-*",
-   "blad": "brak odpowiedzi: https://hum.usz.edu.pl/wp-content/uploads/ARCH-I-i-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-05-XI-2026.xlsx"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wns-*",
-   "blad": "brak odpowiedzi: https://nsp.usz.edu.pl/wp-content/uploads/AK-I-93.pdf"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wnsip-*",
-   "blad": "brak odpowiedzi: https://spr.usz.edu.pl/wp-content/uploads/biol_1-rok-I-st.-akt.-30.10.pdf"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wpia-*",
-   "blad": "brak odpowiedzi: https://wpia.usz.edu.pl/wp-content/uploads/I-SSP-26.pdf"
-  },
-  {
-   "at": "2026-12-13T22:47:57.765Z",
-   "id": "wt-*",
-   "blad": "brak odpowiedzi: https://teo.usz.edu.pl/wp-content/uploads/Plan-TEO-2026-27a.pdf"
-  },
-  {
-   "at": "2026-12-14T22:26:43.039Z",
-   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
-   "blad": "brak kierunku undefined w config/kierunki-us.json"
-  },
-  {
-   "at": "2026-12-14T22:26:43.039Z",
-   "id": "wns-pedsp-0-st-2024",
-   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
-  },
-  {
-   "at": "2026-12-15T01:07:55.038Z",
-   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
-   "blad": "brak kierunku undefined w config/kierunki-us.json"
-  },
-  {
-   "at": "2026-12-15T01:07:55.038Z",
-   "id": "wns-pedsp-0-st-2024",
-   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
-  },
-  {
-   "at": "2026-12-15T03:13:44.626Z",
-   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
-   "blad": "brak kierunku undefined w config/kierunki-us.json"
-  },
-  {
-   "at": "2026-12-15T03:13:44.626Z",
-   "id": "wns-pedsp-0-st-2024",
-   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-af-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-af-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-biwg-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-biwg-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-biwg-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-bm-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-bm-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-bm-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-bm-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-ds-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-ds-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-eaia-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-eaia-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-ek-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-ek-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-ek-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-ek-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-ek-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-fir-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-fir-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-fir-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-fir-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-fir-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-gn-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-gn-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-gn-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-gpi-1-st-2023",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-gpi-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-gpi-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-gpi-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-iie-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-iie-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-iie-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-iwb-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-iwb-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-iwb-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-iwb-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-iwb-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-kipb-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-kipb-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-kipb-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-kipb-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-kipb-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-li-1-st-2023",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-li-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-li-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-li-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-log-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-log-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-log-1-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-log-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-log-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-mbt-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-mkt-2-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-16T01:16:20.770Z",
-   "id": "wefiz-mkt-2-st-2026",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
    "at": "2026-12-16T01:16:20.770Z",
    "id": "wefiz-pii-1-st-2024",
    "blad": "brak odpowiedzi uczelni: plan"
@@ -1554,6 +1159,401 @@
   },
   {
    "at": "2026-12-18T12:31:58.995Z",
+   "id": "wt-*",
+   "blad": "brak odpowiedzi: https://teo.usz.edu.pl/wp-content/uploads/Plan-TEO-2026-27a.pdf"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-af-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-af-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-biwg-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-biwg-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-biwg-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-bm-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-bm-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-bm-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-bm-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-ds-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-ds-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-eaia-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-eaia-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-ek-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-ek-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-ek-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-ek-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-ek-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-fir-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-fir-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-fir-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-fir-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-fir-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-gn-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-gn-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-gn-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-gpi-1-st-2023",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-gpi-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-gpi-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-gpi-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-iie-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-iie-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-iie-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-iwb-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-iwb-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-iwb-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-iwb-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-iwb-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-kipb-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-kipb-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-kipb-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-kipb-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-kipb-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-li-1-st-2023",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-li-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-li-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-li-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-log-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-log-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-log-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-log-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-log-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-mbt-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-mkt-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-mkt-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-pii-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-pii-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-pii-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-rn-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-rn-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-tir-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-tir-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-tir-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zarz-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zarz-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zarz-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zarz-2-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zarz-2-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zloz-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zoze-1-st-2024",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zoze-1-st-2025",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-zoze-1-st-2026",
+   "blad": "brak odpowiedzi uczelni: plan"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wefiz-*",
+   "blad": "brak odpowiedzi: https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wkfiz-*",
+   "blad": "brak odpowiedzi: https://planyzajec-kfz.usz.edu.pl/api/get_schedule.php"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wh-*",
+   "blad": "brak odpowiedzi: https://hum.usz.edu.pl/wp-content/uploads/ARCH-I-i-II-st.-plan-zajec-semestr-zimowy-2026_2027-zm.-05-XI-2026.xlsx"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wns-*",
+   "blad": "brak odpowiedzi: https://nsp.usz.edu.pl/wp-content/uploads/AK-I-93.pdf"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wnsip-*",
+   "blad": "brak odpowiedzi: https://spr.usz.edu.pl/wp-content/uploads/biol_1-rok-I-st.-akt.-30.10.pdf"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
+   "id": "wpia-*",
+   "blad": "brak odpowiedzi: https://wpia.usz.edu.pl/wp-content/uploads/I-SSP-26.pdf"
+  },
+  {
+   "at": "2026-12-18T13:51:39.588Z",
    "id": "wt-*",
    "blad": "brak odpowiedzi: https://teo.usz.edu.pl/wp-content/uploads/Plan-TEO-2026-27a.pdf"
   }
