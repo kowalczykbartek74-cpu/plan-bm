@@ -1,11 +1,11 @@
 {
  "opis": "Stan importu planów (update-plan.mjs --wszystkie). status: ok / bez zmian / czeka na zatwierdzenie / błąd (szczegoly: nowy, zmiana, bez zmian uczelni…). wydzial, zrodlo (adres strony/pliku), wersja (Aktualizacja planu albo data z nazwy pliku). Błąd = w plan/<id>.json zostaje poprzednia wersja.",
- "at": "2026-12-21T13:02:15.873Z",
+ "at": "2026-12-21T14:45:24.258Z",
  "roczniki": [
   {
    "id": "wefiz-af-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -15,7 +15,7 @@
   {
    "id": "wefiz-af-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -25,7 +25,7 @@
   {
    "id": "wefiz-biwg-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -35,7 +35,7 @@
   {
    "id": "wefiz-biwg-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -45,7 +45,7 @@
   {
    "id": "wefiz-biwg-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -55,7 +55,7 @@
   {
    "id": "wefiz-bm-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -65,7 +65,7 @@
   {
    "id": "wefiz-bm-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -75,7 +75,7 @@
   {
    "id": "wefiz-bm-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -85,7 +85,7 @@
   {
    "id": "wefiz-bm-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -95,7 +95,7 @@
   {
    "id": "wefiz-ds-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -105,7 +105,7 @@
   {
    "id": "wefiz-ds-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -115,7 +115,7 @@
   {
    "id": "wefiz-eaia-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -125,7 +125,7 @@
   {
    "id": "wefiz-eaia-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -135,7 +135,7 @@
   {
    "id": "wefiz-ek-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -145,7 +145,7 @@
   {
    "id": "wefiz-ek-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -155,7 +155,7 @@
   {
    "id": "wefiz-ek-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -165,7 +165,7 @@
   {
    "id": "wefiz-ek-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -175,7 +175,7 @@
   {
    "id": "wefiz-ek-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -185,7 +185,7 @@
   {
    "id": "wefiz-fir-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -195,7 +195,7 @@
   {
    "id": "wefiz-fir-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -205,7 +205,7 @@
   {
    "id": "wefiz-fir-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -215,7 +215,7 @@
   {
    "id": "wefiz-fir-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -225,7 +225,7 @@
   {
    "id": "wefiz-fir-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -235,7 +235,7 @@
   {
    "id": "wefiz-gn-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -245,7 +245,7 @@
   {
    "id": "wefiz-gn-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -255,7 +255,7 @@
   {
    "id": "wefiz-gn-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -265,7 +265,7 @@
   {
    "id": "wefiz-gpi-1-st-2023",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -275,7 +275,7 @@
   {
    "id": "wefiz-gpi-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -285,7 +285,7 @@
   {
    "id": "wefiz-gpi-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -295,7 +295,7 @@
   {
    "id": "wefiz-gpi-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -305,7 +305,7 @@
   {
    "id": "wefiz-iie-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -315,7 +315,7 @@
   {
    "id": "wefiz-iie-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -325,7 +325,7 @@
   {
    "id": "wefiz-iie-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -335,7 +335,7 @@
   {
    "id": "wefiz-iwb-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -345,7 +345,7 @@
   {
    "id": "wefiz-iwb-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -355,7 +355,7 @@
   {
    "id": "wefiz-iwb-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -365,7 +365,7 @@
   {
    "id": "wefiz-iwb-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -375,7 +375,7 @@
   {
    "id": "wefiz-iwb-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -385,7 +385,7 @@
   {
    "id": "wefiz-kipb-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -395,7 +395,7 @@
   {
    "id": "wefiz-kipb-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -405,7 +405,7 @@
   {
    "id": "wefiz-kipb-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -415,7 +415,7 @@
   {
    "id": "wefiz-kipb-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -425,7 +425,7 @@
   {
    "id": "wefiz-kipb-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -435,7 +435,7 @@
   {
    "id": "wefiz-li-1-st-2023",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -445,7 +445,7 @@
   {
    "id": "wefiz-li-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -455,7 +455,7 @@
   {
    "id": "wefiz-li-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -465,7 +465,7 @@
   {
    "id": "wefiz-li-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -475,7 +475,7 @@
   {
    "id": "wefiz-log-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -485,7 +485,7 @@
   {
    "id": "wefiz-log-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -495,7 +495,7 @@
   {
    "id": "wefiz-log-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -505,7 +505,7 @@
   {
    "id": "wefiz-log-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -515,7 +515,7 @@
   {
    "id": "wefiz-log-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -525,7 +525,7 @@
   {
    "id": "wefiz-mbt-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -535,7 +535,7 @@
   {
    "id": "wefiz-mkt-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -545,7 +545,7 @@
   {
    "id": "wefiz-mkt-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -555,7 +555,7 @@
   {
    "id": "wefiz-pii-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -565,7 +565,7 @@
   {
    "id": "wefiz-pii-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -575,7 +575,7 @@
   {
    "id": "wefiz-pii-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -585,7 +585,7 @@
   {
    "id": "wefiz-rn-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -595,7 +595,7 @@
   {
    "id": "wefiz-rn-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -605,7 +605,7 @@
   {
    "id": "wefiz-tir-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -615,7 +615,7 @@
   {
    "id": "wefiz-tir-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -625,7 +625,7 @@
   {
    "id": "wefiz-tir-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -634,8 +634,8 @@
   },
   {
    "id": "wefiz-zarz-1-st-2024",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -645,7 +645,7 @@
   {
    "id": "wefiz-zarz-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -654,8 +654,8 @@
   },
   {
    "id": "wefiz-zarz-1-st-2026",
-   "status": "ok",
-   "szczegoly": "zmiana",
+   "status": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -665,7 +665,7 @@
   {
    "id": "wefiz-zarz-2-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -675,7 +675,7 @@
   {
    "id": "wefiz-zarz-2-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -685,7 +685,7 @@
   {
    "id": "wefiz-zloz-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -695,7 +695,7 @@
   {
    "id": "wefiz-zoze-1-st-2024",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -705,7 +705,7 @@
   {
    "id": "wefiz-zoze-1-st-2025",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -715,7 +715,7 @@
   {
    "id": "wefiz-zoze-1-st-2026",
    "status": "bez zmian",
-   "szczegoly": "bez zmian",
+   "szczegoly": "bez zmian uczelni",
    "wydzial": "wefiz",
    "zrodlo": "https://planyzajec-efz.usz.edu.pl/",
    "wersja": "21.12.2026 08:07",
@@ -5045,16 +5045,6 @@
  "log": [
   {
    "at": "2026-12-18T13:51:39.588Z",
-   "id": "wefiz-log-1-st-2024",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-18T13:51:39.588Z",
-   "id": "wefiz-log-1-st-2025",
-   "blad": "brak odpowiedzi uczelni: plan"
-  },
-  {
-   "at": "2026-12-18T13:51:39.588Z",
    "id": "wefiz-log-1-st-2026",
    "blad": "brak odpowiedzi uczelni: plan"
   },
@@ -6040,6 +6030,16 @@
   },
   {
    "at": "2026-12-21T13:02:15.873Z",
+   "id": "wns-pedsp-0-st-2024",
+   "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
+  },
+  {
+   "at": "2026-12-21T14:45:24.258Z",
+   "id": "wh-nst-FH-Ist.-niestacjonarne-plan-zajec-semestr-zimowy-2026_2027-zm.-02-XII-2026.xlsx",
+   "blad": "brak kierunku undefined w config/kierunki-us.json"
+  },
+  {
+   "at": "2026-12-21T14:45:24.258Z",
    "id": "wns-pedsp-0-st-2024",
    "blad": "Liczba zajęć spadła z 26 do 18 (o ponad 30%). Zostaje poprzednia wersja."
   }

@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "21.12.2026 08:07",
  "changedAt": "2026-11-20T13:54:44.346Z",
- "checkedAt": "2026-12-21T12:46:59.398Z",
+ "checkedAt": "2026-12-21T14:35:46.613Z",
  "groups": {
   "M100": {
    "odd": [
@@ -399,6 +399,20 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m100-odwolanie-zajec-z-prof-malgorzata-latuszynska-w-dniu-27-01-2027-r/",
+    "title": "M100- odwołanie zajęć z prof. Małgorzata Łatuszyńską w dniu 27.01.2027 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-21",
+    "text": "Wykład i ćwiczenia z przedmiotu „Zarządzanie procesami biznesowymi” ” prowadzone przez dr hab. Małgorzatę Łatuszyńska, prof. US w dniu 27.01.2027r. zostają odwołane. Termin odrobienia zajęć: 25.01.2027: – wykład -godz. 8:15, s.0104 – ćwiczenia – godz. 10.00, s. 0104."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m100-odwolanie-zajec-z-prof-malgorzata-latuszynska-w-dniu-13-01-2027-r/",
+    "title": "M100- odwołanie zajęć z prof. Małgorzata Łatuszyńską w dniu 13.01.2027 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-21",
+    "text": "Wykład i ćwiczenia z przedmiotu „Zarządzanie procesami biznesowymi” prowadzone przez dr hab. Małgorzatę Łatuszyńska, prof. US w dniu 13.01.2027r. zostają odwołane. Termin odrobienia zajęć: 22.01.2027: – wykład -godz. 8:15, s.04/05 – ćwiczenia – godz. 10.00, s. 04/05."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/10/m100-odwolanie-zajec-z-mgrem-inz-michalem-gracelem-w-dniu-23-10-2026-r/",
     "title": "M100- odwołanie zajęć z mgrem inż. Michałem Gracelem w dniu 23.10.2026 r.",
     "ym": "2026-10",
@@ -411,10 +425,74 @@
     {
      "type": "note",
      "date": "2026-10-23",
+     "post": 2
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-13",
+     "start": "10:00",
+     "pl": "Zarządzanie procesami biznesowymi",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-13",
+     "start": "12:00",
+     "pl": "Zarządzanie procesami biznesowymi",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-22",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Zarządzanie procesami biznesowymi",
+     "k": "X",
+     "p": "dr hab. prof. US Małgorzata Łatuszyńska",
+     "r": "s. 04/05 –",
+     "post": 1
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-25",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Zarządzanie procesami biznesowymi",
+     "k": "X",
+     "p": "dr hab. prof. US Małgorzata Łatuszyńska",
+     "r": "s. 0104 –",
      "post": 0
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-27",
+     "start": "10:00",
+     "pl": "Zarządzanie procesami biznesowymi",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-27",
+     "start": "12:00",
+     "pl": "Zarządzanie procesami biznesowymi",
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-11-09T18:01:58.868Z"
+  "updatedAt": "2026-12-21T14:45:57.998Z"
  }
 }
