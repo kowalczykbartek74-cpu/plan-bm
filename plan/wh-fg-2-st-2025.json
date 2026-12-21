@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-12-14T22:24:40.309Z",
- "checkedAt": "2026-12-20T11:56:12.680Z",
+ "checkedAt": "2026-12-21T13:00:40.635Z",
  "groups": {
   "FG2": {
    "odd": [
@@ -737,6 +737,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-dr-hab-mazurkiewicz-sokolowska-jolanta-odwolanie-zajec-2/",
+    "title": "dr hab., dr hab. Mazurkiewicz-Sokołowska Jolanta – odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-21",
+    "text": "Dzień dobry, informujemy, że pracownik Jolanta Mazurkiewicz-Sokołowska zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Językoznawstwa Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-22 9:00 2027-01-12 9:00 do ustalenia – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filologia germańska stacjonarne drugiego stopnia 2 Emotionen in der Sprache (emocje w języku) laboratorium – Przyczyna nieobecności inne Uzasadnienie okoliczności losowe Proponowana treść ogłoszenia dla studentów: Zajęcia zostaną odrobione w termiach wtorkowych w styczniu o godz. 9:00: w dniach: 12, 01, 19.01 i 26.01.2027"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-hab-jolanta-mazurkiewicz-sokolowska-prof-us-odrabianie-wykladu-how-do-meanings-emerge/",
     "title": "dr hab. Jolanta Mazurkiewicz-Sokołowska, prof. US- odrabianie wykładu How do meanings emerge.",
     "ym": "2026-12",
@@ -819,13 +826,13 @@
     {
      "type": "note",
      "date": "2026-10-14",
-     "post": 10,
+     "post": 11,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-10-21",
-     "post": 10,
+     "post": 11,
      "niska": true
     },
     {
@@ -834,10 +841,15 @@
      "start": "10:00",
      "pl": "Warsztaty badawcze do wyboru: językoznawstwo (Emotionen in der Sprache ;Emocje w języku) dr hab.",
      "moved": true,
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
+    },
+    {
+     "type": "note",
+     "date": "2026-12-22",
+     "post": 0
     },
     {
      "type": "extra",
@@ -849,10 +861,10 @@
      "k": "LAB",
      "p": "prof. US Jolanta Mazurkiewicz-Sokołowska",
      "r": "do ustalenia",
-     "post": 1
+     "post": 2
     }
    ]
   },
-  "updatedAt": "2026-12-18T11:15:53.620Z"
+  "updatedAt": "2026-12-21T13:13:35.010Z"
  }
 }

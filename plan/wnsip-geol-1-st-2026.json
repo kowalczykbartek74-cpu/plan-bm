@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-12-07T17:00:47.678Z",
- "checkedAt": "2026-12-20T11:57:00.119Z",
+ "checkedAt": "2026-12-21T13:01:33.708Z",
  "groups": {
   "GEOL1": {
    "odd": [
@@ -691,6 +691,13 @@
   "source": "https://dos.usz.edu.pl/waska/zajecia-waska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/zajecia-z-geologii-w-i-lb-gr-2-przeniesione-z-dn-22-12-geografia-i-st-1-rok/",
+    "title": "Zajęcia z geologii (w i lb gr.2) przeniesione z dn. 22.12. – Geografia I st. 1 rok",
+    "ym": "2026-12",
+    "pub": "2026-12-21",
+    "text": "Geologia [lb] gr. L2 zajęcia przeniesione z 22.12. na 26.01.2027. godz. 08:15 s. 218 M16a Geologia [w] zajęcia przeniesione z 22.12. na 19.01.2027. godz. 10:50 s. 218 M16a. Zajęcia zostały przeniesione na wniosek studentów."
+   },
+   {
     "url": "https://dos.usz.edu.pl/waska/zajecia-waska/2026/12/geologia-1-rok-i-st-zmiana-terminu-zajec-z-dr-hab-d-zawadzkim/",
     "title": "Geologia 1 rok I st.-zmiana terminu zajęć z dr hab. D. Zawadzkim",
     "ym": "2026-12",
@@ -712,9 +719,9 @@
      "date": "2026-11-04",
      "start": "14:20",
      "pl": "Chemia",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -727,7 +734,7 @@
      "k": "W",
      "p": "dr hab. D. Zawadzki",
      "r": "s. 218 M16a",
-     "post": 0
+     "post": 1
     },
     {
      "type": "cancel",
@@ -735,9 +742,9 @@
      "start": "12:35",
      "pl": "Geologia fizyczna z elementami planisekcji",
      "moved": true,
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -745,13 +752,35 @@
      "date": "2026-12-23",
      "start": "12:45",
      "pl": "Geologia fizyczna z elementami planisekcji",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-19",
+     "start": "10:50",
+     "end": "12:20",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "s. 218 M16a",
+     "post": 0
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-26",
+     "start": "8:15",
+     "end": "9:45",
+     "pl": "Odrabianie zajęć",
+     "k": "X",
+     "r": "s. 218 M16a",
+     "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-04T14:50:39.881Z"
+  "updatedAt": "2026-12-21T13:17:42.574Z"
  }
 }

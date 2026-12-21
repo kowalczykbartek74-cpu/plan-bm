@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-12-10T20:57:28.461Z",
- "checkedAt": "2026-12-20T11:57:16.528Z",
+ "checkedAt": "2026-12-21T13:01:53.648Z",
  "groups": {
   "PRAWO3": {
    "odd": [
@@ -2719,6 +2719,13 @@
   "source": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/ssp-iii-rok-odwolanie-konsultacji-prof-dr-hab-h-paluszkiewicz-w-dniu-07-01-2027-r/",
+    "title": "SSP III rok odwołanie konsultacji prof. dr hab. H. Paluszkiewicz w dniu 07.01.2027 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-21",
+    "text": "Informujemy, że konsultacje prof. dr hab. H. Paluszkiewicz w dniu 07.01.2027 r. nie odbędą się."
+   },
+   {
     "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/12/odwolany-dyzur-dydaktyczny-dra-hab-w-staszewskiego-prof-us-w-dn-17-12-2026-r/",
     "title": "Odwołany dyżur dydaktyczny dra hab. W. Staszewskiego, prof. US w dn. 17.12.2026 r.",
     "ym": "2026-12",
@@ -2843,21 +2850,21 @@
     {
      "type": "note",
      "date": "2026-11-12",
-     "post": 12
+     "post": 13
     },
     {
      "type": "note",
      "date": "2026-11-24",
-     "post": 14
+     "post": 15
     },
     {
      "type": "cancel",
      "date": "2026-11-24",
      "start": "14:30",
      "pl": "Prawo gospodarcze publiczne",
-     "post": 11,
+     "post": 12,
      "posts": [
-      11
+      12
      ]
     },
     {
@@ -2865,20 +2872,20 @@
      "date": "2026-11-24",
      "start": "16:15",
      "pl": "Postępowanie administracyjne i sądowoadministracyjne",
-     "post": 11,
+     "post": 12,
      "posts": [
-      11
+      12
      ]
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 10
+     "post": 11
     },
     {
      "type": "note",
      "date": "2026-11-26",
-     "post": 16,
+     "post": 17,
      "niska": true
     },
     {
@@ -2891,12 +2898,12 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 220",
-     "post": 11
+     "post": 12
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 16,
+     "post": 17,
      "niska": true
     },
     {
@@ -2904,9 +2911,9 @@
      "date": "2026-12-07",
      "start": "13:30",
      "pl": "Prawo cywilne - zobowiązania I",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
@@ -2914,9 +2921,9 @@
      "date": "2026-12-07",
      "start": "15:15",
      "pl": "Prawo cywilne - zobowiązania I",
-     "post": 8,
+     "post": 9,
      "posts": [
-      8
+      9
      ]
     },
     {
@@ -2928,7 +2935,7 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr I. Mycko-Katner, dr S. Słotwiński",
-     "post": 8
+     "post": 9
     },
     {
      "type": "extra",
@@ -2940,7 +2947,7 @@
      "k": "CW",
      "p": "dr I. Mycko-Katner, dr S. Słotwiński",
      "r": "s. 201",
-     "post": 8
+     "post": 9
     },
     {
      "type": "extra",
@@ -2952,37 +2959,47 @@
      "k": "X",
      "p": "mgr W. Szczap",
      "r": "s. 201",
-     "post": 11
+     "post": 12
     },
     {
      "type": "note",
      "date": "2026-12-14",
-     "post": 4
+     "post": 5
     },
     {
      "type": "note",
      "date": "2026-12-14",
-     "post": 5,
+     "post": 6,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-14",
-     "post": 6
+     "post": 7
     },
     {
      "type": "note",
      "date": "2026-12-16",
-     "post": 3
+     "post": 4
     },
     {
      "type": "cancel",
      "date": "2026-12-16",
      "start": "17:00",
      "pl": "17.00",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-07",
+     "start": "11:45",
+     "pl": "Postępowanie karne I",
+     "post": 0,
+     "posts": [
+      0
      ]
     },
     {
@@ -2994,10 +3011,10 @@
      "pl": "Prawo cywilne - zobowiązania I",
      "k": "CW",
      "p": "dr A. Tomczyk",
-     "post": 15
+     "post": 16
     }
    ]
   },
-  "updatedAt": "2026-12-16T02:32:35.249Z"
+  "updatedAt": "2026-12-21T13:17:43.026Z"
  }
 }

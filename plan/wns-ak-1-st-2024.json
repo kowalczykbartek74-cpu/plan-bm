@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:36:16.379Z",
- "checkedAt": "2026-12-20T11:56:13.573Z",
+ "checkedAt": "2026-12-21T13:00:41.364Z",
  "groups": {
   "AK3": {
    "odd": [
@@ -583,6 +583,13 @@
   "source": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/12/odwolane-zajecia-z-dr-hab-m-chutoranskim-prof-us/",
+    "title": "Odwołane zajęcia z dr hab. M. Chutorańskim, prof. US",
+    "ym": "2026-12",
+    "pub": "2026-12-21",
+    "text": "Odwołane zajęcia z dr hab. M. Chutorańskim, prof. US — Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-21 13:30 2027-01-18 15:15 44 (Ogińskiego) – Odrobienie zajęć Podaję terminy do odrobienia zajęć Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo animacja kultury stacjonarne pierwszego stopnia 3 warsztaty z humanistyki zaangażowanej ćwiczenia – Przyczyna nieobecności inne Uzasadnienie Uroczystości pogrzebowe członka rodziny. Proponowana treść ogłoszenia dla studentów: Informuję, studentów kierunku Animacja Kultury 3 rok, że zajęcia z M. Chutorańskim: Warsztaty z humanistyki zaangażowanej z dnia 21.12.2026 zostają przełożone na dzień 18.02.2027 na godzinę 15.15 (sala 44 Ogińskiego)"
+   },
+   {
     "url": "https://dos.usz.edu.pl/krakowska/zajecia-krakowska/2026/11/zmiana-terminu-zajec-z-dr-a-makowska/",
     "title": "Zmiana terminu zajęć z dr A. Makowską",
     "ym": "2026-11",
@@ -595,10 +602,33 @@
     {
      "type": "note",
      "date": "2026-11-24",
+     "post": 1
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-21",
+     "start": "13:30",
+     "pl": "Przedmiot do wyboru V:Warsztaty z humanistyki zaangażowanej",
+     "moved": true,
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-18",
+     "start": "15:15",
+     "end": "16:45",
+     "pl": "Przedmiot do wyboru V:Warsztaty z humanistyki zaangażowanej",
+     "k": "CW",
+     "p": "dr hab. M. Chutorański, prof. US",
+     "r": "s. 44 (Ogińskiego)",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-11-25T15:43:38.457Z"
+  "updatedAt": "2026-12-21T13:15:38.169Z"
  }
 }
