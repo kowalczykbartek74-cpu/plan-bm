@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:35:19.164Z",
- "checkedAt": "2026-12-21T16:38:21.145Z",
+ "checkedAt": "2026-12-22T12:43:45.094Z",
  "groups": {
   "FILO1": {
    "odd": [
@@ -513,6 +513,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-tomasz-szubart-odwolanie-zajec-7/",
+    "title": "dr Tomasz Szubart-odwołanie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-22",
+    "text": "Dzień dobry, informujemy, że pracownik Tomasz Szubart zatwierdził i wysłał formularz dotyczący nieobecności w pracy. Poniżej szczegóły: Jednostka zatrudnienia: Instytut Filozofii i Kognitywistyki Sekcja kształcenia wg jednostki zatrudnienia: Sekcja ds. Kształcenia Wydziału Humanistycznego Sekcja kształcenia wg realizacji przedmiotu : Sekcja ds. Kształcenia Wydziału Humanistycznego Typ zgłoszenia: Przełożenie zajęć lub zastępstwo Poniżej szczegóły dotyczące przedmiotów i proponowanych rozwiązań: Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 1 2026-12-22 10:00 – – – KK-SI.25-2-PW1.1 Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo kognitywistyka komunikacji stacjonarne pierwszego stopnia 2 wprowadzenie do ewolucji kulturowej wykład – Przyczyna nieobecności wyjazd służbowy Proponowana treść ogłoszenia dla studentów: Szanowni Państwo, W związku z ustaleniami dzisiejsze zajęcia są przełożone na styczeń. Pozdrawiam, Tomasz Szubart Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 2 2026-12-22 13:30 – – – FILO-SI.26-11 Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filozofia stacjonarne pierwszego stopnia 1 kultura logicznego myślenia ćwiczenia – Przyczyna nieobecności wyjazd służbowy Proponowana treść ogłoszenia dla studentów: Szanowni Państwo, Zgodnie z ustaleniami dzisiejsze zajęcia są przełożone na styczeń. Pozdrawiam Tomasz Szubart Lp. Z dnia Z godziny Na dzień Na godzinę Numer sali Numer grupy Forma realizacji przepadających zajęć 3 2026-12-22 15:15 – – – – Odrobienie zajęć Termin odrobienia zajęć zostanie ustalony w porozumieniu ze studentami i przekazany do sekcji ds. kształcenia w ciągu tygodnia od ustania przyczyny nieobecności w pracy Kierunek studiów Forma studiów Stopień studiów Rok studiów Przedmiot Forma zajęć Proponowane zastępstwo filozofia stacjonarne drugiego stopnia 1 seminarium dyplomowe seminarium – Przyczyna nieobecności wyjazd służbowy Proponowana treść ogłoszenia dla studentów: Szanowni Państwo, zgodnie z ustaleniami dzisiejsze zajęcia są przełożone na styczeń. Pozdrawiam Tomasz Szubart"
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/dr-tomasz-szubart-odwolanie-zajec-6/",
     "title": "dr Tomasz Szubart- odwołanie zajęć",
     "ym": "2026-12",
@@ -563,26 +570,36 @@
      "start": "13:30",
      "pl": "Kultura logicznego myślenia",
      "moved": true,
-     "post": 2,
+     "post": 3,
      "posts": [
-      2
+      3
      ]
     },
     {
      "type": "note",
      "date": "2026-12-02",
-     "post": 1,
+     "post": 2,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-12-03",
-     "post": 1,
+     "post": 2,
      "niska": true
     },
     {
      "type": "cancel",
      "date": "2026-12-15",
+     "start": "13:30",
+     "pl": "Kultura logicznego myślenia",
+     "post": 1,
+     "posts": [
+      1
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
      "start": "13:30",
      "pl": "Kultura logicznego myślenia",
      "post": 0,
@@ -600,10 +617,10 @@
      "k": "CW",
      "p": "dr Tomasz Szubart",
      "r": "s. 90",
-     "post": 2
+     "post": 3
     }
    ]
   },
-  "updatedAt": "2026-12-16T02:28:39.672Z"
+  "updatedAt": "2026-12-22T12:49:43.980Z"
  }
 }

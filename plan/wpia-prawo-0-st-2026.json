@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-09T22:38:26.852Z",
- "checkedAt": "2026-12-21T16:39:32.547Z",
+ "checkedAt": "2026-12-22T12:44:45.600Z",
  "groups": {
   "PRAWO1": {
    "odd": [
@@ -3843,13 +3843,6 @@
     "ym": "2026-11",
     "pub": "2026-11-17",
     "text": "Informujemy, że seminarium dyplomowe dnia 3.12.2026 r. nie odbędzie się. Zostaje przeniesione na 26.11.2026 r., godz. 13.30, sala 117."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/narutowicza/zajecia-narutowicza/2026/11/ssp-i-gr-10-odwolanie-warsztatu-z-przedmiotu-organizacja-czasu-i-efektywna-nauka-w-dniu-16-11-2026-r/",
-    "title": "SSP I (gr.10) – odwołanie warsztatu z przedmiotu Organizacja czasu i efektywna nauka w dniu 16.11.2026 r.",
-    "ym": "2026-11",
-    "pub": "2026-11-16",
-    "text": "Informujemy, że warsztat z przedmiotu Organizacja czasu i efektywna nauka (gr. 10) z w dniu 16.11.2026 r. nie odbędzie się. Termin odrobienia zajęć zostanie podany do wiadomości wkrótce."
    }
   ],
   "zmiany": {
@@ -3872,16 +3865,6 @@
      "post": 4,
      "posts": [
       4
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-11-16",
-     "start": "08:15",
-     "pl": "Organizacja czasu i efektywna nauka",
-     "post": 14,
-     "posts": [
-      14
      ]
     },
     {
@@ -4050,6 +4033,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-17T19:52:56.801Z"
+  "updatedAt": "2026-12-22T12:50:03.883Z"
  }
 }

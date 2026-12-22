@@ -418,15 +418,12 @@ UID:2026-10-23-C113-2-x-lg92w8@plan.skrotbm.pl
 DTSTAMP:20261210T204127Z
 DTSTART;TZID=Europe/Warsaw:20261023T120000
 DTEND;TZID=Europe/Warsaw:20261023T133000
-SUMMARY:ODWOŁANE: Analiza matematyczna · W
+SUMMARY:Analiza matematyczna · W
 LOCATION:s. 002\, ul. Cukrowa 8\, Szczecin
-DESCRIPTION:Komunikat dziekanatu: Dnia 23.10.2026 zostają odwołane zajęc
- ia z dr Barbarą Batóg. Termin odrobienia zajęć: 19.11.2026 godz. 10:00
-  sala 002\nhttps://dos.usz.edu.pl/cukrowa/2026/10/grupa-c112-27/\nWykład\
- nMathematical Analysis\nProwadzi: dr Barbara Batóg\nPlan: https://plan.zd
- awalni.pl
+DESCRIPTION:Wykład\nMathematical Analysis\nProwadzi: dr Barbara Batóg\nPl
+ an: https://plan.zdawalni.pl
 CATEGORIES:wykład
-TRANSP:TRANSPARENT
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-23-C113-3-x-9kfcig@plan.skrotbm.pl
@@ -906,21 +903,6 @@ LOCATION:s. SIL 116 (lab)\, ul. Cukrowa 8\, Szczecin
 DESCRIPTION:Laboratorium\, podgrupa B\nIT Tools in Management\nProwadzi: dr
   inż. Piotr Niemcewicz\nPlan: https://plan.zdawalni.pl
 CATEGORIES:laboratorium
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-19-C113-dz1000-x-lg92w8@plan.skrotbm.pl
-DTSTAMP:20261210T204127Z
-DTSTART;TZID=Europe/Warsaw:20261119T100000
-DTEND;TZID=Europe/Warsaw:20261119T113000
-SUMMARY:Odrabianie: Analiza matematyczna · W
-LOCATION:s. 002\, ul. Cukrowa 8\, Szczecin
-DESCRIPTION:Komunikat dziekanatu: Dnia 23.10.2026 zostają odwołane zajęc
- ia z dr Barbarą Batóg. Termin odrobienia zajęć: 19.11.2026 godz. 10:00
-  sala 002\nhttps://dos.usz.edu.pl/cukrowa/2026/10/grupa-c112-27/\nWykład\
- nMathematical Analysis\nProwadzi: dr Barbara Batóg\nPlan: https://plan.zd
- awalni.pl
-CATEGORIES:wykład
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

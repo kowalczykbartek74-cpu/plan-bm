@@ -3,9 +3,9 @@
  "kierunek": "Business Management",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "21.12.2026 08:07",
+ "updated": "22.12.2026 10:00",
  "changedAt": "2026-12-10T20:41:27.881Z",
- "checkedAt": "2026-12-21T16:30:11.373Z",
+ "checkedAt": "2026-12-22T12:29:44.700Z",
  "groups": {
   "C111": {
    "odd": [
@@ -850,20 +850,6 @@
     "text": "Dnia 26.10.2026 i 27.10.2026 zostają odwołane zajęcia z dr Aleksandrą Gąsior . Termin odrobienia zostanie ustalony na kolejnych zajęciach."
    },
    {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c112-27/",
-    "title": "GRUPA C111, C112, C113",
-    "ym": "2026-10",
-    "pub": "2026-10-20",
-    "text": "Dnia 23.10.2026 zostają odwołane zajęcia z dr Barbarą Batóg. Termin odrobienia zajęć: 19.11.2026 godz. 10:00 sala 002"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c112-26/",
-    "title": "GRUPA C112",
-    "ym": "2026-10",
-    "pub": "2026-10-20",
-    "text": "Dnia 23.10.2026 zostają odwołane zajęcia z dr Barbarą Batóg. Termin odrobienia zajęć: 26.11.2026 godz. 12:00 sala 104"
-   },
-   {
     "src": "teams",
     "id": "omw2hk7x0",
     "tid": "i-log-odwolane-0311",
@@ -902,19 +888,9 @@
      "start": "10:00",
      "pl": "Podstawy zarządzania",
      "src": "teams",
-     "post": 6,
+     "post": 4,
      "posts": [
-      6
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-23",
-     "start": "12:00",
-     "pl": "Analiza matematyczna",
-     "post": 3,
-     "posts": [
-      3
+      4
      ]
     },
     {
@@ -953,9 +929,9 @@
      "start": "8:15",
      "pl": "Logistyka",
      "src": "teams",
-     "post": 5,
+     "post": 3,
      "posts": [
-      5
+      3
      ]
     },
     {
@@ -970,20 +946,7 @@
      "p": "dr Aleksandra Gąsior",
      "r": "s. 044",
      "src": "teams",
-     "post": 7
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-19",
-     "start": "10:00",
-     "end": "11:30",
-     "pl": "Analiza matematyczna",
-     "en": "Mathematical Analysis",
-     "k": "W",
-     "p": "dr Barbara Batóg",
-     "r": "s. 002",
-     "post": 3
+     "post": 5
     }
    ],
    "C112": [
@@ -993,9 +956,9 @@
      "start": "10:00",
      "pl": "Podstawy zarządzania",
      "src": "teams",
-     "post": 6,
+     "post": 4,
      "posts": [
-      6
+      4
      ]
     },
     {
@@ -1004,30 +967,8 @@
      "start": "12:00",
      "pl": "Podstawy zarządzania",
      "src": "teams",
-     "post": 6,
+     "post": 4,
      "posts": [
-      6
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-23",
-     "start": "10:00",
-     "pl": "Analiza matematyczna",
-     "post": 3,
-     "posts": [
-      3,
-      4
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-23",
-     "start": "12:00",
-     "pl": "Analiza matematyczna",
-     "post": 3,
-     "posts": [
-      3,
       4
      ]
     },
@@ -1047,9 +988,9 @@
      "start": "12:00",
      "pl": "Ekonomia biznesu",
      "src": "teams",
-     "post": 7,
+     "post": 5,
      "posts": [
-      7
+      5
      ]
     },
     {
@@ -1078,9 +1019,9 @@
      "start": "8:15",
      "pl": "Logistyka",
      "src": "teams",
-     "post": 5,
+     "post": 3,
      "posts": [
-      5
+      3
      ]
     },
     {
@@ -1095,7 +1036,7 @@
      "p": "dr Aleksandra Gąsior",
      "r": "s. 003",
      "src": "teams",
-     "post": 7
+     "post": 5
     },
     {
      "type": "extra",
@@ -1109,33 +1050,7 @@
      "p": "dr Aleksandra Gąsior",
      "r": "s. 044",
      "src": "teams",
-     "post": 7
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-19",
-     "start": "10:00",
-     "end": "11:30",
-     "pl": "Analiza matematyczna",
-     "en": "Mathematical Analysis",
-     "k": "X",
-     "p": "dr Barbara Batóg",
-     "r": "s. 002",
-     "post": 3
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-26",
-     "start": "12:00",
-     "end": "13:30",
-     "pl": "Analiza matematyczna",
-     "en": "Mathematical Analysis",
-     "k": "X",
-     "p": "dr Barbara Batóg",
-     "r": "s. 104",
-     "post": 4
+     "post": 5
     }
    ],
    "C113": [
@@ -1145,9 +1060,9 @@
      "start": "10:00",
      "pl": "Podstawy zarządzania",
      "src": "teams",
-     "post": 6,
+     "post": 4,
      "posts": [
-      6
+      4
      ]
     },
     {
@@ -1156,19 +1071,9 @@
      "start": "13:45",
      "pl": "Podstawy zarządzania",
      "src": "teams",
-     "post": 6,
+     "post": 4,
      "posts": [
-      6
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-23",
-     "start": "12:00",
-     "pl": "Analiza matematyczna",
-     "post": 3,
-     "posts": [
-      3
+      4
      ]
     },
     {
@@ -1213,23 +1118,10 @@
      "p": "dr Aleksandra Gąsior",
      "r": "s. 044",
      "src": "teams",
-     "post": 7
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-19",
-     "start": "10:00",
-     "end": "11:30",
-     "pl": "Analiza matematyczna",
-     "en": "Mathematical Analysis",
-     "k": "W",
-     "p": "dr Barbara Batóg",
-     "r": "s. 002",
-     "post": 3
+     "post": 5
     }
    ]
   },
-  "updatedAt": "2026-12-08T16:41:52.419Z"
+  "updatedAt": "2026-12-22T12:45:15.997Z"
  }
 }

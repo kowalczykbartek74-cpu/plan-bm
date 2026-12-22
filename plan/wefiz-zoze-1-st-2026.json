@@ -8,9 +8,9 @@
  "rok": 1,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "21.12.2026 08:07",
+ "updated": "22.12.2026 10:00",
  "changedAt": "2026-12-14T22:16:22.241Z",
- "checkedAt": "2026-12-21T16:30:11.931Z",
+ "checkedAt": "2026-12-22T12:35:33.916Z",
  "groups": {
   "C141": {
    "odd": [
@@ -444,39 +444,10 @@
     "ym": "2026-11",
     "pub": "2026-11-16",
     "text": "Dnia 27.11.2026 zostają odwołane zajęcia z dr Magdaleną Ławicką. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c141-72/",
-    "title": "GRUPA C141",
-    "ym": "2026-10",
-    "pub": "2026-10-20",
-    "text": "Dnia 23.10.2026 zostają odwołane zajęcia z dr Barbarą Batóg. Termin odrobienia zajęć: 26.11.2026 godz. 10:00 sala 104"
    }
   ],
   "zmiany": {
    "C141": [
-    {
-     "type": "cancel",
-     "date": "2026-10-23",
-     "start": "8:15",
-     "pl": "Matematyka w zarządzaniu",
-     "post": 3,
-     "posts": [
-      3
-     ]
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-11-26",
-     "start": "10:00",
-     "end": "11:30",
-     "pl": "Matematyka w zarządzaniu",
-     "k": "W",
-     "p": "dr Barbara Batóg",
-     "r": "s. 104",
-     "post": 3
-    },
     {
      "type": "cancel",
      "date": "2026-11-27",
@@ -568,6 +539,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-14T22:30:55.494Z"
+  "updatedAt": "2026-12-22T12:49:21.216Z"
  }
 }

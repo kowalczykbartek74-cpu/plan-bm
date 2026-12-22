@@ -8,9 +8,9 @@
  "rok": 2,
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "updated": "21.12.2026 08:07",
+ "updated": "22.12.2026 10:00",
  "changedAt": "2026-12-10T20:42:00.395Z",
- "checkedAt": "2026-12-21T16:30:11.903Z",
+ "checkedAt": "2026-12-22T12:30:17.261Z",
  "groups": {
   "C211": {
    "odd": [
@@ -985,6 +985,20 @@
   "source": "https://dos.usz.edu.pl/cukrowa/zajecia-cukrowa/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c212-6/",
+    "title": "GRUPA C212",
+    "ym": "2026-12",
+    "pub": "2026-12-22",
+    "text": "Dnia 22.12.2026 zostają odwołane zajęcia z dr Katarzyną Łobacz. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/cukrowa/2026/12/grupa-c211-42/",
+    "title": "GRUPA C211",
+    "ym": "2026-12",
+    "pub": "2026-12-22",
+    "text": "Dnia 22.12.2026 zostają odwołane zajęcia z dr Katarzyną Łobacz. Termin odrobienia zostanie ustalony na kolejnych zajęciach."
+   },
+   {
     "url": "https://dos.usz.edu.pl/cukrowa/2026/11/grupa-c211a-i-c211b/",
     "title": "GRUPA C211A i C211B",
     "ym": "2026-11",
@@ -1055,9 +1069,9 @@
      "date": "2026-10-02",
      "start": "10:00",
      "pl": "Statystyka opisowa",
-     "post": 8,
+     "post": 10,
      "posts": [
-      8
+      10
      ]
     },
     {
@@ -1065,10 +1079,10 @@
      "date": "2026-10-07",
      "start": "8:15",
      "pl": "Modelowanie procesów biznesowych",
-     "post": 3,
+     "post": 5,
      "posts": [
-      3,
-      6
+      5,
+      8
      ]
     },
     {
@@ -1077,9 +1091,9 @@
      "start": "12:00",
      "pl": "Modelowanie procesów biznesowych",
      "g": "A",
-     "post": 6,
+     "post": 8,
      "posts": [
-      6
+      8
      ]
     },
     {
@@ -1088,9 +1102,9 @@
      "start": "13:45",
      "pl": "Modelowanie procesów biznesowych",
      "g": "B",
-     "post": 6,
+     "post": 8,
      "posts": [
-      6
+      8
      ]
     },
     {
@@ -1104,7 +1118,7 @@
      "k": "W",
      "p": "dr Krzysztof Dmytrów",
      "r": "s. 002",
-     "post": 8,
+     "post": 10,
      "dup": true
     },
     {
@@ -1118,7 +1132,7 @@
      "k": "W",
      "p": "dr Krzysztof Dmytrów",
      "r": "s. 002",
-     "post": 8,
+     "post": 10,
      "dup": true
     },
     {
@@ -1126,9 +1140,9 @@
      "date": "2026-11-03",
      "start": "13:45",
      "pl": "Projektowanie produktów i usług",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5
+      7
      ]
     },
     {
@@ -1142,16 +1156,16 @@
      "k": "X",
      "p": "dr inż. Anna Borawska",
      "r": "s. SIL325",
-     "post": 6
+     "post": 8
     },
     {
      "type": "cancel",
      "date": "2026-11-13",
      "start": "8:15",
      "pl": "Podstawy rachunkowości",
-     "post": 4,
+     "post": 6,
      "posts": [
-      4
+      6
      ]
     },
     {
@@ -1165,7 +1179,7 @@
      "k": "W",
      "p": "dr inż. Anna Borawska",
      "r": "s. SIL 325",
-     "post": 3
+     "post": 5
     },
     {
      "type": "extra",
@@ -1179,7 +1193,7 @@
      "p": "mgr Anna Marszałek",
      "r": "s. 423 lab",
      "g": "A",
-     "post": 0
+     "post": 2
     },
     {
      "type": "extra",
@@ -1193,7 +1207,7 @@
      "p": "mgr Anna Marszałek",
      "r": "s. 423 lab",
      "g": "B",
-     "post": 0
+     "post": 2
     },
     {
      "type": "extra",
@@ -1207,7 +1221,7 @@
      "p": "mgr Anna Marszałek",
      "r": "s. SIL 116 lab",
      "g": "B",
-     "post": 0
+     "post": 2
     },
     {
      "type": "extra",
@@ -1220,7 +1234,7 @@
      "k": "W",
      "p": "dr Ilona Kędzierska-Bujak",
      "r": "s. 003 „Fundamentals of",
-     "post": 4
+     "post": 6
     },
     {
      "type": "extra",
@@ -1233,7 +1247,7 @@
      "k": "K",
      "p": "dr Katarzyna Łobacz",
      "r": "s. 507",
-     "post": 2
+     "post": 4
     },
     {
      "type": "cancel",
@@ -1241,9 +1255,9 @@
      "start": "8:15",
      "pl": "Zachowania konsumentów",
      "g": "A",
-     "post": 0,
+     "post": 2,
      "posts": [
-      0
+      2
      ]
     },
     {
@@ -1252,9 +1266,9 @@
      "start": "12:00",
      "pl": "Zachowania konsumentów",
      "g": "B",
-     "post": 0,
+     "post": 2,
      "posts": [
-      0
+      2
      ]
     },
     {
@@ -1262,9 +1276,19 @@
      "date": "2026-12-11",
      "start": "10:00",
      "pl": "Statystyka opisowa",
-     "post": 8,
+     "post": 10,
      "posts": [
-      8
+      10
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
+     "start": "10:00",
+     "pl": "Innowacyjne modele biznesowe",
+     "post": 1,
+     "posts": [
+      1
      ]
     }
    ],
@@ -1274,10 +1298,10 @@
      "date": "2026-10-02",
      "start": "10:00",
      "pl": "Statystyka opisowa",
-     "post": 7,
+     "post": 9,
      "posts": [
-      7,
-      8
+      9,
+      10
      ]
     },
     {
@@ -1285,10 +1309,10 @@
      "date": "2026-10-02",
      "start": "12:00",
      "pl": "Statystyka opisowa",
-     "post": 7,
+     "post": 9,
      "posts": [
-      7,
-      8
+      9,
+      10
      ]
     },
     {
@@ -1296,10 +1320,10 @@
      "date": "2026-10-07",
      "start": "8:15",
      "pl": "Modelowanie procesów biznesowych",
-     "post": 3,
+     "post": 5,
      "posts": [
-      3,
-      6
+      5,
+      8
      ]
     },
     {
@@ -1307,9 +1331,9 @@
      "date": "2026-10-07",
      "start": "15:30",
      "pl": "Modelowanie procesów biznesowych",
-     "post": 6,
+     "post": 8,
      "posts": [
-      6
+      8
      ]
     },
     {
@@ -1323,7 +1347,7 @@
      "k": "X",
      "p": "dr Krzysztof Dmytrów",
      "r": "s. 002",
-     "post": 8,
+     "post": 10,
      "dup": true
     },
     {
@@ -1337,7 +1361,7 @@
      "k": "X",
      "p": "dr Krzysztof Dmytrów",
      "r": "s. 002",
-     "post": 8,
+     "post": 10,
      "dup": true
     },
     {
@@ -1345,9 +1369,9 @@
      "date": "2026-11-03",
      "start": "13:45",
      "pl": "Projektowanie produktów i usług",
-     "post": 5,
+     "post": 7,
      "posts": [
-      5
+      7
      ]
     },
     {
@@ -1361,7 +1385,7 @@
      "k": "X",
      "p": "dr inż. Anna Borawska",
      "r": "s. SIL325",
-     "post": 6
+     "post": 8
     },
     {
      "type": "extra",
@@ -1374,7 +1398,7 @@
      "k": "X",
      "p": "dr Krzysztof Dmytrów",
      "r": "s. SIL 145/146",
-     "post": 7,
+     "post": 9,
      "dup": true
     },
     {
@@ -1388,7 +1412,7 @@
      "k": "X",
      "p": "dr Krzysztof Dmytrów",
      "r": "s. SIL 145/146",
-     "post": 7,
+     "post": 9,
      "dup": true
     },
     {
@@ -1396,9 +1420,9 @@
      "date": "2026-11-13",
      "start": "8:15",
      "pl": "Podstawy rachunkowości",
-     "post": 4,
+     "post": 6,
      "posts": [
-      4
+      6
      ]
     },
     {
@@ -1412,7 +1436,7 @@
      "k": "W",
      "p": "dr inż. Anna Borawska",
      "r": "s. SIL 325",
-     "post": 3
+     "post": 5
     },
     {
      "type": "extra",
@@ -1425,17 +1449,17 @@
      "k": "W",
      "p": "dr Ilona Kędzierska-Bujak",
      "r": "s. 003 „Fundamentals of",
-     "post": 4
+     "post": 6
     },
     {
      "type": "cancel",
      "date": "2026-12-11",
      "start": "10:00",
      "pl": "Statystyka opisowa",
-     "post": 7,
+     "post": 9,
      "posts": [
-      7,
-      8
+      9,
+      10
      ]
     },
     {
@@ -1443,10 +1467,10 @@
      "date": "2026-12-11",
      "start": "12:00",
      "pl": "Statystyka opisowa",
-     "post": 7,
+     "post": 9,
      "posts": [
-      7,
-      8
+      9,
+      10
      ]
     },
     {
@@ -1460,11 +1484,21 @@
      "k": "K",
      "p": "dr Katarzyna Łobacz",
      "r": "s. 507",
-     "post": 1,
+     "post": 3,
      "dup": true
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-22",
+     "start": "12:00",
+     "pl": "Innowacyjne modele biznesowe",
+     "post": 0,
+     "posts": [
+      0
+     ]
     }
    ]
   },
-  "updatedAt": "2026-12-10T20:59:37.348Z"
+  "updatedAt": "2026-12-22T12:46:06.200Z"
  }
 }
