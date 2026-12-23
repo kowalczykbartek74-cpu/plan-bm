@@ -1,6 +1,6 @@
 {
  "source": "https://efz.usz.edu.pl/studenci/planynst-lista-wykladowcow/",
- "wersja": "planynst-d97cfb64a3bd",
+ "wersja": "planynst-942c8ea9881c",
  "kierunek": "Data Science",
  "kierunekEn": "Data Science",
  "id": "wefiz-ds-2-nst-2025",
@@ -11,8 +11,8 @@
  "tryb": "nst",
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
- "changedAt": "2026-12-10T22:14:29.369Z",
- "checkedAt": "2026-12-22T14:48:56.842Z",
+ "changedAt": "2026-12-23T12:08:43.398Z",
+ "checkedAt": "2026-12-23T12:08:43.398Z",
  "groups": {
   "F40": {
    "odd": [
@@ -54,7 +54,7 @@
      ],
      "pl": "Seminarium",
      "k": "S",
-     "p": "dr Paweł Baran, dr inż. Krzysztof Lorenz, dr Magdalena Mojsiewicz",
+     "p": "dr Paweł Baran, dr Magdalena Mojsiewicz",
      "r": "online",
      "n": "e-zajęcia",
      "dates": [
@@ -69,7 +69,7 @@
      ],
      "pl": "Seminarium",
      "k": "S",
-     "p": "dr Krzysztof Dmytrów",
+     "p": "dr Krzysztof Dmytrów, dr inż. Krzysztof Lorenz",
      "r": "online",
      "n": "e-zajęcia",
      "dates": [
@@ -1151,7 +1151,7 @@
      ],
      "pl": "Seminarium",
      "k": "S",
-     "p": "dr Paweł Baran, dr inż. Krzysztof Lorenz, dr Magdalena Mojsiewicz",
+     "p": "dr Paweł Baran, dr Magdalena Mojsiewicz",
      "r": "online",
      "n": "e-zajęcia",
      "dates": [
@@ -1166,7 +1166,7 @@
      ],
      "pl": "Seminarium",
      "k": "S",
-     "p": "dr Krzysztof Dmytrów",
+     "p": "dr Krzysztof Dmytrów, dr inż. Krzysztof Lorenz",
      "r": "online",
      "n": "e-zajęcia",
      "dates": [
@@ -2354,6 +2354,20 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m540-odwolanie-zajec-z-drem-krzysztofem-lorenzem-w-dniu-12-01-2027-r/",
+    "title": "M540- odwołanie zajęć z drem Krzysztofem Lorenzem w dniu 12.01.2027 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-23",
+    "text": "Wykład z przedmiotu „Systemy zarządzania bazami danych” zostaje, po wcześniejszym uzgodnieniu ze studentami, przeniesiony z wtorku, 12 stycznia 2027 r., na poniedziałek, 11 stycznia 2027 r. Zajęcia odbędą się w godz. 10:00 – 11:30 w sali S0102."
+   },
+   {
+    "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-f40-zmiana-terminu-zajec-seminarium-z-dr-inz-k-lorenzem/",
+    "title": "Grupa F40 – zmiana terminu zajęć seminarium z dr inż. K. Lorenzem",
+    "ym": "2026-12",
+    "pub": "2026-12-23",
+    "text": "Informujemy, że seminarium z dr inż. Krzysztofem Lorenzem dla studentów kierunku Data Science 2 rok II stopień, studia niestacjonarne (grupa F40), zaplanowane pierwotnie na 29 stycznia 2027 r., zostały przełożone na dzień 22 stycznia 2027 r. (piątek), godz. 17.15–20.35 . Prosimy o zapoznanie się z aktualnym harmonogramem."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-a10-oraz-b10-terminy-odrabiania-zajec-z-dr-izabela-szamrej-baran/",
     "title": "Grupa A10 oraz B10 – terminy odrabiania zajęć z dr Izabelą Szamrej-Baran",
     "ym": "2026-12",
@@ -2394,11 +2408,17 @@
     {
      "type": "note",
      "date": "2026-12-04",
-     "post": 2,
+     "post": 4,
+     "niska": true
+    },
+    {
+     "type": "note",
+     "date": "2027-01-22",
+     "post": 1,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-12-11T22:09:30.641Z"
+  "updatedAt": "2026-12-23T12:18:25.760Z"
  }
 }

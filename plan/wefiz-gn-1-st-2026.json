@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "22.12.2026 10:00",
  "changedAt": "2026-11-13T12:57:53.182Z",
- "checkedAt": "2026-12-22T14:44:47.110Z",
+ "checkedAt": "2026-12-23T12:04:30.971Z",
  "groups": {
   "M150": {
    "odd": [
@@ -699,6 +699,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m150b-odwolanie-zajec-z-mgrem-bartoszem-muszynskim-w-dniu-07-01-2027-r/",
+    "title": "M150B- odwołanie zajęć z mgrem Bartoszem Muszyńskim w dniu 07.01.2027 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-23",
+    "text": "Zajęcia z przedmiotu informatyka ekonomiczna zostają przeniesione z dnia 07.01.27 na dzień 11.01.27 na godzinę 15:30 w sali s123a"
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/2026/11/m150-m151-m160-odwolanie-zajec-z-dr-brigita-zuromskaite-nagaj-w-dniu-01-12-2026-r/",
     "title": "M150, M151, M160- odwołanie zajęć z dr Brigitą Zuromskaite-Nagaj w dniu 01.12 2026 r.",
     "ym": "2026-11",
@@ -739,7 +746,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S017 M151",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -751,7 +758,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S017 M160",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -763,7 +770,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S07 M160",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -775,7 +782,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S103 M150",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -787,16 +794,16 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S08 M240",
-     "post": 3
+     "post": 4
     },
     {
      "type": "cancel",
      "date": "2026-12-01",
      "start": "10:00",
      "pl": "Podstawy organizacji i zarządzania",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -809,7 +816,7 @@
      "k": "W",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S017 M151",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -821,7 +828,7 @@
      "k": "W",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S017 M160",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -833,7 +840,7 @@
      "k": "W",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "N15 M160",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -845,6 +852,30 @@
      "k": "W",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "N15",
+     "post": 1
+    },
+    {
+     "type": "cancel",
+     "date": "2027-01-07",
+     "start": "8:15",
+     "pl": "Informatyka ekonomiczna",
+     "g": "B",
+     "post": 0,
+     "posts": [
+      0
+     ]
+    },
+    {
+     "type": "extra",
+     "kind": "makeup",
+     "date": "2027-01-11",
+     "start": "15:30",
+     "end": "17:00",
+     "pl": "Informatyka ekonomiczna",
+     "k": "LAB",
+     "p": "mgr Bartosz Muszyński",
+     "r": "s123a",
+     "g": "B",
      "post": 0
     },
     {
@@ -857,7 +888,7 @@
      "k": "W",
      "p": "dr Bartosz Wilk",
      "r": "S0205/0206",
-     "post": 2
+     "post": 3
     }
    ],
    "M151": [
@@ -871,7 +902,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S017 M151",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -883,7 +914,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S017 M160",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -895,7 +926,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S07 M160",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -907,7 +938,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S103 M150",
-     "post": 3
+     "post": 4
     },
     {
      "type": "extra",
@@ -919,13 +950,23 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S08 M240",
-     "post": 3
+     "post": 4
     },
     {
      "type": "cancel",
      "date": "2026-12-01",
      "start": "8:15",
      "pl": "Mikroekonomia",
+     "post": 2,
+     "posts": [
+      2
+     ]
+    },
+    {
+     "type": "cancel",
+     "date": "2026-12-01",
+     "start": "10:00",
+     "pl": "Podstawy organizacji i zarządzania",
      "post": 1,
      "posts": [
       1
@@ -934,21 +975,11 @@
     {
      "type": "cancel",
      "date": "2026-12-01",
-     "start": "10:00",
-     "pl": "Podstawy organizacji i zarządzania",
-     "post": 0,
-     "posts": [
-      0
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-12-01",
      "start": "12:00",
      "pl": "Podstawy organizacji i zarządzania",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -961,7 +992,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S017 M151",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -973,7 +1004,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "S017 M160",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -985,7 +1016,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "N15 M160",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -997,7 +1028,7 @@
      "k": "X",
      "p": "dr Brigita Zuromskaite-Nagaj",
      "r": "N15",
-     "post": 0
+     "post": 1
     },
     {
      "type": "extra",
@@ -1009,7 +1040,7 @@
      "k": "W",
      "p": "dr Bartosz Wilk",
      "r": "S0205/0206",
-     "post": 2
+     "post": 3
     },
     {
      "type": "extra",
@@ -1021,10 +1052,10 @@
      "k": "CW",
      "p": "dr Agnieszka Łopatka",
      "r": "s. 202 MBA",
-     "post": 1
+     "post": 2
     }
    ]
   },
-  "updatedAt": "2026-12-10T21:00:18.242Z"
+  "updatedAt": "2026-12-23T12:15:52.822Z"
  }
 }

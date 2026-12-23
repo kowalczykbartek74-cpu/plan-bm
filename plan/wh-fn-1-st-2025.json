@@ -13,7 +13,7 @@
  "rokAkademicki": "2026/2027",
  "semestr": "zimowy",
  "changedAt": "2026-11-20T14:08:02.709Z",
- "checkedAt": "2026-12-22T14:52:58.135Z",
+ "checkedAt": "2026-12-23T12:12:45.609Z",
  "groups": {
   "FN2": {
    "odd": [
@@ -679,6 +679,13 @@
   "source": "https://dos.usz.edu.pl/piastow/zajecia-piastow/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/12/mgr-dominika-ludwiczak-przelozenie-zajec/",
+    "title": "mgr Dominika Ludwiczak-przełożenie zajęć",
+    "ym": "2026-12",
+    "pub": "2026-12-23",
+    "text": "Uwaga, zajęcia z dnia 7 stycznia z tłumaczeń pisemnych dla 3 roku u Pani mgr Dominiki Ludwiczak nie odbędą się."
+   },
+   {
     "url": "https://dos.usz.edu.pl/piastow/zajecia-piastow/2026/11/mgr-m-przychodzien-odwolanie-zajec/",
     "title": "mgr M Przychodzień- odwołanie zajęć",
     "ym": "2026-11",
@@ -698,17 +705,17 @@
     {
      "type": "note",
      "date": "2026-10-12",
-     "post": 1,
+     "post": 2,
      "niska": true
     },
     {
      "type": "note",
      "date": "2026-11-04",
-     "post": 0,
+     "post": 1,
      "niska": true
     }
    ]
   },
-  "updatedAt": "2026-11-11T10:06:04.827Z"
+  "updatedAt": "2026-12-23T12:18:45.144Z"
  }
 }

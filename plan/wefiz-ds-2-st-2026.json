@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "22.12.2026 10:00",
  "changedAt": "2026-11-08T20:19:50.319Z",
- "checkedAt": "2026-12-22T14:44:47.104Z",
+ "checkedAt": "2026-12-23T12:04:30.965Z",
  "groups": {
   "M540": {
    "odd": [
@@ -385,6 +385,13 @@
   "source": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/",
   "posts": [
    {
+    "url": "https://dos.usz.edu.pl/mickiewicza/2026/12/m540-odwolanie-zajec-z-drem-krzysztofem-lorenzem-w-dniu-12-01-2027-r/",
+    "title": "M540- odwołanie zajęć z drem Krzysztofem Lorenzem w dniu 12.01.2027 r.",
+    "ym": "2026-12",
+    "pub": "2026-12-23",
+    "text": "Wykład z przedmiotu „Systemy zarządzania bazami danych” zostaje, po wcześniejszym uzgodnieniu ze studentami, przeniesiony z wtorku, 12 stycznia 2027 r., na poniedziałek, 11 stycznia 2027 r. Zajęcia odbędą się w godz. 10:00 – 11:30 w sali S0102."
+   },
+   {
     "url": "https://dos.usz.edu.pl/mickiewicza/zajecia-mickiewicza/2026/12/grupa-m540-3/",
     "title": "Grupa M540",
     "ym": "2026-12",
@@ -406,9 +413,9 @@
      "date": "2026-11-04",
      "start": "12:00",
      "pl": "Współczesna makroekonomia",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -416,9 +423,9 @@
      "date": "2026-11-04",
      "start": "13:45",
      "pl": "Współczesna makroekonomia",
-     "post": 1,
+     "post": 2,
      "posts": [
-      1
+      2
      ]
     },
     {
@@ -431,16 +438,16 @@
      "k": "X",
      "p": "dr Małgorzata Zakrzewska-Grünwald",
      "r": "S03",
-     "post": 1
+     "post": 2
     },
     {
      "type": "cancel",
      "date": "2026-12-09",
      "start": "13:45",
      "pl": "Finanse stosowane",
-     "post": 0,
+     "post": 1,
      "posts": [
-      0
+      1
      ]
     },
     {
@@ -453,10 +460,22 @@
      "k": "W",
      "p": "dr Marta Musiał",
      "r": "S0102 Mic.64",
+     "post": 1
+    },
+    {
+     "type": "extra",
+     "kind": "change",
+     "date": "2027-01-11",
+     "start": "10:00",
+     "end": "11:30",
+     "pl": "Systemy zarządzania bazami danych",
+     "k": "X",
+     "p": "mgr Tomasz Zdybicki",
+     "r": "S0102",
      "post": 0
     }
    ]
   },
-  "updatedAt": "2026-12-07T17:02:40.750Z"
+  "updatedAt": "2026-12-23T12:15:18.709Z"
  }
 }

@@ -10,7 +10,7 @@
  "semestr": "zimowy",
  "updated": "22.12.2026 10:00",
  "changedAt": "2026-12-16T02:06:48.000Z",
- "checkedAt": "2026-12-22T14:44:47.122Z",
+ "checkedAt": "2026-12-23T12:04:30.983Z",
  "groups": {
   "C181": {
    "odd": [
@@ -441,13 +441,6 @@
     "ym": "2026-10",
     "pub": "2026-10-22",
     "text": "Dnia 23.10.2026 zajęcia z przedmiotu Podstawy ekonomiki przedsiębiorstw (ćw) z mgr Julią Klimek odbędą się o godz. 10:00 w sali 046"
-   },
-   {
-    "url": "https://dos.usz.edu.pl/cukrowa/2026/10/grupa-c181-64/",
-    "title": "GRUPA C181",
-    "ym": "2026-10",
-    "pub": "2026-10-21",
-    "text": "Dnia 23.10.2026 zostają odwołane zajęcia z dr Małgorzatą Zakrzewską-Grünwald. Termin odrobienia: 28.10.2026 godz. 8:15 sala 041"
    }
   ],
   "zmiany": {
@@ -467,16 +460,6 @@
     {
      "type": "cancel",
      "date": "2026-10-23",
-     "start": "10:00",
-     "pl": "Podstawy makroekonomii",
-     "post": 6,
-     "posts": [
-      6
-     ]
-    },
-    {
-     "type": "cancel",
-     "date": "2026-10-23",
      "start": "12:00",
      "pl": "Podstawy ekonomiki przedsiębiorstw",
      "moved": true,
@@ -484,18 +467,6 @@
      "posts": [
       5
      ]
-    },
-    {
-     "type": "extra",
-     "kind": "makeup",
-     "date": "2026-10-28",
-     "start": "8:15",
-     "end": "9:45",
-     "pl": "Podstawy makroekonomii",
-     "k": "CW",
-     "p": "dr Małgorzata Zakrzewska-Grünwald",
-     "r": "s. 041",
-     "post": 6
     },
     {
      "type": "cancel",
@@ -614,6 +585,6 @@
     }
    ]
   },
-  "updatedAt": "2026-12-16T02:20:49.156Z"
+  "updatedAt": "2026-12-23T12:17:27.555Z"
  }
 }
